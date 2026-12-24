@@ -3,17 +3,16 @@
 Source of **https://tudienenvi.vercel.app/**, a static, client-side dictionary hosted on Vercel. There is no backend, API key or account, and no framework: just HTML, CSS and vanilla JavaScript modules. Data building and search are in [`../core/`](../core/README.md), shared with https://skypedia.top/tu-dien.
 
 ```text
-core/                     shared with Skypedia: data builder, search client, offline copy, speech
+core/                     shared with Skypedia: data builder, search client, speech
 web/
 ├── index.html            page template (static, indexable content + JSON-LD)
 ├── 404.html              not-found page (served for unknown URLs)
 ├── src/
-│   ├── main.js           UI: search, autocomplete, entry rendering, history, theme, offline UI
-│   ├── sw.js             service worker (the page and its assets offline)
+│   ├── main.js           UI: search, autocomplete, entry rendering, history, theme
 │   └── styles.css        light/dark theme, responsive layout
-├── public/               favicon, icons, social image, manifest, robots.txt
+├── public/               favicon, icons, social image, manifest, robots.txt, sw.js (see below)
 └── scripts/
-    ├── build.mjs         bundle (esbuild), hash assets, copy data, render HTML/sitemap/SW
+    ├── build.mjs         bundle (esbuild), hash assets, copy data, render HTML/sitemap
     ├── serve.mjs         local static server
     ├── test.mjs          end-to-end checks in headless Chrome
     └── make_images.py    regenerate icons and og-image.png (Pillow)
@@ -57,9 +56,9 @@ The browser needs one `index.json` (about 3 KB compressed) per visit and then on
 
 Assets and `data/<version>/*` have content-derived URLs and are served with `Cache-Control: public, max-age=31536000, immutable`. `index.json` and the pages are revalidated. A tab left open across a data deployment reloads the index when a shard it lists is gone.
 
-### Offline mode (optional)
+### No offline mode
 
-Nothing large is downloaded unless the user presses **Download for offline use**. The page then stores every shard in Cache Storage (about 7 MB over the network, 23 MB on the device) and asks for persistent storage. The search client reads that copy first, so the same code runs online and offline; the service worker only keeps the page and its assets available. When new data is deployed the old copy keeps working offline and the panel offers the new one. Visitors who had downloaded the former SQLite copy get the new one once, automatically.
+The site needs a connection; repeat visits are fast because of the HTTP caching above. It used to offer an offline download with a service worker. `public/sw.js` remains only to retire it: browsers that still have the old worker fetch this one, which deletes the `evd-*` Cache Storage entries and unregisters itself. Do not delete it, and do not add a fetch handler.
 
 ### Search behaviour
 

@@ -35,7 +35,6 @@
 <script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;var l=localStorage.getItem('lang');if(l==='en'||l==='vi')document.documentElement.dataset.lang=l}catch(e){}</script>
 <style>{{CSS}}</style>
 <script type="application/ld+json">{{JSONLD}}</script>
-<script type="application/json" id="app-config">{{CONFIG}}</script>
 <script type="module" src="{{APP_JS}}"></script>
 <script>if(/[?&]q=/.test(location.search)){var p=document.createElement('link');p.rel='preload';p.as='fetch';p.crossOrigin='anonymous';p.href='data/index.json';document.head.appendChild(p)}</script>
 </head>
@@ -80,7 +79,6 @@
     <button class="go" type="submit"><span data-lang="en">Search</span><span data-lang="vi" lang="vi">Tìm kiếm</span></button>
     <ul id="suggestions" class="suggestions" role="listbox" aria-label="Suggestions" data-en-label="Suggestions" data-vi-label="Gợi ý tra cứu" hidden></ul>
   </form>
-  <p id="net" class="net" hidden><span data-lang="en">You are offline. Look-ups need the downloaded dictionary.</span><span data-lang="vi" lang="vi">Bạn đang ngoại tuyến. Tra cứu cần có từ điển đã tải về.</span></p>
   <p id="status" class="status" role="status" aria-live="polite"></p>
 
   <div id="result" class="result" aria-live="polite"></div>
@@ -108,13 +106,12 @@
           <li><strong>Example sentences</strong> for all {{SENSES}} word senses</li>
           <li><strong>Phrasal verbs and idioms</strong>: {{MULTIWORD}} multi-word expressions such as <a href="?q=look+forward+to" data-q="look forward to">look forward to</a></li>
           <li><strong>Instant autocomplete</strong> and shareable links to every entry</li>
-          <li><strong>Offline use</strong>: optionally save the whole dictionary on your device</li>
         </ul>
       </section>
 
       <section lang="vi" data-lang="vi" aria-labelledby="vi-h">
         <h2 id="vi-h">Từ điển Anh–Việt online miễn phí</h2>
-        <p>Tra cứu nghĩa tiếng Việt của {{WORDS}} từ, cụm động từ và thành ngữ tiếng Anh. Mỗi mục từ có phiên âm IPA, từ loại và câu ví dụ tiếng Anh cho từng nghĩa. Từ điển chạy hoàn toàn trên trình duyệt, không cần đăng ký, không quảng cáo và có thể tải về để dùng ngoại tuyến (offline).</p>
+        <p>Tra cứu nghĩa tiếng Việt của {{WORDS}} từ, cụm động từ và thành ngữ tiếng Anh. Mỗi mục từ có phiên âm IPA, từ loại và câu ví dụ tiếng Anh cho từng nghĩa. Từ điển chạy hoàn toàn trên trình duyệt, không cần đăng ký, không quảng cáo.</p>
         <p>Toàn bộ dữ liệu là <strong>cơ sở dữ liệu từ điển Anh–Việt</strong> mã nguồn mở định dạng SQLite, miễn phí cho người học, giáo viên và lập trình viên.</p>
       </section>
     </div>
@@ -142,16 +139,6 @@ WHERE w.word = 'beautiful';</code></pre>
       </dl>
     </section>
   </div>
-
-  <section id="offline" class="offline" aria-labelledby="offline-h" hidden>
-    <h2 id="offline-h"><span data-lang="en">Offline dictionary</span><span data-lang="vi" lang="vi">Từ điển ngoại tuyến</span></h2>
-    <p id="offline-text"></p>
-    <progress id="offline-progress" max="100" value="0" hidden></progress>
-    <div class="offline-actions">
-      <button id="offline-btn" class="btn" type="button"><span data-lang="en">Download for offline use</span><span data-lang="vi" lang="vi">Tải về để dùng ngoại tuyến</span></button>
-      <button id="offline-remove" class="btn btn-quiet" type="button" hidden><span data-lang="en">Remove offline data</span><span data-lang="vi" lang="vi">Xóa dữ liệu ngoại tuyến</span></button>
-    </div>
-  </section>
 </main>
 
 <footer class="site-footer">

@@ -166,7 +166,6 @@ main { flex: 1; padding-bottom: 48px; }
 .suggestions li:hover, .suggestions li[aria-selected="true"] { background: var(--accent-soft); }
 
 .status { min-height: 1.6em; margin: 10px 2px 0; color: var(--muted); font-size: 0.9rem; }
-.net { margin: 10px 0 0; padding: 8px 12px; border-radius: 8px; background: var(--accent-soft); font-size: 0.9rem; }
 
 /* Entry ------------------------------------------------------------------ */
 .result[aria-busy="true"] { opacity: 0.55; transition: opacity 0.2s 0.15s; }
@@ -235,15 +234,8 @@ main { flex: 1; padding-bottom: 48px; }
   color: var(--accent-text); background: var(--accent); border: 1px solid var(--accent); border-radius: 8px; cursor: pointer;
 }
 .btn:hover { filter: brightness(1.08); }
-.btn:disabled { opacity: 0.6; cursor: progress; }
-.btn-quiet { color: var(--text); background: transparent; border-color: var(--border); }
 
-.offline { margin-top: 40px; padding: 18px 20px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
-.offline h2 { font-size: 1.05rem; margin-bottom: 6px; }
-.offline p { margin: 0 0 12px; color: var(--muted); font-size: 0.95rem; }
-.offline[data-ready="true"] h2::after { content: " ✓"; color: var(--accent); }
-.offline progress { width: 100%; height: 8px; margin-bottom: 12px; accent-color: var(--accent); }
-.offline-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+
 
 /* Footer ---------------------------------------------------------------- */
 .site-footer { border-top: 1px solid var(--border); padding: 24px 0 32px; color: var(--muted); font-size: 0.88rem; }

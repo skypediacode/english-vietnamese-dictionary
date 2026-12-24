@@ -1,6 +1,6 @@
 # Dictionary core
 
-UI-independent modules for data building, search, entry presentation, speech and the offline copy. No framework and no packages. Two sites use them:
+UI-independent modules for data building, search, entry presentation and speech. No framework and no packages. Two sites use them:
 
 - this repository's [`web/`](../web/README.md) (https://tudienenvi.vercel.app/);
 - [Skypedia](https://github.com/skypediacode/skypedia) (https://skypedia.top/tu-dien), which keeps a copy in `src/dictionary/core/`.
@@ -13,7 +13,6 @@ UI-independent modules for data building, search, entry presentation, speech and
 | `dictionary.js` | `createDictionary({ baseUrl, fetch })`: `lookup`, `suggest`, `related`, `existing`, `alternatives` |
 | `entry.js` | Part-of-speech names, pronunciation/sense grouping, headword emphasis, base forms |
 | `text.js` | `fold()` (case, apostrophes, whitespace, NFC) and code point order |
-| `offline.js` | `createOfflineStore()`: opt-in copy in Cache Storage; `store.fetch` reads it |
 | `speech.js` | British/American voices through the Web Speech API |
 | `*.d.ts` | Types for TypeScript users |
 

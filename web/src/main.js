@@ -1,13 +1,10 @@
-// Page script. Data loading, search, entry grouping, speech and the offline copy live in ../../core,
-// shared with https://skypedia.top/tu-dien.
+// Page script. Data loading, search, entry grouping and speech live in ../../core, shared with
+// https://skypedia.top/tu-dien.
 import { createDictionary, fold } from '../../core/dictionary.js';
 import { groupSenses, markHeadword, pronunciations } from '../../core/entry.js';
-import { createOfflineStore } from '../../core/offline.js';
 import * as speech from '../../core/speech.js';
 
-const config = JSON.parse(document.getElementById('app-config').textContent);
-const offline = createOfflineStore({ baseUrl: config.data });
-const dict = createDictionary({ baseUrl: config.data, fetch: offline.fetch });
+const dict = createDictionary({ baseUrl: 'data/' });
 const $ = (id) => document.getElementById(id);
 
 const form = $('search');
@@ -58,9 +55,7 @@ const STR = {
     notFoundDesc: 'Không tìm thấy từ này trong từ điển.',
     didYouMean: 'Có phải bạn muốn tìm:',
     checkSpelling: 'Hãy kiểm tra lại chính tả hoặc thử một từ ngắn hơn.',
-    offlineTitle: 'Bạn đang ngoại tuyến',
     loadFailTitle: 'Không thể tải từ điển',
-    offlineHint: 'Hãy kết nối internet, hoặc tải từ điển để dùng ngoại tuyến khi đang có mạng.',
     loadFailHint: 'Vui lòng kiểm tra kết nối và thử lại.',
     tryAgain: 'Thử lại',
     listen: 'Nghe',
@@ -70,10 +65,6 @@ const STR = {
     american: 'Mỹ (US)',
     switchTheme: (next) => (next === 'dark' ? 'Chuyển sang giao diện tối' : 'Chuyển sang giao diện sáng'),
     titleMeaning: 'nghĩa tiếng Việt',
-    offlineReady: (size) => `Đã sẵn sàng dùng ngoại tuyến. Từ điển (${size}) đã được lưu trên thiết bị này, nên tra cứu vẫn hoạt động khi không có internet.`,
-    offlinePrompt: (download, size) => `Tải toàn bộ từ điển một lần (khoảng ${download} tải về, ${size} trên thiết bị) để tra cứu khi không có internet. Chưa tải gì cho đến khi bạn chọn.`,
-    downloading: (pct) => `Đang tải… ${pct}%`,
-    downloadFailed: (msg) => `Tải thất bại (${msg}). Vui lòng thử lại.`,
   },
   en: {
     placeholder: 'Look up an English word or phrase…',
@@ -84,9 +75,7 @@ const STR = {
     notFoundDesc: 'This word is not in the dictionary.',
     didYouMean: 'Did you mean:',
     checkSpelling: 'Check the spelling, or try a shorter word.',
-    offlineTitle: 'You are offline',
     loadFailTitle: 'The dictionary could not be loaded',
-    offlineHint: 'Reconnect to the internet, or download the dictionary for offline use while you are online.',
     loadFailHint: 'Please check your connection and try again.',
     tryAgain: 'Try again',
     listen: 'Listen',
@@ -96,10 +85,6 @@ const STR = {
     american: 'American',
     switchTheme: (next) => `Switch to ${next} theme`,
     titleMeaning: 'Vietnamese meaning',
-    offlineReady: (size) => `Offline ready. The dictionary (${size}) is stored on this device, so look-ups work without an internet connection.`,
-    offlinePrompt: (download, size) => `Download the full dictionary once (about ${download} download, ${size} on your device) to look up words without an internet connection. Nothing is downloaded until you choose to.`,
-    downloading: (pct) => `Downloading… ${pct}%`,
-    downloadFailed: (msg) => `Download failed (${msg}). Please try again.`,
   },
 };
 const lang = () => (document.documentElement.dataset.lang === 'en' ? 'en' : 'vi');
@@ -108,8 +93,6 @@ const tr = (key, ...args) => {
   return typeof v === 'function' ? v(...args) : v;
 };
 let currentQuery = null; // query shown in the result pane; re-run when the language changes
-let refreshOffline = null; // redraws the offline box text
-let offlineBusy = false; // a download is running
 
 // ---------------------------------------------------------------------------
 // Status line and database loading
@@ -363,11 +346,10 @@ async function search(text, { push = true } = {}) {
   } catch (err) {
     if (seq !== searchSeq) return;
     console.error(err);
-    const offlineNow = !navigator.onLine;
     result.replaceChildren(
       h('div', { class: 'notfound' },
-        h('h2', null, offlineNow ? tr('offlineTitle') : tr('loadFailTitle')),
-        h('p', null, offlineNow ? tr('offlineHint') : tr('loadFailHint')),
+        h('h2', null, tr('loadFailTitle')),
+        h('p', null, tr('loadFailHint')),
         h('button', { type: 'button', class: 'btn', onclick: () => search(query, { push: false }) }, tr('tryAgain')),
       ),
     );
@@ -445,7 +427,6 @@ function setLang(next) {
   }
   try { localStorage.setItem('lang', next); } catch { /* storage unavailable */ }
   syncThemeButton();
-  if (refreshOffline && !offlineBusy) refreshOffline();
   // Re-render the open result so its messages follow the new language too.
   const typed = input.value.trim();
   if (currentQuery && (!typed || typed === currentQuery)) search(currentQuery, { push: false });
@@ -456,84 +437,7 @@ for (const b of document.querySelectorAll('[data-set-lang]')) {
 setLang(document.documentElement.dataset.lang === 'en' ? 'en' : 'vi');
 
 // ---------------------------------------------------------------------------
-// Offline download
-
-const mb = (bytes) => `${(bytes / 1048576).toFixed(1)} MB`;
-const LEGACY_CACHE = 'evd-db'; // the offline copy of the former SQLite version
-
-async function initOffline() {
-  const box = $('offline');
-  if (!offline.supported) return;
-  const text = $('offline-text');
-  const btn = $('offline-btn');
-  const removeBtn = $('offline-remove');
-  const progress = $('offline-progress');
-  box.hidden = false;
-  await navigator.serviceWorker.register(config.sw).catch((err) => console.warn('Service worker registration failed:', err));
-
-  const refresh = async () => {
-    const copy = await offline.downloaded().catch(() => null);
-    const done = Boolean(copy) && copy.version === config.dataVersion;
-    btn.hidden = done;
-    removeBtn.hidden = !copy;
-    progress.hidden = true;
-    btn.disabled = false;
-    text.textContent = done
-      ? tr('offlineReady', mb(config.dataBytes))
-      : tr('offlinePrompt', mb(config.dataGzipBytes), mb(config.dataBytes));
-    box.dataset.ready = String(done);
-  };
-  refreshOffline = refresh;
-
-  const download = async () => {
-    btn.disabled = true;
-    progress.hidden = false;
-    progress.value = 0;
-    offlineBusy = true;
-    try {
-      await offline.download({
-        shell: config.shell,
-        shellCache: `evd-shell-${config.version}`,
-        onProgress: (done, total) => {
-          progress.value = Math.round((done / total) * 100);
-          text.textContent = tr('downloading', progress.value);
-        },
-      });
-      await caches.delete(LEGACY_CACHE);
-    } catch (err) {
-      console.error(err);
-      offlineBusy = false;
-      await refresh();
-      text.textContent = tr('downloadFailed', err.message);
-      return;
-    }
-    offlineBusy = false;
-    await refresh();
-  };
-  btn.addEventListener('click', download);
-
-  removeBtn.addEventListener('click', async () => {
-    await offline.remove();
-    await caches.delete(LEGACY_CACHE);
-    await refresh();
-  });
-
-  await refresh();
-  // Someone who had downloaded the former format asked for offline use: fetch the new copy once.
-  if ((await caches.has(LEGACY_CACHE)) && navigator.onLine && !navigator.connection?.saveData) await download();
-}
-
-function connectivity() {
-  document.body.classList.toggle('is-offline', !navigator.onLine);
-  $('net').hidden = navigator.onLine;
-}
-window.addEventListener('online', connectivity);
-window.addEventListener('offline', connectivity);
-
-// ---------------------------------------------------------------------------
 // Start
 
-connectivity();
 route();
 if (!location.search && !coarsePointer) input.focus({ preventScroll: true });
-initOffline();

@@ -1,7 +1,7 @@
 // End-to-end smoke test in headless Chrome (puppeteer-core + an installed Chrome).
 //
-//   node scripts/test.mjs                 # builds nothing; serves web/dist locally, includes offline test
-//   node scripts/test.mjs <site-url>      # test a deployed site (offline phase skipped)
+//   node scripts/test.mjs                 # builds nothing; serves web/dist locally
+//   node scripts/test.mjs <site-url>      # test a deployed site
 //
 // Set CHROME_PATH if Chrome is not in the default location.
 import { spawn } from 'node:child_process';
@@ -209,42 +209,27 @@ const overflow = await page.evaluate(() => document.documentElement.scrollWidth 
 check('No horizontal overflow at 360px', overflow <= 0, `${overflow}px`);
 await page.setViewport({ width: 1280, height: 900 });
 
-// 9. Offline mode (local only: we can stop the server)
-if (!remote) {
-  await page.goto(SITE, { waitUntil: 'networkidle0' });
-  await page.waitForSelector('#offline:not([hidden]) #offline-btn:not([hidden])');
-  const dlMs = await timed(async () => {
-    await page.click('#offline-btn');
-    await page.waitForSelector('#offline[data-ready="true"]', { timeout: 120000 });
-  });
-  results.push(`INFO  offline download: ${dlMs} ms`);
-  check('Offline download completes', true);
-  await page.reload({ waitUntil: 'networkidle0' });
-  await stopServer();
-  await page.goto(`${SITE}?q=photon`, { waitUntil: 'domcontentloaded' });
-  await waitEntry();
-  check('Works with the server stopped (offline)', (await text('#result .hw')) === 'photon');
-  const offlineMs = await lookup('entropy');
-  check('Offline lookup of another word', (await text('#result .hw')) === 'entropy', `${offlineMs} ms`);
-  await startServer();
-  await page.reload({ waitUntil: 'networkidle0' });
-  await page.click('#offline-remove');
-  await page.waitForSelector('#offline[data-ready="false"]');
-  check('Remove offline data', true);
-
-  // A visitor who had downloaded the former SQLite copy gets the new one without pressing anything.
-  await page.evaluate(async () => { await (await caches.open('evd-db')).put('/data/old.sqlite3', new Response('x')); });
-  await page.reload({ waitUntil: 'domcontentloaded' });
-  await page.waitForSelector('#offline[data-ready="true"]', { timeout: 120000 });
-  await page.waitForFunction(async () => !(await caches.has('evd-db')));
-  check('Former offline copy is migrated', true);
-}
+// 9. The former offline mode is gone, and what it left in a returning browser is removed
+await page.goto(SITE, { waitUntil: 'networkidle0' });
+check('No offline section, and no service worker on a fresh visit', await page.evaluate(
+  async () => !document.querySelector('#offline') && !(await navigator.serviceWorker.getRegistration()),
+));
+await page.evaluate(async () => {
+  for (const name of ['evd-data', 'evd-db', 'evd-shell-old', 'unrelated']) await (await caches.open(name)).put('x', new Response('x'));
+  await navigator.serviceWorker.register('sw.js'); // the address the former worker was registered at
+});
+await page.waitForFunction(
+  async () => (await caches.keys()).join() === 'unrelated' && !(await navigator.serviceWorker.getRegistration()),
+  { timeout: 15000, polling: 200 },
+);
+check('Former offline caches and worker are removed, other caches kept', true);
+await page.evaluate(() => caches.delete('unrelated'));
 
 } catch (err) {
   check('Test run completed', false, `${err.message.split('\n')[0]} | url=${page.url()} | q=${await page.$eval('#q', (e) => e.value).catch(() => '?')} | result=${(await text('#result')).slice(0, 80)}`);
 }
 
-const relevantErrors = consoleErrors.filter((e) => !/Failed to load resource|ERR_CONNECTION_REFUSED|ERR_INTERNET_DISCONNECTED/.test(e));
+const relevantErrors = consoleErrors.filter((e) => !/Failed to load resource/.test(e));
 check('No console errors', relevantErrors.length === 0, relevantErrors.slice(0, 3).join(' | '));
 
 await browser.close();

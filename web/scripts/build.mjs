@@ -1,7 +1,7 @@
 // Build the static site into web/dist.
 //
 //   pnpm run build:db  derive the search data from ../dictionary_en_vi.db (../core/build-data.mjs)
-//   pnpm run build     bundle JS/CSS, copy assets, render HTML, sitemap and service worker
+//   pnpm run build     bundle JS/CSS, copy assets, render HTML and sitemap
 //   EVD_DEV=1          used by scripts/dev.mjs: unminified bundle with inline source maps
 //
 // All URLs are relative, so the site also works under a sub-path or on a local server.
@@ -70,13 +70,12 @@ for (const f of fs.readdirSync(path.join(root, 'public'))) {
   fs.copyFileSync(path.join(root, 'public', f), path.join(dist, f));
 }
 
-// 5. Version / dates
+// 5. Dates
 let dataDate = new Date().toISOString().slice(0, 10);
 try {
   dataDate = execSync('git log -1 --format=%cs -- dictionary_en_vi.db', { cwd: repoRoot }).toString().trim() || dataDate;
 } catch { /* not a git checkout */ }
 const buildDate = new Date().toISOString().slice(0, 10);
-const version = hash(appJs + css + data.version);
 
 // 6. Structured data (only verifiable facts)
 const description = 'Free English–Vietnamese online dictionary with Vietnamese definitions, IPA pronunciation, parts of speech and example sentences, backed by an open-source SQLite database.';
@@ -149,15 +148,6 @@ const jsonld = {
 };
 
 // 7. HTML
-const config = {
-  data: 'data/',
-  dataVersion: data.version,
-  dataBytes: data.bytes,
-  dataGzipBytes: data.gzipBytes,
-  sw: 'sw.js',
-  version,
-  shell: ['./', appPath, 'favicon.svg', 'icon-192.png', 'manifest.webmanifest'],
-};
 const vars = {
   SITE,
   REPO,
@@ -165,7 +155,6 @@ const vars = {
   CSS: css,
   APP_JS: appPath,
   JSONLD: JSON.stringify(jsonld).replace(/</g, '\\u003c'),
-  CONFIG: JSON.stringify(config),
   WORDS: fmt(stats.words),
   WORDS_SHORT: `${Math.floor(stats.words / 1000)},000+`,
   SENSES: fmt(stats.senses),
@@ -182,19 +171,15 @@ const render = (tpl) => tpl.replace(/\{\{(\w+)\}\}/g, (_, k) => {
 write('index.html', render(fs.readFileSync(path.join(root, 'index.html'), 'utf8')));
 write('404.html', render(fs.readFileSync(path.join(root, '404.html'), 'utf8')));
 
-// 8. Service worker (must live at the site root to control the whole scope)
-write('sw.js', fs.readFileSync(path.join(root, 'src', 'sw.js'), 'utf8').replace('__VERSION__', version));
-
-// 9. Sitemap
+// 8. Sitemap
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>${SITE}</loc><lastmod>${buildDate}</lastmod></url>
 </urlset>
 `);
 
-// 10. Report
+// 9. Report
 const size = (rel) => fs.statSync(path.join(dist, rel)).size;
-console.log(`version ${version}`);
 for (const rel of ['index.html', appPath, 'data/index.json']) {
   console.log(`${rel.padEnd(42)} ${(size(rel) / 1024).toFixed(1).padStart(9)} KiB`);
 }

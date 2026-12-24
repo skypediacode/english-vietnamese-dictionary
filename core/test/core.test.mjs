@@ -5,7 +5,6 @@ import { after, describe, it } from 'node:test';
 import { buildData } from '../build-data.mjs';
 import { createDictionary } from '../dictionary.js';
 import { baseForms, groupSenses, markHeadword, pronunciations } from '../entry.js';
-import { createOfflineStore } from '../offline.js';
 import { compare, fold } from '../text.js';
 import { fixture } from './fixture.mjs';
 
@@ -156,67 +155,5 @@ describe('entry presentation', () => {
   it('derives base forms', () => {
     assert.ok(baseForms('studies').includes('study'));
     assert.ok(baseForms('running').includes('run'));
-  });
-});
-
-describe('offline copy', () => {
-  const f = fixture({ shardBytes: 400 });
-  after(f.cleanup);
-
-  // Just enough of Cache Storage.
-  const stores = new Map();
-  const open = async (name) => {
-    if (!stores.has(name)) stores.set(name, new Map());
-    const map = stores.get(name);
-    return {
-      match: async (url) => map.get(url)?.clone(),
-      put: async (url, res) => void map.set(url, res),
-      addAll: async (urls) => urls.forEach((u) => map.set(u, new Response(u))),
-      keys: async () => [...map.keys()].map((url) => ({ url })),
-      delete: async (req) => map.delete(req.url),
-    };
-  };
-  const base = 'https://example.test';
-  const local = (url) => String(url).replace(base, '');
-  let online = true;
-  globalThis.window = { caches: true };
-  Object.defineProperty(globalThis, 'navigator', { value: { serviceWorker: {} }, configurable: true });
-  globalThis.document = { baseURI: `${base}/` };
-  globalThis.caches = {
-    open,
-    match: async (url, { cacheName }) => stores.get(cacheName)?.get(url)?.clone(),
-    delete: async (name) => stores.delete(name),
-  };
-  const realFetch = globalThis.fetch;
-  globalThis.fetch = (url) => (online ? f.fetch(local(url)) : Promise.reject(new TypeError('offline')));
-  after(() => {
-    globalThis.fetch = realFetch;
-  });
-
-  it('downloads everything and then answers without a network', async () => {
-    const store = createOfflineStore({ baseUrl: '/data/' });
-    assert.equal(await store.downloaded(), null);
-    let progress = [];
-    await store.download({ onProgress: (done, total) => progress.push(done / total) });
-    assert.equal(progress.length, f.index.shards.length);
-    assert.equal(progress.at(-1), 1);
-    assert.equal((await store.downloaded()).version, f.index.version);
-
-    online = false;
-    const d = createDictionary({ baseUrl: '/data/', fetch: store.fetch });
-    assert.deepEqual(words(await d.lookup('photon')), ['photon']);
-    assert.deepEqual(await d.related('give'), ['give in', 'give up', 'give-and-take']);
-    await store.remove();
-    assert.equal(await store.downloaded(), null);
-    online = true;
-  });
-
-  it('is not marked as downloaded when a shard fails', async () => {
-    const store = createOfflineStore({ baseUrl: '/data/' });
-    const good = globalThis.fetch;
-    globalThis.fetch = (url) => (String(url).endsWith('/1.json') ? Promise.resolve(new Response('', { status: 503 })) : good(url));
-    await assert.rejects(store.download(), /HTTP 503/);
-    assert.equal(await store.downloaded(), null);
-    globalThis.fetch = good;
   });
 });
