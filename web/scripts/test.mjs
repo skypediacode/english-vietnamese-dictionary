@@ -42,18 +42,10 @@ const consoleErrors = [];
 page.on('console', (m) => { if (m.type() === 'error') consoleErrors.push(m.text()); });
 page.on('pageerror', (e) => consoleErrors.push(String(e)));
 
-// Database traffic, as counted by sql.js-httpvfs inside the worker (cumulative per page load).
-let dbRequests = 0;
-let dbBytes = 0;
-let base = { totalRequests: 0, totalFetchedBytes: 0 };
-const workerStats = () => page.evaluate(() => window.evdStats?.().catch(() => null) ?? null)
-  .then((s) => s || { totalRequests: 0, totalFetchedBytes: 0 });
-const resetNet = async () => { base = await workerStats(); };
-const readNet = async () => {
-  const s = await workerStats();
-  dbRequests = s.totalRequests - base.totalRequests;
-  dbBytes = s.totalFetchedBytes - base.totalFetchedBytes;
-};
+// Dictionary data requests (index.json and shards) made by the page.
+let dataRequests = 0;
+page.on('request', (r) => { if (new URL(r.url()).pathname.startsWith('/data/')) dataRequests++; });
+const resetNet = async () => { dataRequests = 0; };
 
 const text = (sel) => page.$eval(sel, (el) => el.textContent.trim()).catch(() => '');
 const waitEntry = () => page.waitForFunction(
@@ -79,8 +71,8 @@ check('Vietnamese definition shown', (await text('#result .def')).startsWith('Đ
 check('Example sentence shown with headword emphasised', (await text('#result .ex b')) === 'beautiful');
 check('Part of speech label', (await text('#result .pos')).startsWith('adjective'));
 check('Title updated', (await page.title()).startsWith('beautiful'));
-await readNet();
-results.push(`INFO  cold load + first lookup: ${coldMs} ms, ${dbRequests} DB range requests, ${(dbBytes / 1024).toFixed(1)} KiB of database transferred`);
+results.push(`INFO  cold load + first lookup: ${coldMs} ms, ${dataRequests} data requests`);
+check('A cold lookup needs only the index, one shard and the related expressions', dataRequests <= 4, String(dataRequests));
 
 // 2. Typing → autocomplete → keyboard selection
 await resetNet();
@@ -101,8 +93,7 @@ await page.keyboard.press('Enter');
 await page.waitForFunction(() => document.querySelector('#result .hw')?.textContent === 'serendipity');
 check('Enter searches the typed word', (await text('#result .hw')) === 'serendipity');
 check('URL updated with ?q=', new URL(page.url()).searchParams.get('q') === 'serendipity');
-await readNet();
-results.push(`INFO  autocomplete + lookup: ${dbRequests} DB range requests, ${(dbBytes / 1024).toFixed(1)} KiB`);
+results.push(`INFO  autocomplete + lookup: ${dataRequests} data requests`);
 
 // 3. Warm lookups
 async function lookup(word) {
@@ -125,13 +116,11 @@ const runGroups = await page.$$eval('#result .pos', (els) => els.map((e) => e.fi
 check('"run": all 69 senses rendered', runSenses === 69, String(runSenses));
 check('"run": grouped by part of speech', runGroups.length >= 2, runGroups.join(', '));
 check('"run": related expressions listed', (await page.$$('#result .related li')).length > 0);
-await readNet();
-results.push(`INFO  warm lookup "run": ${runMs} ms, ${dbRequests} requests, ${(dbBytes / 1024).toFixed(1)} KiB`);
+results.push(`INFO  warm lookup "run": ${runMs} ms, ${dataRequests} requests`);
 
 await resetNet();
 const repeatMs = await lookup('beautiful');
-await readNet();
-results.push(`INFO  repeated lookup "beautiful": ${repeatMs} ms, ${dbRequests} requests (0 expected: pages cached in worker)`);
+check('A repeated lookup needs no request', dataRequests === 0, `${repeatMs} ms`);
 
 await lookup('give up');
 check('Multi-word expression "give up"', (await text('#result .hw')) === 'give up');
@@ -228,8 +217,7 @@ if (!remote) {
     await page.click('#offline-btn');
     await page.waitForSelector('#offline[data-ready="true"]', { timeout: 120000 });
   });
-  await readNet();
-results.push(`INFO  offline download: ${dlMs} ms`);
+  results.push(`INFO  offline download: ${dlMs} ms`);
   check('Offline download completes', true);
   await page.reload({ waitUntil: 'networkidle0' });
   await stopServer();
@@ -243,6 +231,13 @@ results.push(`INFO  offline download: ${dlMs} ms`);
   await page.click('#offline-remove');
   await page.waitForSelector('#offline[data-ready="false"]');
   check('Remove offline data', true);
+
+  // A visitor who had downloaded the former SQLite copy gets the new one without pressing anything.
+  await page.evaluate(async () => { await (await caches.open('evd-db')).put('/data/old.sqlite3', new Response('x')); });
+  await page.reload({ waitUntil: 'domcontentloaded' });
+  await page.waitForSelector('#offline[data-ready="true"]', { timeout: 120000 });
+  await page.waitForFunction(async () => !(await caches.has('evd-db')));
+  check('Former offline copy is migrated', true);
 }
 
 } catch (err) {

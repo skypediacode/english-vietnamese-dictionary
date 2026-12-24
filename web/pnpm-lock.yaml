@@ -7,10 +7,6 @@ settings:
 importers:
 
   .:
-    dependencies:
-      sql.js-httpvfs:
-        specifier: 0.8.12
-        version: 0.8.12
     devDependencies:
       esbuild:
         specifier: 0.28.2
@@ -208,9 +204,6 @@ packages:
     resolution: {integrity: sha512-k7ndgKhwoQveBL+/1tqGJYNz097I7WOvwbmmU2AR5+magtbjPWQTS1C5vzGkBC8Ym8UWRzfKUzUUqFLypY4Q+w==}
     engines: {node: '>=20'}
 
-  comlink@4.4.2:
-    resolution: {integrity: sha512-OxGdvBmJuNKSCMO4NTl1L47VRp6xn2wG4F/2hYzB6tiCb709otOxtEYCSvK80PtjODfXXZu8ds+Nw5kVCjqd2g==}
-
   devtools-protocol@0.0.1724436:
     resolution: {integrity: sha512-GcO1782pvzpmY4pQO1zjr8WZ95Wv8GodOs0v5J9QWwLGulTzfYIYECEd9iUsnqJmcehu+VMKxZquvjY8T2jhAA==}
 
@@ -244,9 +237,6 @@ packages:
   puppeteer-core@25.19.0:
     resolution: {integrity: sha512-F4pw8kpSczJS3TCHBw7/qskDxv4cMj09oOv7BwhHGYOerxLF1Sk2t4tpWlLvy6Vx/mM6TuqkDj4j0j3PRN1FiA==}
     engines: {node: '>=22.12.0'}
-
-  sql.js-httpvfs@0.8.12:
-    resolution: {integrity: sha512-lcEBc2q0psFRfdCx8Di22oUIkkv5MUIaVO/fGCj/Jjx6YQDKVylQEcjd7NSSbmINHTRwVkm/vWP8uuevT7Rkkw==}
 
   string-width@7.2.0:
     resolution: {integrity: sha512-tsaTIkKW9b4N+AEj+SVA+WhJzV7/zMhcSu78mLKWSk7cXMOSHsBKFWUs0fWwq8QyK3MgJBQRX6Gbi4kYbdvGkQ==}
@@ -398,8 +388,6 @@ snapshots:
       strip-ansi: 7.2.0
       wrap-ansi: 9.0.2
 
-  comlink@4.4.2: {}
-
   devtools-protocol@0.0.1724436: {}
 
   emoji-regex@10.6.0: {}
@@ -456,10 +444,6 @@ snapshots:
       - proxy-agent
       - utf-8-validate
       - yauzl
-
-  sql.js-httpvfs@0.8.12:
-    dependencies:
-      comlink: 4.4.2
 
   string-width@7.2.0:
     dependencies:

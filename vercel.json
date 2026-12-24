@@ -1,5 +1,15 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "buildCommand": "cd web && npx --yes pnpm@10.22.0 install --frozen-lockfile && npx --yes pnpm@10.22.0 run build:db && npx --yes pnpm@10.22.0 run build",
-  "outputDirectory": "web/dist"
+  "outputDirectory": "web/dist",
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    },
+    {
+      "source": "/data/:version([0-9a-f]+)/:file",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    }
+  ]
 }

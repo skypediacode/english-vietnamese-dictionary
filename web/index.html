@@ -37,6 +37,7 @@
 <script type="application/ld+json">{{JSONLD}}</script>
 <script type="application/json" id="app-config">{{CONFIG}}</script>
 <script type="module" src="{{APP_JS}}"></script>
+<script>if(/[?&]q=/.test(location.search)){var p=document.createElement('link');p.rel='preload';p.as='fetch';p.crossOrigin='anonymous';p.href='data/index.json';document.head.appendChild(p)}</script>
 </head>
 <body>
 <a class="skip" href="#q"><span data-lang="en">Skip to search</span><span data-lang="vi" lang="vi">Bỏ qua, chuyển đến ô tìm kiếm</span></a>

@@ -1,124 +1,87 @@
 # Website: English–Vietnamese online dictionary
 
-Source of **https://tudienenvi.vercel.app/**, a static, client-side dictionary hosted on Vercel. There is no backend, API key or account, and no framework: just HTML, CSS and vanilla JavaScript modules.
+Source of **https://tudienenvi.vercel.app/**, a static, client-side dictionary hosted on Vercel. There is no backend, API key or account, and no framework: just HTML, CSS and vanilla JavaScript modules. Data building and search are in [`../core/`](../core/README.md), shared with https://skypedia.top/tu-dien.
 
 ```text
+core/                     shared with Skypedia: data builder, search client, offline copy, speech
 web/
 ├── index.html            page template (static, indexable content + JSON-LD)
 ├── 404.html              not-found page (served for unknown URLs)
 ├── src/
 │   ├── main.js           UI: search, autocomplete, entry rendering, history, theme, offline UI
-│   ├── db.js             SQL queries (runs through the SQLite worker)
-│   ├── speech.js         pronunciation with the Web Speech API
-│   ├── offline.js        optional offline download (Cache Storage)
-│   ├── sw.js             service worker (offline pages + Range responses from cache)
+│   ├── sw.js             service worker (the page and its assets offline)
 │   └── styles.css        light/dark theme, responsive layout
 ├── public/               favicon, icons, social image, manifest, robots.txt
 └── scripts/
-    ├── build_web_db.py   derive the web database from ../dictionary_en_vi.db
-    ├── build.mjs         bundle (esbuild), hash assets, render HTML/sitemap/SW
-    ├── serve.mjs         local server that mimics a static host (Range, gzip)
+    ├── build.mjs         bundle (esbuild), hash assets, copy data, render HTML/sitemap/SW
+    ├── serve.mjs         local static server
     ├── test.mjs          end-to-end checks in headless Chrome
     └── make_images.py    regenerate icons and og-image.png (Pillow)
 ```
 
 ## Build and run locally
 
-Requires Node.js 20+, pnpm 10 and Python 3.9+. The repo pins pnpm through the `packageManager` field, so Corepack (`corepack enable`) picks the right version automatically.
+Requires Node.js 22.13+ (for `node:sqlite`) and pnpm 10. The repo pins pnpm through the `packageManager` field, so Corepack (`corepack enable`) picks the right version automatically.
 
 ```bash
 cd web
 pnpm install --frozen-lockfile
-pnpm run build:db  # → .cache/data/dict-<hash>.sqlite3 (~2 s)
+pnpm run build:db  # → .cache/data/ (index.json and shards, ~2 s)
 pnpm run build     # → dist/
 pnpm run dev       # http://localhost:8080/ with rebuild on save and live reload (unminified, source maps)
 pnpm run serve     # http://localhost:8080/
+pnpm run test:core # unit and parity tests of ../core
 pnpm test          # headless Chrome; set CHROME_PATH if Chrome is not in the default location
 node scripts/test.mjs https://tudienenvi.vercel.app/   # test the live site
 ```
 
-Hosting is on Vercel. The root [`vercel.json`](../vercel.json) runs `build:db` and `build` and publishes `web/dist`, so nothing generated is committed. The Vercel project is `tudienenvi`, served at https://tudienenvi.vercel.app/.
+Hosting is on Vercel. The root [`vercel.json`](../vercel.json) runs `build:db` and `build`, publishes `web/dist` and marks hashed assets and data as immutable, so nothing generated is committed. The Vercel project is `tudienenvi`.
 
 ## Architecture
 
-### Data: a derived, read-only web database
+### Data: prebuilt, sorted shards
 
-`dictionary_en_vi.db` stays the authoritative, unmodified dataset. At build time `build_web_db.py` opens it read-only and writes a compact copy optimised for remote access:
+`dictionary_en_vi.db` stays the authoritative, unmodified dataset. At build time `core/build-data.mjs` opens it read-only and writes every entry, sorted by case-folded headword, into JSON shards of about 48 KiB plus an index of first keys. The format is described in [`core/README.md`](../core/README.md).
 
-| Table | Purpose |
+The browser needs one `index.json` (about 3 KB compressed) per visit and then only the shards its queries touch (about 14 KB each). Shards already parsed stay in memory, so typing within one region of the alphabet costs no requests. Parsing a shard takes about a millisecond, so there is no Web Worker.
+
+**Why the change (December 2026).** The site used SQLite compiled to WebAssembly (sql.js-httpvfs) reading database pages with HTTP Range requests. Measurements showed that the cost was not client-side rendering (the page was already static) but the data path: a 0.5 MB engine download before the first result, then several Range requests one after another for every lookup, all revalidated on every visit. The library has not been maintained since 2022 and needed a source patch to work on Vercel.
+
+| Alternative | Why not |
 | --- | --- |
-| `entry(id, word, data)` | One row per headword. `data` is JSON with the pronunciations (`i`) and senses (`s`: POS, definition, example) **in source order** (`pronunciations.id`, `word_definitions.id`). |
-| `lookup(key, word, id)` `WITHOUT ROWID` | `key` is the case-folded, NFC-normalised headword. Used for exact lookup, prefix autocomplete and related expressions. |
+| Whole database or whole index in memory | megabytes before the first result |
+| One static file per headword | over 100,000 files |
+| A search API | needs a backend for read-only data |
 
-Why the extra step:
+### Caching
 
-- The source file uses **WAL journal mode**, which the WASM VFS cannot open. The web copy uses `journal_mode=DELETE`.
-- Headwords are **mixed-case** (`May`/`may`, `Monday`). The source index is case-sensitive, so a case-insensitive `LIKE` scans the whole table. `lookup.key` gives index range scans instead.
-- A lookup in the normalised schema touches four tables (and their indexes) on scattered pages. In the web copy it touches two B-trees, so fewer HTTP requests are needed.
-- The derived file is smaller: 27.7 MiB, versus 42.9 MiB for the source.
-
-Every query is a primary-key search (checked with `EXPLAIN QUERY PLAN`):
-
-| Query | Plan |
-| --- | --- |
-| exact lookup | `SEARCH l USING PRIMARY KEY (key=?)` → `SEARCH e USING INTEGER PRIMARY KEY` |
-| autocomplete `key >= ? AND key < ?` | `SEARCH lookup USING PRIMARY KEY (key>? AND key<?)` |
-| related expressions (`give ` … `give!`) | `SEARCH lookup USING PRIMARY KEY (key>? AND key<?)` |
-
-All queries are parameterised.
-
-### SQLite in the browser: HTTP Range requests
-
-[sql.js-httpvfs](https://github.com/phiresky/sql.js-httpvfs) 0.8.12 runs SQLite (WASM) in a **dedicated Web Worker**. The worker fetches 4 KiB database pages with synchronous Range requests, so the main thread never blocks. The engine (82 KiB worker + 1.2 MiB WASM, 0.5 MiB gzipped) loads lazily, when the search box gets focus or a `?q=` URL is opened.
-
-**Alternatives evaluated**
-
-| | HTTP Range (chosen) | Full download (sql.js) |
-| --- | --- | --- |
-| Data before the first result | **~32 KiB** | 8.7 MiB gzip (27.7 MiB in memory) |
-| Warm lookup latency | 100–210 ms (network round trips) | ~5 ms |
-| Memory | small page cache | whole DB in the WASM heap |
-| Offline | optional download (below) | after the first visit |
-
-For a dictionary, most visits are a handful of lookups, so the Range approach wins clearly. The optional offline download covers heavy and offline users. Note that sql.js-httpvfs has not been updated since 2022. It works in all modern browsers, but if it ever needs replacing, the query layer (`src/db.js`) is the only module that talks to it.
-
-**Static host behaviour (verified on the live Vercel site):**
-
-- `Accept-Ranges: bytes`; Range requests return `206 Partial Content` with a correct `Content-Range` on the **raw** bytes. Browsers send Range requests with `Accept-Encoding: identity`.
-- Requests without a Range header, including HEAD, are **gzip-encoded**. `Content-Length` is then the compressed size (9.1 MB instead of 29 MB). sql.js-httpvfs learns the file size from a HEAD request, so the deployed site first failed with "database could not be loaded". The fix: the known size is passed in the config (`databaseLengthBytes`), with a small, asserted build-time patch so "full" server mode accepts it (see `scripts/build.mjs`). `serve.mjs` reproduces this gzip behaviour so local tests catch regressions.
-- `.wasm` is served as `application/wasm` (gzip), enabling streaming compilation.
-- Every file has `Cache-Control: max-age=600`. Assets and the database have **content-hashed filenames**, so a new database or code version always gets a new URL and stale caches are never used.
+Assets and `data/<version>/*` have content-derived URLs and are served with `Cache-Control: public, max-age=31536000, immutable`. `index.json` and the pages are revalidated. A tab left open across a data deployment reloads the index when a shard it lists is gone.
 
 ### Offline mode (optional)
 
-Nothing large is downloaded unless the user presses **Download for offline use**. The page then fetches the database once (about 8.7 MiB over the network, since fetch transparently decompresses the gzip) and stores it in Cache Storage. It also asks the browser for persistent storage.
-
-The service worker answers the worker's HEAD and Range requests by slicing the cached file, so the same SQLite code path works online and offline. Pages are network-first with a cached fallback, so `?q=` links open offline, and hashed assets are cache-first. When a new database version is deployed, the service worker deletes the outdated offline copy; the panel then offers the download again. **Remove offline data** deletes the copy.
+Nothing large is downloaded unless the user presses **Download for offline use**. The page then stores every shard in Cache Storage (about 7 MB over the network, 23 MB on the device) and asks for persistent storage. The search client reads that copy first, so the same code runs online and offline; the service worker only keeps the page and its assets available. When new data is deployed the old copy keeps working offline and the panel offers the new one. Visitors who had downloaded the former SQLite copy get the new one once, automatically.
 
 ### Search behaviour
 
 - Input is NFC-normalised, curly apostrophes are mapped to `'`, whitespace is collapsed and the text is lower-cased, so `MONDAY` finds both `Monday` and `monday`.
-- Autocomplete is debounced (120 ms) with a sequence guard, so a slow response never replaces a newer one.
+- Autocomplete is debounced (80 ms) with a sequence guard, so a slow response never replaces a newer one.
 - Keyboard: ↑/↓ move through suggestions, Enter searches, Escape closes. It is an ARIA combobox/listbox.
 - No exact match: suggests **existing** base forms (simple suffix rules such as *-ies → -y*, *-ing*, *-er/-est*), then headwords that share the longest prefix. Nothing is invented; every suggestion is a real headword.
 - Senses are grouped by part of speech in order of first appearance; within a group the source order is kept. Identical duplicate IPA rows are shown once. No definitions, IPA or translations are generated; the database has no example translations, so none are shown.
 
-## Measurements (live site, December 2026)
+## Measurements
 
-Headless Chrome on a home connection in Vietnam (CDN edge: Hong Kong):
+Headless Chrome, local static server with a fixed 100 ms delay and a shared 12 Mbit/s link, Brotli, median of 5 runs (December 2026). Same harness before and after.
 
-| Metric | Result |
-| --- | --- |
-| Initial HTML+JS (gzip) | ~17 KiB (`index.html` 8 KiB with inlined CSS, app JS 9 KiB) |
-| Cold `?q=beautiful`: entry visible after DOMContentLoaded | 0.4–1.1 s (includes the 0.5 MiB engine download) |
-| DB data for the first lookup | 7 Range requests, 32 KiB |
-| Autocomplete + lookup | 4 requests, 16 KiB |
-| Warm lookup of a new word | 100–210 ms |
-| Repeated lookup (pages cached in the worker) | ~30 ms, 0 requests |
-| Repeat visit with HTTP cache | entry visible in ~0.3 s |
-| Offline download | 29,052,928 bytes stored; offline lookup ~40 ms |
-| Lighthouse (mobile and desktop) | Performance 100 · Accessibility 100 · Best Practices 100 · SEO 100 |
-| Lighthouse mobile | FCP 0.8 s, LCP 0.8 s, TBT 0 ms, CLS 0 |
+| Metric | SQLite + WASM | Shards |
+| --- | --- | --- |
+| Home page: transferred / first contentful paint | 19.5 KiB / 188 ms | 16.6 KiB / 188 ms |
+| First suggestions after typing | 1254 ms, 483 KiB | 238 ms, 17 KiB |
+| Lookup of a new word | 573 ms, 6 requests | 123 ms, 2 requests |
+| Cold `?q=` link: entry visible | 1748 ms, 511 KiB | 381 ms, 36 KiB |
+| Reload of the same link | 1274 ms, 13 requests | 230 ms, 3 requests |
+
+Layout shift was 0 and long tasks 0 ms in both.
 
 ## SEO notes
 

@@ -1,8 +1,13 @@
-import * as db from './db.js';
-import * as speech from './speech.js';
-import * as offline from './offline.js';
+// Page script. Data loading, search, entry grouping, speech and the offline copy live in ../../core,
+// shared with https://skypedia.top/tu-dien.
+import { createDictionary, fold } from '../../core/dictionary.js';
+import { groupSenses, markHeadword, pronunciations } from '../../core/entry.js';
+import { createOfflineStore } from '../../core/offline.js';
+import * as speech from '../../core/speech.js';
 
 const config = JSON.parse(document.getElementById('app-config').textContent);
+const offline = createOfflineStore({ baseUrl: config.data });
+const dict = createDictionary({ baseUrl: config.data, fetch: offline.fetch });
 const $ = (id) => document.getElementById(id);
 
 const form = $('search');
@@ -39,30 +44,6 @@ const icon = (path) => {
   return svg;
 };
 const SPEAKER = '<path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>';
-
-// ---------------------------------------------------------------------------
-// Parts of speech. The database uses single-letter codes inherited from the
-// upstream data plus a few spelled-out labels added by later enrichments.
-const POS = {
-  N: ['noun', 'danh từ'], noun: ['noun', 'danh từ'], n: ['noun', 'danh từ'],
-  V: ['verb', 'động từ'], verb: ['verb', 'động từ'],
-  A: ['adjective', 'tính từ'], adj: ['adjective', 'tính từ'],
-  D: ['adverb', 'phó từ'], adv: ['adverb', 'phó từ'],
-  E: ['preposition', 'giới từ'],
-  C: ['conjunction', 'liên từ'],
-  P: ['pronoun', 'đại từ'], pron: ['pronoun', 'đại từ'],
-  O: ['interjection', 'thán từ'],
-  M: ['numeral', 'số từ'],
-  Z: ['affix', 'phụ tố'], prefix: ['prefix', 'tiền tố'],
-  S: ['phrase', 'cụm từ'], phrase: ['phrase', 'cụm từ'],
-  idiom: ['idiom', 'thành ngữ'],
-  name: ['proper noun', 'danh từ riêng'],
-  abbrev: ['abbreviation', 'từ viết tắt'],
-  X: ['other', 'khác'],
-};
-const posLabel = (code) => POS[code] || (code ? [code, ''] : ['other', 'khác']);
-
-const REGION = { uk: 'UK', UK: 'UK', BrE: 'UK', 'Received-Pronunciation': 'UK', US: 'US', NAmE: 'US', 'General-American': 'US' };
 
 // ---------------------------------------------------------------------------
 // Interface strings written by the script. The language is the one chosen on
@@ -138,11 +119,10 @@ function setStatus(text, kind = '') {
   statusEl.dataset.kind = kind;
 }
 
-let dbOpened = false;
-function ensureDb() {
-  return db.open(config).then((w) => {
-    dbOpened = true;
-    return w;
+let indexLoaded = false;
+function ensureDictionary() {
+  return dict.ready().then(() => {
+    indexLoaded = true;
   });
 }
 
@@ -168,7 +148,7 @@ function renderList(items, typed) {
   active = -1;
   input.removeAttribute('aria-activedescendant');
   if (!items.length) return closeList();
-  const n = db.fold(typed).length;
+  const n = fold(typed).length;
   list.replaceChildren(
     ...items.map((word, i) =>
       h('li', {
@@ -196,10 +176,9 @@ function highlight(i) {
 async function updateSuggestions() {
   const typed = input.value;
   const seq = ++suggestSeq;
-  if (!db.fold(typed)) return closeList();
+  if (!fold(typed)) return closeList();
   try {
-    await ensureDb();
-    const items = await db.suggest(typed, 8);
+    const items = await dict.suggest(typed, 8);
     if (seq === suggestSeq && input.value === typed) renderList(items, typed);
   } catch {
     if (seq === suggestSeq) closeList();
@@ -209,7 +188,7 @@ async function updateSuggestions() {
 input.addEventListener('input', () => {
   clearBtn.hidden = !input.value;
   clearTimeout(debounceTimer);
-  debounceTimer = setTimeout(updateSuggestions, 120);
+  debounceTimer = setTimeout(updateSuggestions, 80);
 });
 
 input.addEventListener('keydown', (e) => {
@@ -234,12 +213,12 @@ input.addEventListener('keydown', (e) => {
 
 input.addEventListener('blur', () => setTimeout(closeList, 100));
 for (const ev of ['focus', 'pointerenter', 'touchstart']) {
-  input.addEventListener(ev, () => ensureDb().catch(() => {}), { once: true, passive: true });
+  input.addEventListener(ev, () => ensureDictionary().catch(() => {}), { once: true, passive: true });
 }
 
 form.addEventListener('submit', (e) => {
   e.preventDefault();
-  if (db.fold(input.value)) search(input.value);
+  if (fold(input.value)) search(input.value);
 });
 
 clearBtn.addEventListener('click', () => {
@@ -252,50 +231,31 @@ clearBtn.addEventListener('click', () => {
 // ---------------------------------------------------------------------------
 // Entry rendering
 
-function escapeRe(s) {
-  return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-}
-
 /** Example sentence with occurrences of the headword emphasised. */
 function exampleNode(text, word) {
-  const p = h('p', { class: 'ex', lang: 'en' });
-  let re = null;
-  try {
-    re = new RegExp(`(?<![\\p{L}])(${escapeRe(word)})(?![\\p{L}])`, 'giu');
-  } catch {
-    /* lookbehind unsupported: plain text */
-  }
-  if (!re) {
-    p.textContent = text;
-    return p;
-  }
-  let last = 0;
-  for (const m of text.matchAll(re)) {
-    p.append(text.slice(last, m.index), h('b', null, m[0]));
-    last = m.index + m[0].length;
-  }
-  p.append(text.slice(last));
-  return p;
+  return h('p', { class: 'ex', lang: 'en' }, markHeadword(text, word).map((part) => (part.hit ? h('b', null, part.text) : part.text)));
 }
 
 function speakButtons(word) {
-  const wrap = h('div', { class: 'speak' });
-  const fill = () => {
-    wrap.replaceChildren(
-      ...speech.accents().map((a) =>
-        h('button', {
-          type: 'button',
-          class: 'speak-btn',
-          'aria-label': a.id === 'EN' ? tr('listenWord', word) : tr('listenAccent', word, tr(a.id === 'UK' ? 'british' : 'american')),
-          onclick: () => speech.speak(word, a.voice),
-        }, icon(SPEAKER), a.id === 'EN' ? tr('listen') : a.label),
-      ),
-    );
-  };
-  fill();
-  speech.onVoicesChanged(fill);
+  const wrap = h('div', { class: 'speak', 'data-word': word });
+  fillSpeakButtons(wrap);
   return wrap;
 }
+
+function fillSpeakButtons(wrap) {
+  const word = wrap.dataset.word;
+  wrap.replaceChildren(
+    ...speech.accents().map((a) =>
+      h('button', {
+        type: 'button',
+        class: 'speak-btn',
+        'aria-label': a.id === 'EN' ? tr('listenWord', word) : tr('listenAccent', word, tr(a.id === 'UK' ? 'british' : 'american')),
+        onclick: () => speech.speak(word, a.voice),
+      }, icon(SPEAKER), a.id === 'EN' ? tr('listen') : a.id),
+    ),
+  );
+}
+speech.onVoicesChanged(() => result.querySelectorAll('.speak').forEach(fillSpeakButtons));
 
 function wordLink(word) {
   const href = `?${new URLSearchParams({ q: word })}`;
@@ -311,34 +271,19 @@ function wordLink(word) {
 }
 
 function renderEntry(entry) {
-  // Identical (IPA, region) pairs can occur twice in the source data; show each once.
-  const seen = new Set();
-  const uniq = (entry.i || []).filter(([ipa, region]) => {
-    const k = `${ipa}|${REGION[region] || region || ''}`;
-    return !seen.has(k) && seen.add(k);
-  });
-  const prons = uniq.map(([ipa, region]) =>
+  const prons = pronunciations(entry).map((p) =>
     h('span', { class: 'pron' },
-      region ? h('span', { class: 'region', title: region }, REGION[region] || region.replace(/-/g, ' ')) : null,
-      h('span', { class: 'ipa' }, ipa)),
+      p.label ? h('span', { class: 'region', title: p.region }, p.label) : null,
+      h('span', { class: 'ipa' }, p.ipa)),
   );
-
-  // Group senses by part of speech, in order of first appearance, keeping the
-  // source order of senses within each group.
-  const groups = new Map();
-  for (const s of entry.s) {
-    const [en, vi] = posLabel(s.p);
-    if (!groups.has(en)) groups.set(en, { en, vi, senses: [] });
-    groups.get(en).senses.push(s);
-  }
 
   return h('article', { class: 'entry' },
     h('header', { class: 'entry-head' },
       h('h2', { class: 'hw', lang: 'en' }, entry.word),
       prons.length ? h('div', { class: 'prons' }, prons) : null,
-      speech.supported ? speakButtons(entry.word) : null,
+      speakButtons(entry.word),
     ),
-    [...groups.values()].map((g) =>
+    groupSenses(entry).map((g) =>
       h('section', { class: 'pos-group' },
         h('h3', { class: 'pos' }, g.en, g.vi ? h('span', { lang: 'vi' }, g.vi) : null),
         h('ol', { class: 'senses' },
@@ -352,40 +297,6 @@ function renderEntry(entry) {
       ),
     ),
   );
-}
-
-// ---------------------------------------------------------------------------
-// "Did you mean" candidates when there is no exact match (no fuzzy guessing:
-// every suggestion shown is an existing headword).
-
-function baseForms(w) {
-  const out = [];
-  const add = (x) => x && x.length > 1 && x !== w && out.push(x);
-  const cut = (n, tail = '') => w.slice(0, -n) + tail;
-  if (/ies$/.test(w)) add(cut(3, 'y'));
-  if (/es$/.test(w)) add(cut(2));
-  if (/[^s]s$/.test(w)) add(cut(1));
-  if (/ied$/.test(w)) add(cut(3, 'y'));
-  if (/ed$/.test(w)) { add(cut(2)); add(cut(1)); if (/(.)\1ed$/.test(w)) add(cut(3)); }
-  if (/ing$/.test(w)) { add(cut(3)); add(cut(3, 'e')); if (/(.)\1ing$/.test(w)) add(cut(4)); }
-  if (/ier$/.test(w)) add(cut(3, 'y'));
-  if (/(.)er$/.test(w)) add(cut(3));
-  if (/(.)est$/.test(w)) add(cut(4));
-  if (/iest$/.test(w)) add(cut(4, 'y'));
-  if (/er$/.test(w)) { add(cut(2)); add(cut(1)); }
-  if (/est$/.test(w)) { add(cut(3)); add(cut(2)); }
-  if (/ly$/.test(w)) add(cut(2));
-  return out;
-}
-
-async function alternatives(text) {
-  const key = db.fold(text);
-  const found = new Set(await db.existing(baseForms(key)));
-  // Back off one character at a time until some headwords share the prefix.
-  for (let n = key.length - 1, tries = 0; n >= 2 && tries < 4 && found.size < 6; n--, tries++) {
-    for (const w of await db.suggest(key.slice(0, n), 6)) found.add(w);
-  }
-  return [...found].slice(0, 10);
 }
 
 // ---------------------------------------------------------------------------
@@ -416,17 +327,17 @@ async function search(text, { push = true } = {}) {
   document.title = `${query} – ${tr('titleMeaning')} | ${baseTitle.split(' | ')[0]}`;
   showIntro(false);
   result.setAttribute('aria-busy', 'true');
-  setStatus(tr(dbOpened ? 'searching' : 'loading'), 'busy');
+  setStatus(tr(indexLoaded ? 'searching' : 'loading'), 'busy');
 
   try {
-    await ensureDb();
-    const entries = await db.lookup(query);
+    await ensureDictionary();
+    const entries = await dict.lookup(query);
     if (seq !== searchSeq) return;
     if (entries.length) {
       const nodes = entries.map(renderEntry);
       result.replaceChildren(...nodes);
       setStatus('');
-      const more = await db.related(entries[0].word);
+      const more = await dict.related(entries[0].word);
       if (seq !== searchSeq) return;
       if (more.length) {
         result.append(
@@ -436,7 +347,7 @@ async function search(text, { push = true } = {}) {
         );
       }
     } else {
-      const alts = await alternatives(query);
+      const alts = await dict.alternatives(query);
       if (seq !== searchSeq) return;
       result.replaceChildren(
         h('div', { class: 'notfound' },
@@ -548,6 +459,7 @@ setLang(document.documentElement.dataset.lang === 'en' ? 'en' : 'vi');
 // Offline download
 
 const mb = (bytes) => `${(bytes / 1048576).toFixed(1)} MB`;
+const LEGACY_CACHE = 'evd-db'; // the offline copy of the former SQLite version
 
 async function initOffline() {
   const box = $('offline');
@@ -557,35 +469,39 @@ async function initOffline() {
   const removeBtn = $('offline-remove');
   const progress = $('offline-progress');
   box.hidden = false;
-  await offline.register(config.sw);
+  await navigator.serviceWorker.register(config.sw).catch((err) => console.warn('Service worker registration failed:', err));
 
   const refresh = async () => {
-    const done = await offline.isDownloaded(config.db).catch(() => false);
+    const copy = await offline.downloaded().catch(() => null);
+    const done = Boolean(copy) && copy.version === config.dataVersion;
     btn.hidden = done;
-    removeBtn.hidden = !done;
+    removeBtn.hidden = !copy;
     progress.hidden = true;
     btn.disabled = false;
     text.textContent = done
-      ? tr('offlineReady', mb(config.dbBytes))
-      : tr('offlinePrompt', mb(config.dbGzipBytes), mb(config.dbBytes));
+      ? tr('offlineReady', mb(config.dataBytes))
+      : tr('offlinePrompt', mb(config.dataGzipBytes), mb(config.dataBytes));
     box.dataset.ready = String(done);
   };
   refreshOffline = refresh;
 
-  btn.addEventListener('click', async () => {
+  const download = async () => {
     btn.disabled = true;
     progress.hidden = false;
     progress.value = 0;
     offlineBusy = true;
     try {
-      await offline.download(config, (loaded, total) => {
-        progress.value = Math.round((loaded / total) * 100);
-        text.textContent = tr('downloading', progress.value);
+      await offline.download({
+        shell: config.shell,
+        shellCache: `evd-shell-${config.version}`,
+        onProgress: (done, total) => {
+          progress.value = Math.round((done / total) * 100);
+          text.textContent = tr('downloading', progress.value);
+        },
       });
-      navigator.serviceWorker.controller?.postMessage('db-changed');
+      await caches.delete(LEGACY_CACHE);
     } catch (err) {
       console.error(err);
-      await offline.remove().catch(() => {});
       offlineBusy = false;
       await refresh();
       text.textContent = tr('downloadFailed', err.message);
@@ -593,15 +509,18 @@ async function initOffline() {
     }
     offlineBusy = false;
     await refresh();
-  });
+  };
+  btn.addEventListener('click', download);
 
   removeBtn.addEventListener('click', async () => {
     await offline.remove();
-    navigator.serviceWorker.controller?.postMessage('db-changed');
+    await caches.delete(LEGACY_CACHE);
     await refresh();
   });
 
   await refresh();
+  // Someone who had downloaded the former format asked for offline use: fetch the new copy once.
+  if ((await caches.has(LEGACY_CACHE)) && navigator.onLine && !navigator.connection?.saveData) await download();
 }
 
 function connectivity() {
@@ -613,9 +532,6 @@ window.addEventListener('offline', connectivity);
 
 // ---------------------------------------------------------------------------
 // Start
-
-// Exposed for diagnostics and the automated test (network statistics of the SQLite worker).
-window.evdStats = () => db.stats();
 
 connectivity();
 route();

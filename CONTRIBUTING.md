@@ -20,19 +20,20 @@ Please give a source for corrections where possible. All contributed data is pub
 - Run `python scripts/database/optimize_dictionaries.py` (integrity check, `ANALYZE`, `VACUUM`).
 - Update the statistics in `README.md`, `README.en.md` and `stats.md` if counts change.
 
-The website rebuilds automatically from the database on every push to `main`.
+The website rebuilds automatically from the database on every push to `main`. Skypedia (https://skypedia.top/tu-dien) keeps serving the commit it last synchronised; see [`core/README.md`](core/README.md).
 
 ## Working on the website
 
-The website lives in [`web/`](web/README.md):
+The website lives in [`web/`](web/README.md); search and data building live in [`core/`](core/README.md), which Skypedia also uses:
 
 ```bash
 cd web
 pnpm install --frozen-lockfile
-pnpm run build:db  # derive the web database from ../dictionary_en_vi.db (Python 3)
+pnpm run build:db  # derive the search data from ../dictionary_en_vi.db (Node 22.13+)
 pnpm run build     # build web/dist
 pnpm run dev       # http://localhost:8080/, rebuilds and reloads the page when src/ changes
 pnpm run serve     # http://localhost:8080/
+pnpm run test:core # unit and parity tests of ../core
 pnpm test          # end-to-end checks in headless Chrome
 ```
 

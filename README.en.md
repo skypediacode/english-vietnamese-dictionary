@@ -24,10 +24,10 @@ The website is a static page hosted on Vercel. The dictionary runs in your brows
 - **Shareable links**: every entry has its own URL, for example [`?q=give+up`](https://tudienenvi.vercel.app/?q=give+up).
 - **Suggestions for missing words**: existing base forms (e.g. *happier → happy*) and nearby headwords.
 - **Related expressions**: phrases that start with the headword (e.g. *give → give up, give in…*).
-- **Optional offline mode**: download the dictionary once (~28 MB) and look up words without a connection.
+- **Optional offline mode**: download the dictionary once (about 7 MB over the network, 23 MB on the device) and look up words without a connection.
 - **Light and dark themes**: follows your system setting, with a manual toggle.
 
-How it works: SQLite is compiled to WebAssembly ([sql.js-httpvfs](https://github.com/phiresky/sql.js-httpvfs)) and runs in a Web Worker. The worker reads only the 4 KiB database pages each query needs, using HTTP Range requests. A typical lookup transfers about 16–32 KiB instead of the whole database. See [`web/README.md`](web/README.md) for the architecture, measurements and build instructions.
+How it works: at build time the database becomes small JSON files sorted by headword, plus an index. The browser downloads only the index and the files a query needs (typically about 20 KB for the first lookup); there is no server. The search core lives in [`core/`](core/README.md) and is shared with [skypedia.top/tu-dien](https://skypedia.top/tu-dien). See [`web/README.md`](web/README.md) for the architecture, measurements and build instructions.
 
 ## 📊 Database statistics
 

@@ -1,8 +1,7 @@
 // Dev server for web/: rebuilds dist/ when sources change and reloads open pages.
 //   pnpm run dev [port]
 // Each rebuild is scripts/build.mjs with EVD_DEV=1 (unminified bundle, inline source maps).
-// Needs the web database first: pnpm run build:db
-// Range requests and uncompressed responses are kept, so the database worker works as in production.
+// Needs the search data first: pnpm run build:db
 import { spawn } from 'node:child_process';
 import fs from 'node:fs';
 import http from 'node:http';
@@ -14,9 +13,8 @@ const dist = path.join(root, 'dist');
 const port = Number(process.argv[2]) || 8080;
 const TYPES = {
   '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css',
-  '.wasm': 'application/wasm', '.svg': 'image/svg+xml', '.png': 'image/png', '.json': 'application/json',
+  '.svg': 'image/svg+xml', '.png': 'image/png', '.json': 'application/json',
   '.webmanifest': 'application/manifest+json', '.xml': 'application/xml', '.txt': 'text/plain',
-  '.sqlite3': 'application/octet-stream',
 };
 const RELOAD = '<script>new EventSource("/__dev/events").onmessage=function(){location.reload()};</script>';
 
@@ -77,6 +75,7 @@ function watch(target, recursive, keep = () => true) {
 }
 
 watch(path.join(root, 'src'), true);
+watch(path.join(root, '..', 'core'), true, (f) => !f.startsWith('test'));
 watch(path.join(root, 'public'), true);
 watch(root, false, (f) => f === 'index.html' || f === '404.html');
 watch(path.join(root, 'scripts'), false, (f) => f === 'build.mjs');

@@ -24,10 +24,10 @@ Trang web là trang tĩnh được host trên Vercel. Từ điển chạy ngay t
 - **Liên kết chia sẻ**: mỗi mục từ có URL riêng, ví dụ [`?q=give+up`](https://tudienenvi.vercel.app/?q=give+up).
 - **Gợi ý khi không tìm thấy**: dạng gốc có trong từ điển (vd. *happier → happy*) và các từ gần giống.
 - **Cụm từ liên quan**: các cụm bắt đầu bằng từ đang tra (vd. *give → give up, give in…*).
-- **Dùng ngoại tuyến (tùy chọn)**: tải từ điển một lần (~28 MB) để tra không cần mạng.
+- **Dùng ngoại tuyến (tùy chọn)**: tải từ điển một lần (khoảng 7 MB tải về, 23 MB trên thiết bị) để tra không cần mạng.
 - **Giao diện sáng/tối**: theo cài đặt hệ thống, có thể chuyển thủ công.
 
-Cách hoạt động: SQLite được biên dịch sang WebAssembly ([sql.js-httpvfs](https://github.com/phiresky/sql.js-httpvfs)) và chạy trong Web Worker. Mỗi truy vấn chỉ tải các trang dữ liệu 4 KiB cần thiết qua HTTP Range request, thường khoảng 16–32 KiB cho một lần tra, thay vì tải toàn bộ cơ sở dữ liệu. Chi tiết kiến trúc, số liệu đo và cách build: [`web/README.md`](web/README.md).
+Cách hoạt động: khi build, cơ sở dữ liệu được chia thành các tệp JSON nhỏ đã sắp xếp theo mục từ, kèm một chỉ mục. Trình duyệt chỉ tải chỉ mục và đúng những tệp mà truy vấn cần (thường khoảng 20 KB cho lần tra đầu tiên), không cần máy chủ. Phần lõi tra cứu nằm trong [`core/`](core/README.md) và dùng chung với [skypedia.top/tu-dien](https://skypedia.top/tu-dien). Chi tiết kiến trúc, số liệu đo và cách build: [`web/README.md`](web/README.md).
 
 ## 📊 Thống kê dữ liệu
 

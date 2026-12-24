@@ -1,6 +1,6 @@
 // Build the static site into web/dist.
 //
-//   pnpm run build:db  (python) derive the web database from ../dictionary_en_vi.db
+//   pnpm run build:db  derive the search data from ../dictionary_en_vi.db (../core/build-data.mjs)
 //   pnpm run build     bundle JS/CSS, copy assets, render HTML, sitemap and service worker
 //   EVD_DEV=1          used by scripts/dev.mjs: unminified bundle with inline source maps
 //
@@ -21,13 +21,13 @@ const SITE = 'https://tudienenvi.vercel.app/';
 const REPO = 'https://github.com/skypediacode/english-vietnamese-dictionary';
 const DB_DOWNLOAD = `${REPO}/raw/main/dictionary_en_vi.db`;
 
-const metaPath = path.join(dataDir, 'dict-meta.json');
-if (!fs.existsSync(metaPath)) {
-  console.error('Missing web database. Run `pnpm run build:db` first.');
+const indexPath = path.join(dataDir, 'index.json');
+if (!fs.existsSync(indexPath)) {
+  console.error('Missing search data. Run `pnpm run build:db` first.');
   process.exit(1);
 }
-const meta = JSON.parse(fs.readFileSync(metaPath, 'utf8'));
-const { stats } = meta;
+const data = JSON.parse(fs.readFileSync(indexPath, 'utf8'));
+const { stats } = data;
 
 const hash = (buf) => createHash('sha256').update(buf).digest('hex').slice(0, 10);
 const fmt = (n) => n.toLocaleString('en-US');
@@ -58,34 +58,8 @@ const css = (await esbuild.transform(fs.readFileSync(path.join(root, 'src', 'sty
 fs.rmSync(dist, { recursive: true, force: true });
 fs.mkdirSync(path.join(dist, 'assets'), { recursive: true });
 
-// 1. Database (hashed filename from build_web_db.py → long-lived cache key)
-fs.mkdirSync(path.join(dist, 'data'), { recursive: true });
-fs.copyFileSync(path.join(dataDir, meta.file), path.join(dist, 'data', meta.file));
-const dbPath = `data/${meta.file}`;
-
-// 2. sql.js-httpvfs worker + wasm, renamed with content hashes
-const httpvfs = path.join(root, 'node_modules', 'sql.js-httpvfs', 'dist');
-function copyHashed(src, base, ext, transform = (b) => b) {
-  const buf = transform(fs.readFileSync(src));
-  const name = `assets/${base}-${hash(buf)}${ext}`;
-  write(name, buf);
-  return name;
-}
-// Two small, asserted patches to the pinned sql.js-httpvfs 0.8.12 worker:
-// 1. Static hosts (Vercel, GitHub Pages) gzip the database for plain requests, so the HEAD request the
-//    worker uses to learn the file size reports the *compressed* length. Let the
-//    "full" server mode accept a known `databaseLengthBytes`, as "chunked" mode
-//    already does. Range requests are unaffected: browsers send them with
-//    `Accept-Encoding: identity`, as the Fetch standard requires.
-// 2. The worker logs every HTTP request with console.log; silence that (worker
-//    scope only; warnings and errors are kept).
-const LENGTH_FROM = 'fileLength:"chunked"===e.serverMode?e.databaseLengthBytes:void 0';
-const workerPath = copyHashed(path.join(httpvfs, 'sqlite.worker.js'), 'sqlite.worker', '.js', (b) => {
-  const src = b.toString('utf8');
-  if (!src.includes(LENGTH_FROM)) throw new Error('sql.js-httpvfs worker changed: fileLength patch does not apply');
-  return Buffer.from(`console.log=function(){};\n${src.replace(LENGTH_FROM, 'fileLength:e.databaseLengthBytes')}`);
-});
-const wasmPath = copyHashed(path.join(httpvfs, 'sql-wasm.wasm'), 'sql-wasm', '.wasm');
+// 1. Search data: index.json and shards in a directory named after their content → long-lived cache
+fs.cpSync(dataDir, path.join(dist, 'data'), { recursive: true });
 
 // 3. Application bundle (computed above)
 const appPath = `assets/app-${hash(appJs)}.js`;
@@ -102,7 +76,7 @@ try {
   dataDate = execSync('git log -1 --format=%cs -- dictionary_en_vi.db', { cwd: repoRoot }).toString().trim() || dataDate;
 } catch { /* not a git checkout */ }
 const buildDate = new Date().toISOString().slice(0, 10);
-const version = hash(appJs + css + meta.file + workerPath + wasmPath);
+const version = hash(appJs + css + data.version);
 
 // 6. Structured data (only verifiable facts)
 const description = 'Free English–Vietnamese online dictionary with Vietnamese definitions, IPA pronunciation, parts of speech and example sentences, backed by an open-source SQLite database.';
@@ -133,7 +107,7 @@ const jsonld = {
       description,
       applicationCategory: 'ReferenceApplication',
       operatingSystem: 'Any (web browser)',
-      browserRequirements: 'Requires JavaScript and WebAssembly',
+      browserRequirements: 'Requires JavaScript',
       isAccessibleForFree: true,
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
       inLanguage: ['en', 'vi'],
@@ -176,14 +150,13 @@ const jsonld = {
 
 // 7. HTML
 const config = {
-  db: dbPath,
-  dbBytes: meta.bytes,
-  dbGzipBytes: meta.gzipBytes,
-  worker: workerPath,
-  wasm: wasmPath,
+  data: 'data/',
+  dataVersion: data.version,
+  dataBytes: data.bytes,
+  dataGzipBytes: data.gzipBytes,
   sw: 'sw.js',
   version,
-  shell: ['./', appPath, workerPath, wasmPath, 'favicon.svg', 'icon-192.png', 'manifest.webmanifest'],
+  shell: ['./', appPath, 'favicon.svg', 'icon-192.png', 'manifest.webmanifest'],
 };
 const vars = {
   SITE,
@@ -210,9 +183,7 @@ write('index.html', render(fs.readFileSync(path.join(root, 'index.html'), 'utf8'
 write('404.html', render(fs.readFileSync(path.join(root, '404.html'), 'utf8')));
 
 // 8. Service worker (must live at the site root to control the whole scope)
-write('sw.js', fs.readFileSync(path.join(root, 'src', 'sw.js'), 'utf8')
-  .replace('__VERSION__', version)
-  .replace('__DB__', dbPath));
+write('sw.js', fs.readFileSync(path.join(root, 'src', 'sw.js'), 'utf8').replace('__VERSION__', version));
 
 // 9. Sitemap
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
@@ -224,6 +195,7 @@ write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 // 10. Report
 const size = (rel) => fs.statSync(path.join(dist, rel)).size;
 console.log(`version ${version}`);
-for (const rel of ['index.html', appPath, workerPath, wasmPath, dbPath]) {
+for (const rel of ['index.html', appPath, 'data/index.json']) {
   console.log(`${rel.padEnd(42)} ${(size(rel) / 1024).toFixed(1).padStart(9)} KiB`);
 }
+console.log(`data ${data.version}: ${data.shards.length} shards, ${(data.bytes / 1048576).toFixed(1)} MiB`);
