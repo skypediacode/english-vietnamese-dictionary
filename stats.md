@@ -13,9 +13,9 @@ Cơ sở dữ liệu từ điển SQLite này chứa dữ liệu dịch tiếng 
 | Từ tiếng Anh             | 109,350  |
 | Từ tiếng Việt            | 0        |
 | Tổng số từ               | 109,350  |
-| Định nghĩa tiếng Việt    | 163,702  |
+| Định nghĩa tiếng Việt    | 163,701  |
 | Cặp từ-định nghĩa        | 181,288  |
-| Phiên âm IPA             | 113,300  |
+| Phiên âm IPA             | 113,310  |
 | Câu ví dụ                | 181,288  |
 | Kích thước cơ sở dữ liệu | ~44.0 MiB |
 
@@ -41,7 +41,7 @@ Cơ sở dữ liệu từ điển SQLite này chứa dữ liệu dịch tiếng 
 
 ### Từ vựng toán học, hóa học và sinh học
 
-Đợt làm giàu từ vựng toán học, hóa học và sinh học tích hợp 5.024 bản ghi theo mục từ, từ loại và nghĩa (lần lượt 1.457, 1.459 và 2.108). Đợt này bổ sung 2.704 mục từ chính, 3.470 nghĩa và sửa 854 nghĩa hiện có. Các biến thể chính tả bổ sung thêm 91 mục từ và 135 nghĩa. Xem [báo cáo tích hợp](data/science_integration_report.md).
+Đợt làm giàu từ vựng toán học, hóa học và sinh học tích hợp 5.024 bản ghi theo mục từ, từ loại và nghĩa (lần lượt 1.457, 1.459 và 2.108). Đợt này bổ sung 2.704 mục từ chính, 3.470 nghĩa và sửa 861 nghĩa hiện có. Các biến thể chính tả bổ sung thêm 91 mục từ và 135 nghĩa. Xem [báo cáo tích hợp](data/science_integration_report.md).
 
 ### Đặc điểm tệp cơ sở dữ liệu
 
@@ -58,9 +58,9 @@ Cơ sở dữ liệu từ điển SQLite này chứa dữ liệu dịch tiếng 
 | Bảng             | Số bản ghi |
 | ---------------- | ---------- |
 | words            | 109,350    |
-| definitions      | 163,702    |
+| definitions      | 163,701    |
 | word_definitions | 181,288    |
-| pronunciations   | 113,300    |
+| pronunciations   | 113,310    |
 
 ### Tóm tắt tối ưu hóa
 
@@ -105,9 +105,9 @@ This SQLite dictionary database contains comprehensive English-Vietnamese transl
 | English Words          | 109,350  |
 | Vietnamese Words       | 0        |
 | Total Words            | 109,350  |
-| Vietnamese Definitions | 163,702  |
+| Vietnamese Definitions | 163,701  |
 | Word-Definition Pairs  | 181,288  |
-| IPA Pronunciations     | 113,300  |
+| IPA Pronunciations     | 113,310  |
 | Example Sentences      | 181,288  |
 | Database Size          | ~44.0 MiB |
 
@@ -135,7 +135,7 @@ Integrated 2,858 physics records, adding 1,666 primary headwords and 1,880 sense
 
 ### Mathematics, Chemistry and Biology Vocabulary
 
-The mathematics, chemistry and biology enrichment integrates 5,024 headword–POS–sense records (1,457, 1,459 and 2,108). It adds 2,704 primary headwords and 3,470 senses, and corrects 854 existing meanings. Spelling variants account for a further 91 headwords and 135 senses. See the [integration report](data/science_integration_report.md).
+The mathematics, chemistry and biology enrichment integrates 5,024 headword–POS–sense records (1,457, 1,459 and 2,108). It adds 2,704 primary headwords and 3,470 senses, and corrects 861 existing meanings. Spelling variants account for a further 91 headwords and 135 senses. See the [integration report](data/science_integration_report.md).
 
 ### Database File Characteristics
 
@@ -152,9 +152,9 @@ The mathematics, chemistry and biology enrichment integrates 5,024 headword–PO
 | Table            | Record Count |
 | ---------------- | ------------ |
 | words            | 109,350      |
-| definitions      | 163,702      |
+| definitions      | 163,701      |
 | word_definitions | 181,288      |
-| pronunciations   | 113,300      |
+| pronunciations   | 113,310      |
 
 ### Optimization Summary
 

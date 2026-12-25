@@ -34,15 +34,15 @@ How it works: at build time the database becomes small JSON files sorted by head
 | --- | --- |
 | English headwords (`words`) | 109,350 |
 | …of which multi-word expressions (phrasal verbs, idioms, phrases) | 12,545 |
-| Vietnamese definitions (`definitions`) | 163,702 |
+| Vietnamese definitions (`definitions`) | 163,701 |
 | Word–definition pairs / senses (`word_definitions`) | 181,288 |
 | Example sentences | 181,288 (100% of senses) |
-| IPA pronunciations (`pronunciations`) | 113,300 (every headword has at least one) |
+| IPA pronunciations (`pronunciations`) | 113,310 (every headword has at least one) |
 | File size | ~44.0 MiB (SQLite 3, UTF-8, page size 4096) |
 
 The general physics enrichment integrates **2,858 headword–POS–sense records** across 39 topics. It adds **1,666 primary headwords**, **1,880 physics senses**, and corrects **70 existing meanings**. Spelling variants account for a further **60 headwords**, **68 senses**, and **11 meaning corrections**. See the [integration report](data/physics/integration_report.md).
 
-The mathematics, chemistry and biology enrichment integrates **5,024 headword–POS–sense records** (1,457, 1,459 and 2,108). It adds **2,704 primary headwords** and **3,470 senses**, and corrects **854 existing meanings**. Spelling variants account for a further **91 headwords** and **135 senses**. See the [integration report](data/science_integration_report.md).
+The mathematics, chemistry and biology enrichment integrates **5,024 headword–POS–sense records** (1,457, 1,459 and 2,108). It adds **2,704 primary headwords** and **3,470 senses**, and corrects **861 existing meanings**. Spelling variants account for a further **91 headwords** and **135 senses**. See the [integration report](data/science_integration_report.md).
 
 > [!TIP]
 > See [`stats.md`](stats.md) for details of the data cleaning and optimisation process.

@@ -34,15 +34,15 @@ Cách hoạt động: khi build, cơ sở dữ liệu được chia thành các 
 | --- | --- |
 | Mục từ tiếng Anh (`words`) | 109.350 |
 | …trong đó cụm nhiều từ (cụm động từ, thành ngữ, cụm từ) | 12.545 |
-| Định nghĩa tiếng Việt (`definitions`) | 163.702 |
+| Định nghĩa tiếng Việt (`definitions`) | 163.701 |
 | Cặp từ–định nghĩa / nghĩa (`word_definitions`) | 181.288 |
 | Câu ví dụ | 181.288 (100% số nghĩa) |
-| Phiên âm IPA (`pronunciations`) | 113.300 (mọi mục từ đều có) |
+| Phiên âm IPA (`pronunciations`) | 113.310 (mọi mục từ đều có) |
 | Kích thước tệp | ~44,0 MiB (SQLite 3, UTF-8, page size 4096) |
 
 Đợt làm giàu từ vựng vật lý đại cương tích hợp **2.858 bản ghi theo mục từ, từ loại và nghĩa** thuộc 39 chủ đề. Đợt này bổ sung **1.666 mục từ chính**, **1.880 nghĩa vật lý** và sửa **70 nghĩa hiện có**. Các biến thể chính tả bổ sung thêm **60 mục từ**, **68 nghĩa** và sửa thêm **11 nghĩa**. Xem [báo cáo tích hợp](data/physics/integration_report.md).
 
-Đợt làm giàu từ vựng toán học, hóa học và sinh học tích hợp **5.024 bản ghi theo mục từ, từ loại và nghĩa** (lần lượt 1.457, 1.459 và 2.108). Đợt này bổ sung **2.704 mục từ chính**, **3.470 nghĩa** và sửa **854 nghĩa hiện có**. Các biến thể chính tả bổ sung thêm **91 mục từ** và **135 nghĩa**. Xem [báo cáo tích hợp](data/science_integration_report.md).
+Đợt làm giàu từ vựng toán học, hóa học và sinh học tích hợp **5.024 bản ghi theo mục từ, từ loại và nghĩa** (lần lượt 1.457, 1.459 và 2.108). Đợt này bổ sung **2.704 mục từ chính**, **3.470 nghĩa** và sửa **861 nghĩa hiện có**. Các biến thể chính tả bổ sung thêm **91 mục từ** và **135 nghĩa**. Xem [báo cáo tích hợp](data/science_integration_report.md).
 
 > [!TIP]
 > Xem [`stats.md`](stats.md) để biết chi tiết quá trình làm sạch dữ liệu và tối ưu hóa cơ sở dữ liệu.
