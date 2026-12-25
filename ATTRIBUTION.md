@@ -19,7 +19,8 @@ This project transforms and enhances the MinhQND data with additional example se
 - **Headword validation and correction:** Used [OVDP (Open Vietnamese Dictionary Project)](https://sourceforge.net/projects/ovdp/) as reference to correct over 15,000 corrupted English headwords, including plural-to-singular normalization and common spelling errors (e.g., y → i)
 - **Vocabulary & Idiom Enrichment:** Enriched the database with essential Starter Set vocabulary, over 1,350 common idioms, over 3,000 phrasal verbs, and core verb clusters (*make, get, look, come, take, put, turn, give, keep, bring, go, run, set, call, break, fall, hold*), complete with natural Vietnamese translations, Oxford IPA, and examples.
 - **General Physics Vocabulary:** Integrated 2,858 reviewed headword–POS–sense records from Skypedia’s QuickVocab Phase 5, with Vietnamese meanings, IPA and original English examples. Source and changes are recorded in the [integration report](data/physics/integration_report.md).
-- Database optimization: removed invalid words, orphaned definitions, double-word/ordinal entries, noise words, unused columns, standardized pronunciations, and applied VACUUM (current database ~42.9 MiB, original file ~170 MB)
+- **Mathematics, Chemistry and Biology Vocabulary:** Integrated 5,024 reviewed headword–POS–sense records with Vietnamese meanings, IPA and original English examples. Method and changes are recorded in the [integration report](data/science_integration_report.md).
+- Database optimization: removed invalid words, orphaned definitions, double-word/ordinal entries, noise words, unused columns, standardized pronunciations, and applied VACUUM (current database ~44.0 MiB, original file ~170 MB)
 - Repository creation and documentation
 
 This version builds upon and enhances the upstream sources through data curation, validation, and transformation into a comprehensive, queryable SQLite database.
@@ -62,6 +63,15 @@ The MinhQND Dictionary itself compiles data from multiple open-source resources:
 
 **Contribution:** Core English word definitions and Vietnamese translations.
 
+### Pronunciation and terminology references
+
+Consulted while writing and checking the mathematics, chemistry and biology records:
+
+- [English Wiktionary](https://en.wiktionary.org) (CC BY-SA 4.0): British pronunciations and Vietnamese translations of terms
+- [Vietnamese Wikipedia](https://vi.wikipedia.org) (CC BY-SA 4.0): article titles as evidence for Vietnamese terms
+- [Britfone](https://github.com/JoseLlarena/Britfone) (MIT): British pronunciations
+- [CMUdict](https://github.com/cmusphinx/cmudict) (BSD-style licence): stress placement only
+
 ### Other Upstream Resources
 
 **Sources cited by MinhQND Dictionary:**
@@ -86,7 +96,7 @@ This dataset has undergone:
 - **IPA fix:** Corrected IPA data from the original minhqnd source and resolved all missing English IPAs to achieve 100.0% coverage database-wide using a custom G2P neural-fallback pipeline.
 - **Enrichment:** Addition and enhancement of example sentences for educational use (upgraded 18,636 fragment examples to complete sentences containing exact headwords)
 - **Formatting:** Normalization for SQLite storage and efficient querying
-- **Optimization:** Removed invalid words and orphaned definitions, double-word/ordinal entries, standardized pronunciations, dropped unused columns and analysis tables, VACUUM applied (current database ~42.9 MiB, original file ~170 MB)
+- **Optimization:** Removed invalid words and orphaned definitions, double-word/ordinal entries, standardized pronunciations, dropped unused columns and analysis tables, VACUUM applied (current database ~44.0 MiB, original file ~170 MB)
 
 ### Example Sentences
 

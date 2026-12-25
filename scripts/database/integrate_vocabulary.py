@@ -1,4 +1,8 @@
-"""Apply the reviewed QuickVocab physics senses to the standalone SQLite dictionary."""
+"""Apply the reviewed subject vocabularies (data/<subject>/<subject>_en_vi.jsonl) to the dictionary.
+
+Every record is one headword, part of speech and sense. All subjects are applied in one transaction, so two
+subjects can never claim the same sense. Repeating the command writes nothing.
+"""
 
 import argparse
 from collections import Counter, defaultdict
@@ -11,7 +15,8 @@ import sqlite3
 import unicodedata
 
 ROOT = Path(__file__).resolve().parents[2]
-DATA = ROOT / "data/physics/physics_en_vi.jsonl"
+DATA = ROOT / "data"
+SUBJECTS = ("physics", "mathematics", "chemistry", "biology")
 DB = ROOT / "dictionary_en_vi.db"
 TABLES = ("words", "definitions", "word_definitions", "pronunciations")
 POS = {"noun": {"N", "noun"}, "adj": {"A"}, "verb": {"V"}, "adv": {"adv"},
@@ -68,23 +73,24 @@ def valid_ipa(value):
             and any(char.isalpha() for char in inner))
 
 
-def read_inputs():
-    with DATA.open(encoding="utf8") as source:
-        records = [json.loads(line) for line in source]
-    primary = {record["id"]: record for record in records if "variant_of" not in record}
-    variants = [record for record in records if "variant_of" in record]
-    require(len(primary) == len(records) - len(variants) == 2858 and len(variants) == 92,
-            "Unexpected physics record count")
-    require(all(record["variant_of"] == primary[record["id"]]["word"] for record in variants),
-            "Variant without its canonical record")
-    seen = set()
-    for record in records:
-        key = (lookup_key(record["word"]), record["pos"], definition_key(record["vi"]))
-        require(key not in seen, f"Duplicate physics input: {key}")
-        seen.add(key)
-        require(record["db_pos"] in POS[record["pos"]] and record["vi"].strip()
-                and record["example"].strip() and valid_ipa(record["ipa"]),
-                f'Invalid physics record: {record["id"]}')
+def read_inputs(subjects=SUBJECTS):
+    records, seen = [], {}
+    for subject in subjects:
+        with (DATA / subject / f"{subject}_en_vi.jsonl").open(encoding="utf8") as source:
+            rows = [json.loads(line) for line in source]
+        primary = {record["id"]: record for record in rows if "variant_of" not in record}
+        variants = [record for record in rows if "variant_of" in record]
+        require(len(primary) + len(variants) == len(rows), f"Duplicate record id in {subject}")
+        require(all(record["variant_of"] == primary[record["id"]]["word"] for record in variants),
+                f"{subject}: variant without its canonical record")
+        for record in rows:
+            label = f'{subject}: {record["id"]} / {record["word"]}'
+            key = (lookup_key(record["word"]), record["pos"], definition_key(record["vi"]))
+            require(key not in seen, f"Duplicate input: {label} and {seen.get(key)}")
+            seen[key] = label
+            require(record["db_pos"] in POS[record["pos"]] and record["vi"].strip()
+                    and record["example"].strip() and valid_ipa(record["ipa"]), f"Invalid record: {label}")
+            records.append({**record, "subject": subject})
     return records
 
 
@@ -93,23 +99,23 @@ class Integration:
         self.db = db
         self.words = defaultdict(list)
         for word_id, word in db.execute("SELECT id, word FROM words WHERE lang_code = 'en'"):
-            self.words[lookup_key(word)].append(word_id)
+            self.words[lookup_key(word)].append((word_id, word))
         self.claimed = set()
         self.superseded = set()
         self.results = []
 
     def integrate(self, record):
         key = lookup_key(record["word"])
-        word_ids = self.words[key]
-        require(len(word_ids) <= 1, f"Ambiguous normalized headword: {key}")
+        entries = self.words[key]
         actions = []
-        if word_ids:
-            word_id = word_ids[0]
+        if entries:
+            # Headwords may differ only in case ("polish", "Polish"): exact spelling first, then lowercase.
+            word_id = min(entries, key=lambda row: (row[1] != record["word"], row[1] != key, row[0]))[0]
         else:
             word_id = self.db.execute(
                 "INSERT INTO words (word, lang_code) VALUES (?, 'en')", (key,),
             ).lastrowid
-            word_ids.append(word_id)
+            entries.append((word_id, key))
             actions.append("headwords_added")
 
         candidates = self.db.execute(SENSES, (word_id,)).fetchall()
@@ -123,7 +129,7 @@ class Integration:
         # Prefer the link that already carries the reviewed example during replay.
         sense = min(available, key=lambda row: (row["example"] != record["example"], row["id"]),
                     default=None)
-        require(sense is not None or not matches, f'Physics sense claimed twice: {record["id"]}')
+        require(sense is not None or not matches, f'Sense claimed twice: {record["subject"]} / {record["id"]}')
         require(sense is not None or "prior" not in record,
                 f'Reviewed sense missing or changed: {record["id"]} / {key}')
         if not sense or sense["definition"] != record["vi"] or sense["pos"] != record["db_pos"]:
@@ -160,7 +166,7 @@ class Integration:
         pronunciation_ids = self.pronunciation(word_id, record, actions)
         self.claimed.add(sense_id)
         self.results.append({
-            "record": record["id"], "word": record["word"], "variant": "variant_of" in record,
+            "subject": record["subject"], "record": record["id"], "word": record["word"], "variant": "variant_of" in record,
             "word_id": word_id, "sense_id": sense_id, "pronunciation_ids": pronunciation_ids,
             "multiple_matches": len(available) > 1 or bool(exact and prior and prior[0] not in exact),
             "actions": actions,
@@ -216,10 +222,10 @@ class Integration:
                          if row["id"] == result["sense_id"])
             require((sense["definition"], sense["pos"], sense["example"])
                     == (record["vi"], record["db_pos"], record["example"]),
-                    f'Physics sense validation failed: {record["id"]}')
+                    f'Sense validation failed: {record["id"]}')
             require(any(valid_ipa(row["ipa"]) for row in
                         self.db.execute(PRONUNCIATIONS, (result["word_id"],))),
-                    f'Physics IPA validation failed: {record["id"]}')
+                    f'IPA validation failed: {record["id"]}')
         require([tuple(row) for row in self.db.execute("PRAGMA integrity_check")] == [("ok",)],
                 "SQLite integrity check failed")
         require(not self.db.execute("PRAGMA foreign_key_check").fetchall(), "Foreign key check failed")
@@ -245,25 +251,26 @@ def run(db, records, apply=False, verify=False):
         if not apply:
             db.rollback()
 
-    counts = {"primary": Counter(), "variants": Counter()}
+    counts = defaultdict(lambda: {"primary": Counter(), "variants": Counter()})
     for result in integration.results:
-        group = "variants" if result["variant"] else "primary"
-        counts[group].update(result["actions"] or ["unchanged"])
+        group = counts[result["subject"]]["variants" if result["variant"] else "primary"]
+        group.update(result["actions"] or ["unchanged"])
         if result["multiple_matches"]:
-            counts[group]["multiple_matches"] += 1
-    return {"before": before, "after": after, **counts, "writes": writes,
+            group["multiple_matches"] += 1
+    return {"before": before, "after": after, "subjects": counts, "writes": writes,
             "orphan_definitions": len(orphans), "duplicate_link_groups": len(duplicates),
             "records": integration.results}
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("command", choices=("dry-run", "apply", "verify"))
+    parser.add_argument("--subject", choices=SUBJECTS, action="append", help="default: all subjects")
     parser.add_argument("--database", type=Path, default=DB)
     parser.add_argument("--plan", type=Path, help="write the per-sense plan to JSON")
     args = parser.parse_args()
     db = args.database.resolve(strict=True)
-    records = read_inputs()
+    records = read_inputs(args.subject or SUBJECTS)
     if args.command == "apply":
         with closing(sqlite3.connect(db.as_uri() + "?mode=rw", uri=True)) as destination:
             report = run(destination, records, apply=True)

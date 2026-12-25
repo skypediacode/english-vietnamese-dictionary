@@ -48,7 +48,7 @@ CREATE TABLE definitions (
 --   id: Unique identifier for the definition
 --   definition: The Vietnamese translation/definition
 --   pos: Part of speech (N: noun, V: verb, A: adjective, E: preposition).
---        Physics senses also use adv, phrase, abbrev, and prefix.
+--        Scientific senses also use adv, phrase, abbrev, and prefix.
 --        Legacy POS labels (such as D and idiom) still occur.
 --   sub_pos: Subcategory of part of speech if applicable
 --   definition_lang: Language code of the definition (default: 'vi' for Vietnamese)

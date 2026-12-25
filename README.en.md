@@ -1,12 +1,12 @@
 # English–Vietnamese Dictionary & SQLite Database
-![Entries](https://img.shields.io/badge/entries-106%2C555-green)
-![Senses](https://img.shields.io/badge/senses-177%2C683-orange)
+![Entries](https://img.shields.io/badge/entries-109%2C350-green)
+![Senses](https://img.shields.io/badge/senses-181%2C288-orange)
 ![IPA](https://img.shields.io/badge/IPA%20coverage-100%25-green)
 ![License](https://img.shields.io/badge/license-CC%20BY--SA%204.0-blue)
 
 [Tiếng Việt](README.md) | **English**
 
-A free, open-source **English–Vietnamese dictionary**, available both as a **fast online dictionary** and as a **downloadable SQLite database** for developers. It contains 106,555 English words and expressions, 177,683 word senses with Vietnamese definitions, an English example sentence for every sense, and IPA pronunciation for every headword.
+A free, open-source **English–Vietnamese dictionary**, available both as a **fast online dictionary** and as a **downloadable SQLite database** for developers. It contains 109,350 English words and expressions, 181,288 word senses with Vietnamese definitions, an English example sentence for every sense, and IPA pronunciation for every headword.
 
 ### 🔎 [Open the online dictionary → tudienenvi.vercel.app](https://tudienenvi.vercel.app/)
 
@@ -32,22 +32,24 @@ How it works: at build time the database becomes small JSON files sorted by head
 
 | Metric | Count |
 | --- | --- |
-| English headwords (`words`) | 106,555 |
-| …of which multi-word expressions (phrasal verbs, idioms, phrases) | 10,295 |
-| Vietnamese definitions (`definitions`) | 160,139 |
-| Word–definition pairs / senses (`word_definitions`) | 177,683 |
-| Example sentences | 177,683 (100% of senses) |
-| IPA pronunciations (`pronunciations`) | 110,506 (every headword has at least one) |
-| File size | ~42.9 MiB (SQLite 3, UTF-8, page size 4096) |
+| English headwords (`words`) | 109,350 |
+| …of which multi-word expressions (phrasal verbs, idioms, phrases) | 12,545 |
+| Vietnamese definitions (`definitions`) | 163,702 |
+| Word–definition pairs / senses (`word_definitions`) | 181,288 |
+| Example sentences | 181,288 (100% of senses) |
+| IPA pronunciations (`pronunciations`) | 113,300 (every headword has at least one) |
+| File size | ~44.0 MiB (SQLite 3, UTF-8, page size 4096) |
 
 The general physics enrichment integrates **2,858 headword–POS–sense records** across 39 topics. It adds **1,666 primary headwords**, **1,880 physics senses**, and corrects **70 existing meanings**. Spelling variants account for a further **60 headwords**, **68 senses**, and **11 meaning corrections**. See the [integration report](data/physics/integration_report.md).
+
+The mathematics, chemistry and biology enrichment integrates **5,024 headword–POS–sense records** (1,457, 1,459 and 2,108). It adds **2,704 primary headwords** and **3,470 senses**, and corrects **854 existing meanings**. Spelling variants account for a further **91 headwords** and **135 senses**. See the [integration report](data/science_integration_report.md).
 
 > [!TIP]
 > See [`stats.md`](stats.md) for details of the data cleaning and optimisation process.
 
 ## 🚀 Download
 
-- **Direct download:** [`dictionary_en_vi.db`](https://github.com/skypediacode/english-vietnamese-dictionary/raw/main/dictionary_en_vi.db) (~42.9 MiB)
+- **Direct download:** [`dictionary_en_vi.db`](https://github.com/skypediacode/english-vietnamese-dictionary/raw/main/dictionary_en_vi.db) (~44.0 MiB)
 - **Command line:**
 
 ```bash

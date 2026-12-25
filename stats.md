@@ -10,34 +10,38 @@ Cơ sở dữ liệu từ điển SQLite này chứa dữ liệu dịch tiếng 
 
 | Chỉ số                   | Số lượng |
 | ------------------------ | -------- |
-| Từ tiếng Anh             | 106,555  |
+| Từ tiếng Anh             | 109,350  |
 | Từ tiếng Việt            | 0        |
-| Tổng số từ               | 106,555  |
-| Định nghĩa tiếng Việt    | 160,139  |
-| Cặp từ-định nghĩa        | 177,683  |
-| Phiên âm IPA             | 110,506  |
-| Câu ví dụ                | 177,683  |
-| Kích thước cơ sở dữ liệu | ~42.9 MiB |
+| Tổng số từ               | 109,350  |
+| Định nghĩa tiếng Việt    | 163,702  |
+| Cặp từ-định nghĩa        | 181,288  |
+| Phiên âm IPA             | 113,300  |
+| Câu ví dụ                | 181,288  |
+| Kích thước cơ sở dữ liệu | ~44.0 MiB |
 
 ### Phạm vi định nghĩa
 
 | Danh mục          | Số lượng | Phần trăm |
 | ----------------- | -------- | --------- |
-| Cặp từ-định nghĩa | 177,683  | 100%      |
-| Cặp có ví dụ      | 177,683  | 100%      |
+| Cặp từ-định nghĩa | 181,288  | 100%      |
+| Cặp có ví dụ      | 181,288  | 100%      |
 | Cặp thiếu ví dụ   | 0        | 0%        |
 
 ### Phạm vi phiên âm
 
 | Danh mục        | Số lượng | Phần trăm |
 | --------------- | -------- | --------- |
-| Tổng số từ      | 106,555  | 100%      |
-| Từ có IPA       | 106,555  | 100%      |
+| Tổng số từ      | 109,350  | 100%      |
+| Từ có IPA       | 109,350  | 100%      |
 | Từ không có IPA | 0        | 0%        |
 
 ### Từ vựng vật lý đại cương
 
 Đã tích hợp 2.858 bản ghi vật lý, bổ sung 1.666 mục từ chính và 1.880 nghĩa, đồng thời sửa 70 nghĩa tiếng Việt. Các biến thể chính tả bổ sung thêm 60 mục từ, 68 nghĩa và 11 nghĩa được sửa. Xem [báo cáo tích hợp](data/physics/integration_report.md).
+
+### Từ vựng toán học, hóa học và sinh học
+
+Đợt làm giàu từ vựng toán học, hóa học và sinh học tích hợp 5.024 bản ghi theo mục từ, từ loại và nghĩa (lần lượt 1.457, 1.459 và 2.108). Đợt này bổ sung 2.704 mục từ chính, 3.470 nghĩa và sửa 854 nghĩa hiện có. Các biến thể chính tả bổ sung thêm 91 mục từ và 135 nghĩa. Xem [báo cáo tích hợp](data/science_integration_report.md).
 
 ### Đặc điểm tệp cơ sở dữ liệu
 
@@ -47,16 +51,16 @@ Cơ sở dữ liệu từ điển SQLite này chứa dữ liệu dịch tiếng 
 | Nén              | Không nén |
 | Kích thước trang | 4096 byte |
 | Mã hóa           | UTF-8     |
-| Kích thước tệp   | ~42.9 MiB  |
+| Kích thước tệp   | ~44.0 MiB  |
 
 ### Kích thước bảng
 
 | Bảng             | Số bản ghi |
 | ---------------- | ---------- |
-| words            | 106,555    |
-| definitions      | 160,139    |
-| word_definitions | 177,683    |
-| pronunciations   | 110,506    |
+| words            | 109,350    |
+| definitions      | 163,702    |
+| word_definitions | 181,288    |
+| pronunciations   | 113,300    |
 
 ### Tóm tắt tối ưu hóa
 
@@ -98,29 +102,29 @@ This SQLite dictionary database contains comprehensive English-Vietnamese transl
 
 | Metric                 | Count    |
 | ---------------------- | -------- |
-| English Words          | 106,555  |
+| English Words          | 109,350  |
 | Vietnamese Words       | 0        |
-| Total Words            | 106,555  |
-| Vietnamese Definitions | 160,139  |
-| Word-Definition Pairs  | 177,683  |
-| IPA Pronunciations     | 110,506  |
-| Example Sentences      | 177,683  |
-| Database Size          | ~42.9 MiB |
+| Total Words            | 109,350  |
+| Vietnamese Definitions | 163,702  |
+| Word-Definition Pairs  | 181,288  |
+| IPA Pronunciations     | 113,300  |
+| Example Sentences      | 181,288  |
+| Database Size          | ~44.0 MiB |
 
 ### Definition Coverage
 
 | Category               | Count   | Percentage |
 | ---------------------- | ------- | ---------- |
-| Word-Definition Pairs  | 177,683 | 100%       |
-| Pairs with Examples    | 177,683 | 100%       |
+| Word-Definition Pairs  | 181,288 | 100%       |
+| Pairs with Examples    | 181,288 | 100%       |
 | Pairs Missing Examples | 0       | 0%         |
 
 ### Pronunciation Coverage
 
 | Category          | Count   | Percentage |
 | ----------------- | ------- | ---------- |
-| Total Words       | 106,555 | 100%       |
-| Words with IPA    | 106,555 | 100%       |
+| Total Words       | 109,350 | 100%       |
+| Words with IPA    | 109,350 | 100%       |
 | Words without IPA | 0       | 0%         |
 
 All English words now have 100% IPA coverage with 0 missing records.
@@ -128,6 +132,10 @@ All English words now have 100% IPA coverage with 0 missing records.
 ### General Physics Vocabulary
 
 Integrated 2,858 physics records, adding 1,666 primary headwords and 1,880 senses and correcting 70 Vietnamese meanings. Spelling variants account for a further 60 headwords, 68 senses, and 11 meaning corrections. See the [integration report](data/physics/integration_report.md).
+
+### Mathematics, Chemistry and Biology Vocabulary
+
+The mathematics, chemistry and biology enrichment integrates 5,024 headword–POS–sense records (1,457, 1,459 and 2,108). It adds 2,704 primary headwords and 3,470 senses, and corrects 854 existing meanings. Spelling variants account for a further 91 headwords and 135 senses. See the [integration report](data/science_integration_report.md).
 
 ### Database File Characteristics
 
@@ -137,16 +145,16 @@ Integrated 2,858 physics records, adding 1,666 primary headwords and 1,880 sense
 | Compression | Uncompressed |
 | Page Size   | 4096 bytes   |
 | Encoding    | UTF-8        |
-| File Size   | ~42.9 MiB     |
+| File Size   | ~44.0 MiB     |
 
 ### Table Sizes
 
 | Table            | Record Count |
 | ---------------- | ------------ |
-| words            | 106,555      |
-| definitions      | 160,139      |
-| word_definitions | 177,683      |
-| pronunciations   | 110,506      |
+| words            | 109,350      |
+| definitions      | 163,702      |
+| word_definitions | 181,288      |
+| pronunciations   | 113,300      |
 
 ### Optimization Summary
 
