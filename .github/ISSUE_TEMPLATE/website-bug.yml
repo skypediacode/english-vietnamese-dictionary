@@ -14,7 +14,7 @@ body:
     id: url
     attributes:
       label: URL
-      placeholder: https://tudienenvi.vercel.app/?q=...
+      placeholder: https://skypedia.top/tu-dien/?q=...
   - type: input
     id: browser
     attributes:

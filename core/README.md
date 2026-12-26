@@ -2,7 +2,7 @@
 
 UI-independent modules for data building, search, entry presentation and speech. No framework and no packages. Two sites use them:
 
-- this repository's [`web/`](../web/README.md) (https://tudienenvi.vercel.app/);
+- this repository's [`web/`](../web/README.md), published at https://skypedia.top/tu-dien/;
 - [Skypedia](https://github.com/skypediacode/skypedia) (https://skypedia.top/tu-dien), which keeps a copy in `src/dictionary/core/`.
 
 **This folder and `dictionary_en_vi.db` are the source of truth.** Never edit Skypedia's copy.

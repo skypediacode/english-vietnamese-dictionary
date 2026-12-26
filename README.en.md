@@ -1,6 +1,6 @@
 # English–Vietnamese Dictionary & SQLite Database
-![Entries](https://img.shields.io/badge/entries-109%2C350-green)
-![Senses](https://img.shields.io/badge/senses-181%2C288-orange)
+![Entries](https://img.shields.io/badge/entries-113%2C139-green)
+![Senses](https://img.shields.io/badge/senses-186%2C339-orange)
 ![IPA](https://img.shields.io/badge/IPA%20coverage-100%25-green)
 ![License](https://img.shields.io/badge/license-CC%20BY--SA%204.0-blue)
 
@@ -8,9 +8,9 @@
 
 A free, open-source **English–Vietnamese dictionary**, available both as a **fast online dictionary** and as a **downloadable SQLite database** for developers. It contains 113,139 English words and expressions, 186,339 word senses with Vietnamese definitions, an English example sentence for every sense, and IPA pronunciation for every headword.
 
-### 🔎 [Open the online dictionary → tudienenvi.vercel.app](https://tudienenvi.vercel.app/)
+### 🔎 [Open the online dictionary → skypedia.top/tu-dien](https://skypedia.top/tu-dien/)
 
-[![Screenshot of the English–Vietnamese online dictionary showing the entry “record”](.github/assets/screenshot.png)](https://tudienenvi.vercel.app/?q=record)
+[![Screenshot of the English–Vietnamese online dictionary showing the entry “record”](.github/assets/screenshot.png)](https://skypedia.top/tu-dien/?q=record)
 
 ---
 
@@ -21,7 +21,7 @@ The website is a static page hosted on Vercel. The dictionary runs in your brows
 - **Instant search with autocomplete**: case-insensitive lookup of words, phrasal verbs and idioms, with keyboard navigation.
 - **Complete entries**: IPA (with UK/US labels where the data has them), part of speech, numbered Vietnamese senses and an example sentence for each sense.
 - **Pronunciation audio** from your browser's built-in voices (Web Speech API), with British and American English where available.
-- **Shareable links**: every entry has its own URL, for example [`?q=give+up`](https://tudienenvi.vercel.app/?q=give+up).
+- **Shareable links**: every entry has its own URL, for example [`?q=give+up`](https://skypedia.top/tu-dien/?q=give+up).
 - **Suggestions for missing words**: existing base forms (e.g. *happier → happy*) and nearby headwords.
 - **Related expressions**: phrases that start with the headword (e.g. *give → give up, give in…*).
 - **Light and dark themes**: follows your system setting, with a manual toggle.
@@ -242,4 +242,4 @@ The database and repository are licensed under **[Creative Commons Attribution-S
 
 **Author**: [Skypedia](mailto:skypediacode@gmail.com)
 
-**📊 [Statistics](stats.md) · 📄 [Schema](schema.sql) · 🌐 [Online dictionary](https://tudienenvi.vercel.app/)**
+**📊 [Statistics](stats.md) · 📄 [Schema](schema.sql) · 🌐 [Online dictionary](https://skypedia.top/tu-dien/)**

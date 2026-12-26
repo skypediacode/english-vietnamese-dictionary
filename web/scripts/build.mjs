@@ -17,7 +17,7 @@ const repoRoot = path.resolve(root, '..');
 const dist = path.join(root, 'dist');
 const dataDir = path.join(root, '.cache', 'data');
 
-const SITE = 'https://tudienenvi.vercel.app/';
+const SITE = 'https://skypedia.top/tu-dien/';
 const REPO = 'https://github.com/skypediacode/english-vietnamese-dictionary';
 const DB_DOWNLOAD = `${REPO}/raw/main/dictionary_en_vi.db`;
 

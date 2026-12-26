@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tudienenvi.vercel.app/sitemap.xml
+Sitemap: https://skypedia.top/tu-dien/sitemap.xml

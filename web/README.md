@@ -1,6 +1,6 @@
 # Website: English–Vietnamese online dictionary
 
-Source of **https://tudienenvi.vercel.app/**, a static, client-side dictionary hosted on Vercel. There is no backend, API key or account, and no framework: just HTML, CSS and vanilla JavaScript modules. Data building and search are in [`../core/`](../core/README.md), shared with https://skypedia.top/tu-dien.
+Source of a static, client-side dictionary, formerly at tudienenvi.vercel.app and now public at **https://skypedia.top/tu-dien/**. There is no backend, API key or account, and no framework: just HTML, CSS and vanilla JavaScript modules. Data building and search are in [`../core/`](../core/README.md), shared with Skypedia.
 
 ```text
 core/                     shared with Skypedia: data builder, search client, speech
@@ -31,10 +31,10 @@ pnpm run dev       # http://localhost:8080/ with rebuild on save and live reload
 pnpm run serve     # http://localhost:8080/
 pnpm run test:core # unit and parity tests of ../core
 pnpm test          # headless Chrome; set CHROME_PATH if Chrome is not in the default location
-node scripts/test.mjs https://tudienenvi.vercel.app/   # test the live site
+node scripts/test.mjs https://skypedia.top/tu-dien/   # test the live site
 ```
 
-Hosting is on Vercel. The root [`vercel.json`](../vercel.json) runs `build:db` and `build`, publishes `web/dist` and marks hashed assets and data as immutable, so nothing generated is committed. The Vercel project is `tudienenvi`.
+The public dictionary is now at https://skypedia.top/tu-dien/, which Skypedia builds from its own copy of `core/` (see [`../core/README.md`](../core/README.md)); the page there is not built from this folder. This folder is still built and published by the Vercel project `tudienenvi` (the former address, tudienenvi.vercel.app), through the root [`vercel.json`](../vercel.json), which runs `build:db` and `build`, publishes `web/dist` and marks hashed assets and data as immutable, so nothing generated is committed.
 
 ## Architecture
 

@@ -1,6 +1,6 @@
 # Từ điển Anh–Việt & Cơ sở dữ liệu SQLite
-![Entries](https://img.shields.io/badge/entries-109%2C350-green)
-![Senses](https://img.shields.io/badge/senses-181%2C288-orange)
+![Entries](https://img.shields.io/badge/entries-113%2C139-green)
+![Senses](https://img.shields.io/badge/senses-186%2C339-orange)
 ![IPA](https://img.shields.io/badge/IPA%20coverage-100%25-green)
 ![License](https://img.shields.io/badge/license-CC%20BY--SA%204.0-blue)
 
@@ -8,9 +8,9 @@
 
 **Từ điển Anh–Việt** miễn phí, mã nguồn mở, gồm hai phần: **từ điển trực tuyến** tra cứu nhanh và **cơ sở dữ liệu SQLite** tải về cho lập trình viên. Dữ liệu có 113.139 từ và cụm từ tiếng Anh, 186.339 nghĩa tiếng Việt, câu ví dụ tiếng Anh cho mọi nghĩa và phiên âm IPA cho mọi mục từ.
 
-### 🔎 [Mở từ điển online → tudienenvi.vercel.app](https://tudienenvi.vercel.app/)
+### 🔎 [Mở từ điển online → skypedia.top/tu-dien](https://skypedia.top/tu-dien/)
 
-[![Ảnh chụp màn hình từ điển Anh–Việt online với mục từ “record”](.github/assets/screenshot.png)](https://tudienenvi.vercel.app/?q=record)
+[![Ảnh chụp màn hình từ điển Anh–Việt online với mục từ “record”](.github/assets/screenshot.png)](https://skypedia.top/tu-dien/?q=record)
 
 ---
 
@@ -21,7 +21,7 @@ Trang web là trang tĩnh được host trên Vercel. Từ điển chạy ngay t
 - **Tìm kiếm tức thì, gợi ý khi gõ**: tra từ, cụm động từ và thành ngữ (không phân biệt hoa thường), điều hướng bằng bàn phím.
 - **Mục từ đầy đủ**: phiên âm IPA (ghi UK/US khi dữ liệu có), từ loại, các nghĩa tiếng Việt đánh số và câu ví dụ cho từng nghĩa.
 - **Phát âm** bằng giọng đọc sẵn có của trình duyệt (Web Speech API), có giọng Anh–Anh và Anh–Mỹ nếu thiết bị hỗ trợ.
-- **Liên kết chia sẻ**: mỗi mục từ có URL riêng, ví dụ [`?q=give+up`](https://tudienenvi.vercel.app/?q=give+up).
+- **Liên kết chia sẻ**: mỗi mục từ có URL riêng, ví dụ [`?q=give+up`](https://skypedia.top/tu-dien/?q=give+up).
 - **Gợi ý khi không tìm thấy**: dạng gốc có trong từ điển (vd. *happier → happy*) và các từ gần giống.
 - **Cụm từ liên quan**: các cụm bắt đầu bằng từ đang tra (vd. *give → give up, give in…*).
 - **Giao diện sáng/tối**: theo cài đặt hệ thống, có thể chuyển thủ công.
@@ -240,4 +240,4 @@ Cơ sở dữ liệu và kho mã nguồn được cấp phép theo **[Creative C
 
 **Tác giả**: [Skypedia](mailto:skypediacode@gmail.com)
 
-**📊 [Thống kê](stats.md) · 📄 [Schema](schema.sql) · 🌐 [Từ điển online](https://tudienenvi.vercel.app/)**
+**📊 [Thống kê](stats.md) · 📄 [Schema](schema.sql) · 🌐 [Từ điển online](https://skypedia.top/tu-dien/)**
