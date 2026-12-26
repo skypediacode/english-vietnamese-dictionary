@@ -94,7 +94,7 @@ Layout shift was 0 and long tasks 0 ms in both.
 Static, crawlable entry pages (`/word/beautiful/`) are the main remaining SEO opportunity. They were deferred deliberately:
 
 - **No popularity data.** The database has no frequency information to choose "high-value" words. Picking words arbitrarily, or adding a frequency list with different licensing, would be guesswork.
-- **Scale.** All 116,426 entries at ~3–5 KiB each is ~400 MiB and over 100,000 files. That is a very large static deployment, slow to build and deploy, and it is a lot of near-duplicate content for a new site.
+- **Scale.** All 121,069 entries at ~3–5 KiB each is ~400 MiB and over 100,000 files. That is a very large static deployment, slow to build and deploy, and it is a lot of near-duplicate content for a new site.
 
 Recommended path:
 

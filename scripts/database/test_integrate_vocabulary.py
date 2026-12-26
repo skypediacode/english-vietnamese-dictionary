@@ -27,6 +27,33 @@ def record(word, ipa, **extra):
             "example": f"This is a {word}.", "ipa": ipa, **extra}
 
 
+# Readings that cannot be composed from the separate words or letters. The first three were published wrong once.
+READINGS = {
+    "Ho Chi Minh Thought": "/ˌhəʊ ˌtʃiː ˈmɪn θɔːt/",
+    "MOOC": "/muːk/",
+    "PET scan": "/ˈpet skæn/",
+    "AIDS": "/eɪdz/",
+    "ELISA": "/ɪˈlaɪzə/",
+    "CRISPR": "/ˈkrɪspə(r)/",
+    "RAM": "/ræm/",
+    "JSON": "/ˈdʒeɪsn/",
+    "MOSFET": "/ˈmɒsfet/",
+    "SCADA": "/ˈskɑːdə/",
+    "HVAC": "/ˈeɪtʃ væk/",
+    "MAC address": "/ˈmæk əˌdres/",
+    "HACCP": "/ˈhæsəp/",
+    "EBITDA": "/ˈiːbɪtdɑː/",
+    "LED": "/ˌel iː ˈdiː/",
+    "URL": "/ˌjuː ɑː ˈel/",
+    "lead time": "/ˈliːd taɪm/",
+    "lead apron": "/led ˈeɪprən/",
+    "live wire": "/laɪv ˈwaɪə(r)/",
+    "feng shui": "/ˌfʌŋ ˈʃweɪ/",
+    "sous vide": "/ˌsuː ˈviːd/",
+    "mens rea": "/ˌmenz ˈreɪə/",
+}
+
+
 class IntegrationTest(unittest.TestCase):
     def integrate(self, stored, *records):
         """Integrate into a dictionary whose headwords have the pronunciations `stored`; return the result."""
@@ -116,6 +143,15 @@ class PublishedDataTest(unittest.TestCase):
                for part in item["ipa"].strip("/").split()
                if len(nuclei.findall(part.replace("(r)", ""))) > 1 and not re.search("[ˈˌ]", part)]
         self.assertEqual(bad, [])
+
+    def test_acronyms_names_and_loanwords_keep_their_reading(self):
+        with closing(sqlite3.connect(iv.DB.as_uri() + "?mode=ro", uri=True)) as db:
+            for word, ipa in READINGS.items():
+                with self.subTest(word):
+                    stored = [row[0] for row in db.execute(
+                        "SELECT ipa FROM pronunciations p JOIN words w ON w.id = p.word_id WHERE w.word = ?",
+                        (iv.lookup_key(word),))]
+                    self.assertIn(ipa, stored)
 
 
 if __name__ == "__main__":

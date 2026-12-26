@@ -18,7 +18,9 @@ ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
 SUBJECTS = ("physics", "mathematics", "chemistry", "biology",
             "literature-linguistics", "history", "geography", "archaeology-anthropology", "earth-sciences",
-            "philosophy", "psychology", "sociology", "education", "political-science")
+            "philosophy", "psychology", "sociology", "education", "political-science",
+            "technology-engineering", "economics-business-law", "medicine-health", "agriculture-food",
+            "arts-culture-sports")
 DB = ROOT / "dictionary_en_vi.db"
 TABLES = ("words", "definitions", "word_definitions", "pronunciations")
 POS = {"noun": {"N", "noun"}, "adj": {"A"}, "verb": {"V"}, "adv": {"adv"},

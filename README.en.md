@@ -1,12 +1,12 @@
 # English–Vietnamese Dictionary & SQLite Database
-![Entries](https://img.shields.io/badge/entries-116%2C426-green)
-![Senses](https://img.shields.io/badge/senses-190%2C145-orange)
+![Entries](https://img.shields.io/badge/entries-121%2C069-green)
+![Senses](https://img.shields.io/badge/senses-196%2C462-orange)
 ![IPA](https://img.shields.io/badge/IPA%20coverage-100%25-green)
 ![License](https://img.shields.io/badge/license-CC%20BY--SA%204.0-blue)
 
 [Tiếng Việt](README.md) | **English**
 
-A free, open-source **English–Vietnamese dictionary**, available both as a **fast online dictionary** and as a **downloadable SQLite database** for developers. It contains 116,426 English words and expressions, 190,145 word senses with Vietnamese definitions, an English example sentence for every sense, and IPA pronunciation for every headword.
+A free, open-source **English–Vietnamese dictionary**, available both as a **fast online dictionary** and as a **downloadable SQLite database** for developers. It contains 121,069 English words and expressions, 196,462 word senses with Vietnamese definitions, an English example sentence for every sense, and IPA pronunciation for every headword.
 
 ### 🔎 [Open the online dictionary → skypedia.top/tu-dien](https://skypedia.top/tu-dien/)
 
@@ -32,13 +32,13 @@ How it works: at build time the database becomes small JSON files sorted by head
 
 | Metric | Count |
 | --- | --- |
-| English headwords (`words`) | 116,426 |
-| …of which multi-word expressions (phrasal verbs, idioms, phrases) | 18,209 |
-| Vietnamese definitions (`definitions`) | 172,349 |
-| Word–definition pairs / senses (`word_definitions`) | 190,145 |
-| Example sentences | 190,145 (100% of senses) |
-| IPA pronunciations (`pronunciations`) | 120,397 (every headword has at least one) |
-| File size | ~46.8 MiB (SQLite 3, UTF-8, page size 4096) |
+| English headwords (`words`) | 121,069 |
+| …of which multi-word expressions (phrasal verbs, idioms, phrases) | 21,920 |
+| Vietnamese definitions (`definitions`) | 178,319 |
+| Word–definition pairs / senses (`word_definitions`) | 196,462 |
+| Example sentences | 196,462 (100% of senses) |
+| IPA pronunciations (`pronunciations`) | 125,044 (every headword has at least one) |
+| File size | ~48.7 MiB (SQLite 3, UTF-8, page size 4096) |
 
 The general physics enrichment integrates **2,858 headword–POS–sense records** across 39 topics. It adds **1,666 primary headwords**, **1,880 physics senses**, and corrects **70 existing meanings**. Spelling variants account for a further **60 headwords**, **68 senses**, and **11 meaning corrections**. See the [integration report](data/physics/integration_report.md).
 
@@ -48,12 +48,14 @@ The literature and linguistics, history, geography, archaeology and anthropology
 
 The philosophy, psychology, sociology, education and political science enrichment integrates **3,826 headword–POS–sense records** (495, 941, 634, 924 and 832). It adds **3,137 primary headwords** and **3,606 senses**, and corrects **170 existing meanings**. Spelling variants account for a further **150 headwords** and **200 senses**. See the [integration report](data/social_sciences_integration_report.md).
 
+The multidisciplinary enrichment (technology and engineering; economics, business and law; medicine and health; agriculture, food and manufacturing; arts, culture and sports) integrates **6,669 headword–POS–sense records** (1,441, 1,720, 1,300, 986 and 1,222). It adds **4,357 primary headwords** and **5,950 senses**, and corrects **571 existing meanings**. Spelling variants account for a further **286 headwords** and **367 senses**. See the [integration report](data/multidisciplinary_integration_report.md).
+
 > [!TIP]
 > See [`stats.md`](stats.md) for details of the data cleaning and optimisation process.
 
 ## 🚀 Download
 
-- **Direct download:** [`dictionary_en_vi.db`](https://github.com/skypediacode/english-vietnamese-dictionary/raw/main/dictionary_en_vi.db) (~46.8 MiB)
+- **Direct download:** [`dictionary_en_vi.db`](https://github.com/skypediacode/english-vietnamese-dictionary/raw/main/dictionary_en_vi.db) (~48.7 MiB)
 - **Command line:**
 
 ```bash

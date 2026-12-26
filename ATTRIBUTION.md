@@ -22,7 +22,8 @@ This project transforms and enhances the MinhQND data with additional example se
 - **Mathematics, Chemistry and Biology Vocabulary:** Integrated 5,024 reviewed headword–POS–sense records with Vietnamese meanings, IPA and original English examples. Method and changes are recorded in the [integration report](data/science_integration_report.md).
 - **Humanities, Geography and Earth Science Vocabulary:** Integrated 7,495 reviewed headword–POS–sense records on literature and linguistics, history, geography, archaeology and anthropology, and Earth science, with Vietnamese meanings, IPA and original English examples. Method and changes are recorded in the [integration report](data/humanities_integration_report.md).
 - **Social Sciences and Philosophy Vocabulary:** Integrated 3,826 reviewed headword–POS–sense records on philosophy, psychology, sociology, education and political science, with Vietnamese meanings, IPA and original English examples. Method and changes are recorded in the [integration report](data/social_sciences_integration_report.md).
-- Database optimization: removed invalid words, orphaned definitions, double-word/ordinal entries, noise words, unused columns, standardized pronunciations, and applied VACUUM (current database ~46.8 MiB, original file ~170 MB)
+- **Multidisciplinary Vocabulary:** Integrated 6,669 reviewed headword–POS–sense records on technology and engineering, economics, business and law, medicine and health, agriculture, food and manufacturing, and arts, culture and sports, with Vietnamese meanings, IPA and original English examples. Method and changes are recorded in the [integration report](data/multidisciplinary_integration_report.md).
+- Database optimization: removed invalid words, orphaned definitions, double-word/ordinal entries, noise words, unused columns, standardized pronunciations, and applied VACUUM (current database ~48.7 MiB, original file ~170 MB)
 - Repository creation and documentation
 
 This version builds upon and enhances the upstream sources through data curation, validation, and transformation into a comprehensive, queryable SQLite database.
@@ -99,7 +100,7 @@ This dataset has undergone:
 - **IPA fix:** Corrected IPA data from the original minhqnd source and resolved all missing English IPAs to achieve 100.0% coverage database-wide using a custom G2P neural-fallback pipeline.
 - **Enrichment:** Addition and enhancement of example sentences for educational use (upgraded 18,636 fragment examples to complete sentences containing exact headwords)
 - **Formatting:** Normalization for SQLite storage and efficient querying
-- **Optimization:** Removed invalid words and orphaned definitions, double-word/ordinal entries, standardized pronunciations, dropped unused columns and analysis tables, VACUUM applied (current database ~46.8 MiB, original file ~170 MB)
+- **Optimization:** Removed invalid words and orphaned definitions, double-word/ordinal entries, standardized pronunciations, dropped unused columns and analysis tables, VACUUM applied (current database ~48.7 MiB, original file ~170 MB)
 
 ### Example Sentences
 

@@ -10,29 +10,29 @@ Cơ sở dữ liệu từ điển SQLite này chứa dữ liệu dịch tiếng 
 
 | Chỉ số                   | Số lượng |
 | ------------------------ | -------- |
-| Từ tiếng Anh             | 116,426  |
+| Từ tiếng Anh             | 121,069  |
 | Từ tiếng Việt            | 0        |
-| Tổng số từ               | 116,426  |
-| Định nghĩa tiếng Việt    | 172,349  |
-| Cặp từ-định nghĩa        | 190,145  |
-| Phiên âm IPA             | 120,397  |
-| Câu ví dụ                | 190,145  |
-| Kích thước cơ sở dữ liệu | ~46.8 MiB |
+| Tổng số từ               | 121,069  |
+| Định nghĩa tiếng Việt    | 178,319  |
+| Cặp từ-định nghĩa        | 196,462  |
+| Phiên âm IPA             | 125,044  |
+| Câu ví dụ                | 196,462  |
+| Kích thước cơ sở dữ liệu | ~48.7 MiB |
 
 ### Phạm vi định nghĩa
 
 | Danh mục          | Số lượng | Phần trăm |
 | ----------------- | -------- | --------- |
-| Cặp từ-định nghĩa | 190,145  | 100%      |
-| Cặp có ví dụ      | 190,145  | 100%      |
+| Cặp từ-định nghĩa | 196,462  | 100%      |
+| Cặp có ví dụ      | 196,462  | 100%      |
 | Cặp thiếu ví dụ   | 0        | 0%        |
 
 ### Phạm vi phiên âm
 
 | Danh mục        | Số lượng | Phần trăm |
 | --------------- | -------- | --------- |
-| Tổng số từ      | 116,426  | 100%      |
-| Từ có IPA       | 116,426  | 100%      |
+| Tổng số từ      | 121,069  | 100%      |
+| Từ có IPA       | 121,069  | 100%      |
 | Từ không có IPA | 0        | 0%        |
 
 ### Từ vựng vật lý đại cương
@@ -51,6 +51,10 @@ Cơ sở dữ liệu từ điển SQLite này chứa dữ liệu dịch tiếng 
 
 Đợt làm giàu từ vựng triết học, tâm lý học, xã hội học, giáo dục học và chính trị học tích hợp 3.826 bản ghi theo mục từ, từ loại và nghĩa (lần lượt 495, 941, 634, 924 và 832). Đợt này bổ sung 3.137 mục từ chính, 3.606 nghĩa và sửa 170 nghĩa hiện có. Các biến thể chính tả bổ sung thêm 150 mục từ và 200 nghĩa. Xem [báo cáo tích hợp](data/social_sciences_integration_report.md).
 
+### Từ vựng đa ngành
+
+Đợt làm giàu từ vựng đa ngành (công nghệ và kỹ thuật; kinh tế, kinh doanh và luật; y học và sức khỏe; nông nghiệp, thực phẩm và sản xuất; nghệ thuật, văn hóa và thể thao) tích hợp 6.669 bản ghi theo mục từ, từ loại và nghĩa (lần lượt 1.441, 1.720, 1.300, 986 và 1.222). Đợt này bổ sung 4.357 mục từ chính, 5.950 nghĩa và sửa 571 nghĩa hiện có. Các biến thể chính tả bổ sung thêm 286 mục từ và 367 nghĩa. Xem [báo cáo tích hợp](data/multidisciplinary_integration_report.md).
+
 ### Đặc điểm tệp cơ sở dữ liệu
 
 | Tài sản          | Giá trị   |
@@ -59,16 +63,16 @@ Cơ sở dữ liệu từ điển SQLite này chứa dữ liệu dịch tiếng 
 | Nén              | Không nén |
 | Kích thước trang | 4096 byte |
 | Mã hóa           | UTF-8     |
-| Kích thước tệp   | ~46.8 MiB  |
+| Kích thước tệp   | ~48.7 MiB  |
 
 ### Kích thước bảng
 
 | Bảng             | Số bản ghi |
 | ---------------- | ---------- |
-| words            | 116,426    |
-| definitions      | 172,349    |
-| word_definitions | 190,145    |
-| pronunciations   | 120,397    |
+| words            | 121,069    |
+| definitions      | 178,319    |
+| word_definitions | 196,462    |
+| pronunciations   | 125,044    |
 
 ### Tóm tắt tối ưu hóa
 
@@ -110,29 +114,29 @@ This SQLite dictionary database contains comprehensive English-Vietnamese transl
 
 | Metric                 | Count    |
 | ---------------------- | -------- |
-| English Words          | 116,426  |
+| English Words          | 121,069  |
 | Vietnamese Words       | 0        |
-| Total Words            | 116,426  |
-| Vietnamese Definitions | 172,349  |
-| Word-Definition Pairs  | 190,145  |
-| IPA Pronunciations     | 120,397  |
-| Example Sentences      | 190,145  |
-| Database Size          | ~46.8 MiB |
+| Total Words            | 121,069  |
+| Vietnamese Definitions | 178,319  |
+| Word-Definition Pairs  | 196,462  |
+| IPA Pronunciations     | 125,044  |
+| Example Sentences      | 196,462  |
+| Database Size          | ~48.7 MiB |
 
 ### Definition Coverage
 
 | Category               | Count   | Percentage |
 | ---------------------- | ------- | ---------- |
-| Word-Definition Pairs  | 190,145 | 100%       |
-| Pairs with Examples    | 190,145 | 100%       |
+| Word-Definition Pairs  | 196,462 | 100%       |
+| Pairs with Examples    | 196,462 | 100%       |
 | Pairs Missing Examples | 0       | 0%         |
 
 ### Pronunciation Coverage
 
 | Category          | Count   | Percentage |
 | ----------------- | ------- | ---------- |
-| Total Words       | 116,426 | 100%       |
-| Words with IPA    | 116,426 | 100%       |
+| Total Words       | 121,069 | 100%       |
+| Words with IPA    | 121,069 | 100%       |
 | Words without IPA | 0       | 0%         |
 
 All English words now have 100% IPA coverage with 0 missing records.
@@ -153,6 +157,10 @@ The literature and linguistics, history, geography, archaeology and anthropology
 
 The philosophy, psychology, sociology, education and political science enrichment integrates 3,826 headword–POS–sense records (495, 941, 634, 924 and 832). It adds 3,137 primary headwords and 3,606 senses, and corrects 170 existing meanings. Spelling variants account for a further 150 headwords and 200 senses. See the [integration report](data/social_sciences_integration_report.md).
 
+### Multidisciplinary Vocabulary
+
+The multidisciplinary enrichment (technology and engineering; economics, business and law; medicine and health; agriculture, food and manufacturing; arts, culture and sports) integrates 6,669 headword–POS–sense records (1,441, 1,720, 1,300, 986 and 1,222). It adds 4,357 primary headwords and 5,950 senses, and corrects 571 existing meanings. Spelling variants account for a further 286 headwords and 367 senses. See the [integration report](data/multidisciplinary_integration_report.md).
+
 ### Database File Characteristics
 
 | Property    | Value        |
@@ -161,16 +169,16 @@ The philosophy, psychology, sociology, education and political science enrichmen
 | Compression | Uncompressed |
 | Page Size   | 4096 bytes   |
 | Encoding    | UTF-8        |
-| File Size   | ~46.8 MiB     |
+| File Size   | ~48.7 MiB     |
 
 ### Table Sizes
 
 | Table            | Record Count |
 | ---------------- | ------------ |
-| words            | 116,426      |
-| definitions      | 172,349      |
-| word_definitions | 190,145      |
-| pronunciations   | 120,397      |
+| words            | 121,069      |
+| definitions      | 178,319      |
+| word_definitions | 196,462      |
+| pronunciations   | 125,044      |
 
 ### Optimization Summary
 
