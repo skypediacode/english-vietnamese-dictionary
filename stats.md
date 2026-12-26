@@ -10,29 +10,29 @@ Cơ sở dữ liệu từ điển SQLite này chứa dữ liệu dịch tiếng 
 
 | Chỉ số                   | Số lượng |
 | ------------------------ | -------- |
-| Từ tiếng Anh             | 109,350  |
+| Từ tiếng Anh             | 113,139  |
 | Từ tiếng Việt            | 0        |
-| Tổng số từ               | 109,350  |
-| Định nghĩa tiếng Việt    | 163,701  |
-| Cặp từ-định nghĩa        | 181,288  |
-| Phiên âm IPA             | 113,310  |
-| Câu ví dụ                | 181,288  |
-| Kích thước cơ sở dữ liệu | ~44.0 MiB |
+| Tổng số từ               | 113,139  |
+| Định nghĩa tiếng Việt    | 168,758  |
+| Cặp từ-định nghĩa        | 186,339  |
+| Phiên âm IPA             | 117,106  |
+| Câu ví dụ                | 186,339  |
+| Kích thước cơ sở dữ liệu | ~45.5 MiB |
 
 ### Phạm vi định nghĩa
 
 | Danh mục          | Số lượng | Phần trăm |
 | ----------------- | -------- | --------- |
-| Cặp từ-định nghĩa | 181,288  | 100%      |
-| Cặp có ví dụ      | 181,288  | 100%      |
+| Cặp từ-định nghĩa | 186,339  | 100%      |
+| Cặp có ví dụ      | 186,339  | 100%      |
 | Cặp thiếu ví dụ   | 0        | 0%        |
 
 ### Phạm vi phiên âm
 
 | Danh mục        | Số lượng | Phần trăm |
 | --------------- | -------- | --------- |
-| Tổng số từ      | 109,350  | 100%      |
-| Từ có IPA       | 109,350  | 100%      |
+| Tổng số từ      | 113,139  | 100%      |
+| Từ có IPA       | 113,139  | 100%      |
 | Từ không có IPA | 0        | 0%        |
 
 ### Từ vựng vật lý đại cương
@@ -43,6 +43,10 @@ Cơ sở dữ liệu từ điển SQLite này chứa dữ liệu dịch tiếng 
 
 Đợt làm giàu từ vựng toán học, hóa học và sinh học tích hợp 5.024 bản ghi theo mục từ, từ loại và nghĩa (lần lượt 1.457, 1.459 và 2.108). Đợt này bổ sung 2.704 mục từ chính, 3.470 nghĩa và sửa 861 nghĩa hiện có. Các biến thể chính tả bổ sung thêm 91 mục từ và 135 nghĩa. Xem [báo cáo tích hợp](data/science_integration_report.md).
 
+### Từ vựng nhân văn, địa lý và khoa học Trái Đất
+
+Đợt làm giàu từ vựng văn học và ngôn ngữ học, lịch sử, địa lý, khảo cổ học và nhân học, khoa học Trái Đất tích hợp 7.495 bản ghi theo mục từ, từ loại và nghĩa (lần lượt 2.172, 1.315, 1.572, 1.054 và 1.382). Đợt này bổ sung 3.619 mục từ chính, 4.794 nghĩa và sửa 1.849 nghĩa hiện có. Các biến thể chính tả bổ sung thêm 170 mục từ và 257 nghĩa. Xem [báo cáo tích hợp](data/humanities_integration_report.md).
+
 ### Đặc điểm tệp cơ sở dữ liệu
 
 | Tài sản          | Giá trị   |
@@ -51,16 +55,16 @@ Cơ sở dữ liệu từ điển SQLite này chứa dữ liệu dịch tiếng 
 | Nén              | Không nén |
 | Kích thước trang | 4096 byte |
 | Mã hóa           | UTF-8     |
-| Kích thước tệp   | ~44.0 MiB  |
+| Kích thước tệp   | ~45.5 MiB  |
 
 ### Kích thước bảng
 
 | Bảng             | Số bản ghi |
 | ---------------- | ---------- |
-| words            | 109,350    |
-| definitions      | 163,701    |
-| word_definitions | 181,288    |
-| pronunciations   | 113,310    |
+| words            | 113,139    |
+| definitions      | 168,758    |
+| word_definitions | 186,339    |
+| pronunciations   | 117,106    |
 
 ### Tóm tắt tối ưu hóa
 
@@ -102,29 +106,29 @@ This SQLite dictionary database contains comprehensive English-Vietnamese transl
 
 | Metric                 | Count    |
 | ---------------------- | -------- |
-| English Words          | 109,350  |
+| English Words          | 113,139  |
 | Vietnamese Words       | 0        |
-| Total Words            | 109,350  |
-| Vietnamese Definitions | 163,701  |
-| Word-Definition Pairs  | 181,288  |
-| IPA Pronunciations     | 113,310  |
-| Example Sentences      | 181,288  |
-| Database Size          | ~44.0 MiB |
+| Total Words            | 113,139  |
+| Vietnamese Definitions | 168,758  |
+| Word-Definition Pairs  | 186,339  |
+| IPA Pronunciations     | 117,106  |
+| Example Sentences      | 186,339  |
+| Database Size          | ~45.5 MiB |
 
 ### Definition Coverage
 
 | Category               | Count   | Percentage |
 | ---------------------- | ------- | ---------- |
-| Word-Definition Pairs  | 181,288 | 100%       |
-| Pairs with Examples    | 181,288 | 100%       |
+| Word-Definition Pairs  | 186,339 | 100%       |
+| Pairs with Examples    | 186,339 | 100%       |
 | Pairs Missing Examples | 0       | 0%         |
 
 ### Pronunciation Coverage
 
 | Category          | Count   | Percentage |
 | ----------------- | ------- | ---------- |
-| Total Words       | 109,350 | 100%       |
-| Words with IPA    | 109,350 | 100%       |
+| Total Words       | 113,139 | 100%       |
+| Words with IPA    | 113,139 | 100%       |
 | Words without IPA | 0       | 0%         |
 
 All English words now have 100% IPA coverage with 0 missing records.
@@ -137,6 +141,10 @@ Integrated 2,858 physics records, adding 1,666 primary headwords and 1,880 sense
 
 The mathematics, chemistry and biology enrichment integrates 5,024 headword–POS–sense records (1,457, 1,459 and 2,108). It adds 2,704 primary headwords and 3,470 senses, and corrects 861 existing meanings. Spelling variants account for a further 91 headwords and 135 senses. See the [integration report](data/science_integration_report.md).
 
+### Humanities, Geography and Earth Science Vocabulary
+
+The literature and linguistics, history, geography, archaeology and anthropology, and Earth science enrichment integrates 7,495 headword–POS–sense records (2,172, 1,315, 1,572, 1,054 and 1,382). It adds 3,619 primary headwords and 4,794 senses, and corrects 1,849 existing meanings. Spelling variants account for a further 170 headwords and 257 senses. See the [integration report](data/humanities_integration_report.md).
+
 ### Database File Characteristics
 
 | Property    | Value        |
@@ -145,16 +153,16 @@ The mathematics, chemistry and biology enrichment integrates 5,024 headword–PO
 | Compression | Uncompressed |
 | Page Size   | 4096 bytes   |
 | Encoding    | UTF-8        |
-| File Size   | ~44.0 MiB     |
+| File Size   | ~45.5 MiB     |
 
 ### Table Sizes
 
 | Table            | Record Count |
 | ---------------- | ------------ |
-| words            | 109,350      |
-| definitions      | 163,701      |
-| word_definitions | 181,288      |
-| pronunciations   | 113,310      |
+| words            | 113,139      |
+| definitions      | 168,758      |
+| word_definitions | 186,339      |
+| pronunciations   | 117,106      |
 
 ### Optimization Summary
 

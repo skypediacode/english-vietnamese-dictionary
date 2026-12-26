@@ -51,4 +51,4 @@ python scripts/database/integrate_vocabulary.py verify --subject physics
 
 The dry run evaluates the full transaction on an in-memory snapshot. `verify` requires the same transaction to produce zero writes. The overlay uses the repository's [CC BY-SA 4.0 license](../../LICENSE) and [attribution](../../ATTRIBUTION.md).
 
-The script has since been generalised to all subjects. The [science enrichment](../science_integration_report.md) later replaced 27 phrase pronunciations in this overlay that contained only the last word or part of it, such as `quadratic equation`; the former values are kept in `bad_ipa`.
+The script has since been generalised to all subjects. The [science enrichment](../science_integration_report.md) later replaced 27 phrase pronunciations in this overlay that contained only the last word or part of it, such as `quadratic equation`; the former values are kept in `bad_ipa`. The [humanities enrichment](../humanities_integration_report.md) later corrected another 110 pronunciations, most of which copied the spelling, such as `fɒrkɛ` for `force`.

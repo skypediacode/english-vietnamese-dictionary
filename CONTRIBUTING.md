@@ -18,7 +18,7 @@ Please give a source for corrections where possible. All contributed data is pub
 - Keep the existing schema (see [`schema.sql`](schema.sql)) so that existing users' queries keep working.
 - Describe what changed and how (a script in `scripts/database/` is preferred over manual edits).
 - Run `python scripts/database/optimize_dictionaries.py` (integrity check, `ANALYZE`, `VACUUM`).
-- Scientific vocabulary comes from the reviewed records in `data/<subject>/<subject>_en_vi.jsonl`. Edit those, then run `python scripts/database/integrate_vocabulary.py dry-run`, `apply` and `verify`; see the [integration report](data/science_integration_report.md).
+- Subject vocabulary comes from the reviewed records in `data/<subject>/<subject>_en_vi.jsonl`. Edit those, then run `python scripts/database/integrate_vocabulary.py dry-run`, `apply` and `verify`, and `python -m unittest discover -s scripts/database`; see the [science](data/science_integration_report.md) and [humanities](data/humanities_integration_report.md) reports.
 - Update the statistics in `README.md`, `README.en.md` and `stats.md` if counts change.
 
 The website rebuilds automatically from the database on every push to `main`. Skypedia (https://skypedia.top/tu-dien) keeps serving the commit it last synchronised; see [`core/README.md`](core/README.md).

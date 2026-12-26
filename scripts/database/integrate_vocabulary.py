@@ -16,11 +16,13 @@ import unicodedata
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
-SUBJECTS = ("physics", "mathematics", "chemistry", "biology")
+SUBJECTS = ("physics", "mathematics", "chemistry", "biology",
+            "literature-linguistics", "history", "geography", "archaeology-anthropology", "earth-sciences")
 DB = ROOT / "dictionary_en_vi.db"
 TABLES = ("words", "definitions", "word_definitions", "pronunciations")
 POS = {"noun": {"N", "noun"}, "adj": {"A"}, "verb": {"V"}, "adv": {"adv"},
        "prep": {"E"}, "phrase": {"phrase"}, "abbrev": {"abbrev"}, "prefix": {"prefix"}}
+IPA_VOWELS = re.compile("[aeiouyæøœɐɑɒɔəɘɛɜɝɚɤɞɨɪɯɵʉʊʌ]+")
 APOSTROPHES = str.maketrans(dict.fromkeys("’‘ʼ´`", "'"))
 VI_LABEL = re.compile(
     r"\((?:vật l[ýí]|toán(?: học)?|điện(?: học)?|hóa học|hoá học|"
@@ -73,6 +75,18 @@ def valid_ipa(value):
             and any(char.isalpha() for char in inner))
 
 
+def truncated_ipa(word, stored, reviewed):
+    """The legacy import kept only the stressed tail of many phrases ("/ ˈtæks/" for "carbon tax").
+
+    Such a row is well formed, so valid_ipa() accepts it. It is recognised by a final hyphen, or by having both
+    fewer spoken words and fewer syllables than the reviewed pronunciation.
+    """
+    if stored.rstrip("/ ").endswith("-") and not word.endswith("-"):
+        return True
+    return (len(word.split()) > 1 and len(stored.strip("/ ").split()) < len(reviewed.strip("/ ").split())
+            and len(IPA_VOWELS.findall(stored)) < len(IPA_VOWELS.findall(reviewed)))
+
+
 def read_inputs(subjects=SUBJECTS):
     records, seen = [], {}
     for subject in subjects:
@@ -90,6 +104,8 @@ def read_inputs(subjects=SUBJECTS):
             seen[key] = label
             require(record["db_pos"] in POS[record["pos"]] and record["vi"].strip()
                     and record["example"].strip() and valid_ipa(record["ipa"]), f"Invalid record: {label}")
+            require(len(IPA_VOWELS.findall(record["ipa"])) >= len(record["word"].split()),
+                    f"Incomplete pronunciation: {label}")
             records.append({**record, "subject": subject})
     return records
 
@@ -184,9 +200,10 @@ class Integration:
 
     def pronunciation(self, word_id, record, actions):
         rows = self.db.execute(PRONUNCIATIONS, (word_id,)).fetchall()
-        ipa, bad = record["ipa"], record.get("bad_ipa")
+        ipa, bad = record["ipa"], record.get("bad_ipa", [])
+        bad = [bad] if isinstance(bad, str) else bad
         changes = []
-        if not rows or (record.get("keep_other_ipa") and any(row["ipa"] == bad for row in rows)
+        if not rows or (record.get("keep_other_ipa") and any(row["ipa"] in bad for row in rows)
                         and not any(row["ipa"] == ipa for row in rows)):
             action = "ipa_alternatives_added" if rows else "ipa_added"
             actions.append(action)
@@ -194,7 +211,8 @@ class Integration:
                 "INSERT INTO pronunciations (word_id, ipa) VALUES (?,?)", (word_id, ipa),
             ).lastrowid)
         for row in rows:
-            if valid_ipa(row["ipa"]) and (row["ipa"] != bad or record.get("keep_other_ipa")):
+            if (valid_ipa(row["ipa"]) and not truncated_ipa(record["word"], row["ipa"], ipa)
+                    and (row["ipa"] not in bad or record.get("keep_other_ipa"))):
                 continue
             if self.db.execute(
                 "SELECT 1 FROM pronunciations WHERE word_id=? AND ipa=? AND region IS ? AND id<>?",
@@ -223,9 +241,9 @@ class Integration:
             require((sense["definition"], sense["pos"], sense["example"])
                     == (record["vi"], record["db_pos"], record["example"]),
                     f'Sense validation failed: {record["id"]}')
-            require(any(valid_ipa(row["ipa"]) for row in
-                        self.db.execute(PRONUNCIATIONS, (result["word_id"],))),
-                    f'IPA validation failed: {record["id"]}')
+            stored = [row["ipa"] for row in self.db.execute(PRONUNCIATIONS, (result["word_id"],))]
+            require(stored and all(valid_ipa(ipa) and not truncated_ipa(record["word"], ipa, record["ipa"])
+                                   for ipa in stored), f'IPA validation failed: {record["id"]}')
         require([tuple(row) for row in self.db.execute("PRAGMA integrity_check")] == [("ok",)],
                 "SQLite integrity check failed")
         require(not self.db.execute("PRAGMA foreign_key_check").fetchall(), "Foreign key check failed")
