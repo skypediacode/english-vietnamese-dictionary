@@ -31,3 +31,5 @@ __pycache__/
 .env*
 AGENTS.md
 CLAUDE.md
+prompt1.md
+prompt2.md
