@@ -31,7 +31,7 @@ Actions can overlap. Each cell gives primary records + spelling variants.
 - **Examples.** All sentences were written for this dictionary. Political, religious and ethnic subjects are described neutrally.
 - **Offensive and dated terms** such as `moron` and `feeble-minded` carry a label.
 - **Review.** Separate AI reviewers read every record. Their 299 findings were assessed and applied. No specialist or teacher has reviewed the data.
-- **Pronunciation.** IPA is British. The headwords use 3,178 distinct words. For 2,319 the transcription agrees with, or comes from, a reference (Wiktionary's British or unlabelled entries, or Britfone); 80 are confirmed for stress only and 43 were chosen between conflicting references. 708 were transcribed or chosen by hand; 427 of these are in none of the references and 24 only in American form, so they have had no independent confirmation. The other 28 are letter names and function words. Phrases are joined from their words.
+- **Pronunciation.** IPA is British. The headwords use 3,173 distinct words. For 2,317 the transcription agrees with, or comes from, a reference (Wiktionary's British or unlabelled entries, or Britfone); 80 are confirmed for stress only and 43 were chosen between conflicting references. 707 were transcribed or chosen by hand; 426 of these are in none of the references and 24 only in American form, so they have had no independent confirmation. The other 26 are letter names and function words. Phrases are joined from their words.
 - **Spelling.** British spelling is primary. American spellings are separate headwords.
 
 ## Integration and checks
