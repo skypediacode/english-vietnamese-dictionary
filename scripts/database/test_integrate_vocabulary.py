@@ -8,6 +8,7 @@ import re
 import sqlite3
 import unittest
 
+import audit_vocabulary
 import integrate_vocabulary as iv
 
 SCHEMA = """
@@ -68,6 +69,33 @@ class IntegrationTest(unittest.TestCase):
         words = self.integrate({"site": [("/saɪt/", None)], "carbon tax": [("/ ˈtæks/", None)]},
                                record("site", "/saɪt/"))
         self.assertEqual(words, {"site": [("/saɪt/", None)], "carbon tax": [("/ ˈtæks/", None)]})
+
+
+class AuditTest(unittest.TestCase):
+    def audit(self, damage=""):
+        """Integrate one record, damage the result with SQL, and audit it against the original."""
+        records = [record("site", "/saɪt/")]
+        with closing(sqlite3.connect(":memory:")) as baseline, closing(sqlite3.connect(":memory:")) as current:
+            baseline.executescript(SCHEMA + """
+                INSERT INTO words (word, lang_code) VALUES ('site', 'en'), ('cat', 'en');
+                INSERT INTO definitions (definition, pos) VALUES ('nghĩa cũ', 'N');
+                INSERT INTO word_definitions (word_id, definition_id, example) VALUES (1, 1, 'Old.'), (2, 1, 'Cat.');
+                INSERT INTO pronunciations (word_id, ipa) VALUES (1, '/saɪt/'), (2, '/kæt/');""")
+            baseline.backup(current)
+            iv.run(current, records, apply=True)
+            current.row_factory = None
+            current.executescript(damage)
+            return audit_vocabulary.audit(baseline, current, records)
+
+    def test_reviewed_changes_pass(self):
+        self.assertEqual(self.audit()["senses"], (2, 3))
+
+    def test_any_other_change_is_reported(self):
+        for damage in ("UPDATE word_definitions SET example = 'Dog.' WHERE word_id = 2",
+                       "UPDATE words SET word = 'dog' WHERE id = 2",
+                       "UPDATE pronunciations SET ipa = '/kat/' WHERE word_id = 2", "CREATE INDEX extra ON words (word)"):
+            with self.subTest(damage), self.assertRaises(ValueError):
+                self.audit(damage)
 
 
 class PublishedDataTest(unittest.TestCase):
