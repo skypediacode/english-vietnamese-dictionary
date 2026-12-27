@@ -9,6 +9,7 @@ import sqlite3
 import unittest
 
 import audit_vocabulary
+import correct_dictionary as cd
 import integrate_vocabulary as iv
 
 SCHEMA = """
@@ -123,6 +124,62 @@ class AuditTest(unittest.TestCase):
                        "UPDATE pronunciations SET ipa = '/kat/' WHERE word_id = 2", "CREATE INDEX extra ON words (word)"):
             with self.subTest(damage), self.assertRaises(ValueError):
                 self.audit(damage)
+
+
+class CorrectionTest(unittest.TestCase):
+    CORRECTIONS = [
+        {"op": "ipa", "id": 1, "word": "port", "old": "/ˈpɔrt/", "new": "/pɔːt/"},
+        {"op": "ipa_delete", "id": 2, "word": "port", "old": "/pɔrt/"},
+        {"op": "meaning", "id": 1, "word": "port", "old": "Cảng", "new": "Cảng."},
+        {"op": "example", "id": 1, "word": "port", "old": "Old.", "new": "The ship left port."},
+        {"op": "pos", "id": 2, "word": "dirti float", "old": "V", "new": "N"},
+        {"op": "sense_delete", "id": 3, "word": "port", "old": "Bến"},
+        {"op": "sense_add", "word": "port", "pos": "V", "new": "chuyển", "example": "They will port the game."},
+        {"op": "sense_add", "word": "his", "pos": "A", "new": "của anh ấy", "example": "His cat ran off.", "ipa": "/hɪz/"},
+        {"op": "rename", "id": 2, "word": "dirti float", "old": "dirti float", "new": "dirty float"},
+        {"op": "merge", "id": 3, "word": "porrt", "old": "porrt", "new": "port", "keep": [4]},
+    ]
+
+    def setUp(self):
+        self.baseline, self.db = sqlite3.connect(":memory:"), sqlite3.connect(":memory:")
+        self.addCleanup(self.baseline.close)
+        self.addCleanup(self.db.close)
+        self.baseline.executescript(SCHEMA + """
+            INSERT INTO words (word, lang_code) VALUES ('port', 'en'), ('dirti float', 'en'), ('porrt', 'en');
+            INSERT INTO definitions (definition, pos) VALUES ('Cảng', 'N'), ('Thả nổi', 'V'), ('Bến', 'N'), ('Mạn trái', 'N');
+            INSERT INTO word_definitions (word_id, definition_id, example)
+                VALUES (1, 1, 'Old.'), (2, 2, 'Float.'), (1, 3, 'Port.'), (3, 4, 'Left.'), (3, 1, 'Same.');
+            INSERT INTO pronunciations (word_id, ipa) VALUES (1, '/ˈpɔrt/'), (1, '/pɔrt/'), (2, '/fləʊt/'), (3, '/pɔːt/');""")
+        self.baseline.backup(self.db)
+        self.items = [{**item, "label": item["word"], "why": "test"} for item in self.CORRECTIONS]
+
+    def test_corrections_apply_once_and_pass_the_audit(self):
+        cd.run(self.db, self.items, apply=True)
+        self.assertEqual(cd.run(self.db, self.items, verify=True)["corrections"], {"already in place": 10})
+        self.db.row_factory = None
+        self.assertEqual(self.db.execute("SELECT id, word FROM words").fetchall(), [(1, "port"), (2, "dirty float"), (4, "his")])
+        self.assertEqual(self.db.execute("SELECT ipa FROM pronunciations").fetchall(), [("/pɔːt/",), ("/fləʊt/",), ("/hɪz/",)])
+        self.assertEqual(self.db.execute(
+            "SELECT wd.word_id, d.definition, d.pos, wd.example FROM word_definitions wd "
+            "JOIN definitions d ON d.id = wd.definition_id ORDER BY wd.id").fetchall(),
+            [(1, "Cảng.", "N", "The ship left port."), (2, "Thả nổi", "N", "Float."), (1, "Mạn trái", "N", "Left."),
+             (1, "chuyển", "V", "They will port the game."),
+             (4, "của anh ấy", "A", "His cat ran off.")])
+        self.assertEqual(audit_vocabulary.audit(self.baseline, self.db, [], self.items)["senses"], (5, 5))
+        with self.assertRaises(ValueError):
+            audit_vocabulary.audit(self.baseline, self.db, [], self.items[1:])
+
+    def test_a_row_with_another_value_stops_the_run(self):
+        self.db.execute("UPDATE pronunciations SET ipa = '/pɔət/' WHERE id = 1")
+        self.db.commit()
+        with self.assertRaises(ValueError):
+            cd.run(self.db, self.items, apply=True)
+        self.items[0]["was"] = ["/pɔət/"]
+        cd.run(self.db, self.items, apply=True)
+
+    def test_a_headword_keeps_a_sense_and_a_pronunciation(self):
+        with self.assertRaises(ValueError):
+            cd.run(self.db, [{"op": "ipa_delete", "id": 3, "word": "dirti float", "old": "/fləʊt/", "label": ""}])
 
 
 class PublishedDataTest(unittest.TestCase):
