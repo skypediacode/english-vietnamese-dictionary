@@ -23,7 +23,8 @@ This project transforms and enhances the MinhQND data with additional example se
 - **Humanities, Geography and Earth Science Vocabulary:** Integrated 7,495 reviewed headword–POS–sense records on literature and linguistics, history, geography, archaeology and anthropology, and Earth science, with Vietnamese meanings, IPA and original English examples. Method and changes are recorded in the [integration report](data/humanities_integration_report.md).
 - **Social Sciences and Philosophy Vocabulary:** Integrated 3,826 reviewed headword–POS–sense records on philosophy, psychology, sociology, education and political science, with Vietnamese meanings, IPA and original English examples. Method and changes are recorded in the [integration report](data/social_sciences_integration_report.md).
 - **Multidisciplinary Vocabulary:** Integrated 6,669 reviewed headword–POS–sense records on technology and engineering, economics, business and law, medicine and health, agriculture, food and manufacturing, and arts, culture and sports, with Vietnamese meanings, IPA and original English examples. Method and changes are recorded in the [integration report](data/multidisciplinary_integration_report.md).
-- Database optimization: removed invalid words, orphaned definitions, double-word/ordinal entries, noise words, unused columns, standardized pronunciations, and applied VACUUM (current database ~48.7 MiB, original file ~170 MB)
+- **Comprehensive Audit:** Screened every entry and corrected transcriptions, meanings, examples and damaged headwords. Method and results are in the [audit report](data/comprehensive_dictionary_audit_report.md).
+- Database optimization: removed invalid words, orphaned definitions, double-word/ordinal entries, noise words, unused columns, standardized pronunciations, and applied VACUUM (current database ~48.6 MiB, original file ~170 MB)
 - Repository creation and documentation
 
 This version builds upon and enhances the upstream sources through data curation, validation, and transformation into a comprehensive, queryable SQLite database.
@@ -51,6 +52,15 @@ This version builds upon and enhances the upstream sources through data curation
 **Source:** https://sourceforge.net/projects/ovdp/ | **License:** GPLv2
 
 Used as reference to validate and correct 15,000+ corrupted English headwords in MinhQND Dictionary (plural-to-singular normalization, spelling corrections, etc.). The corrected vocabulary was merged into the CC BY-SA 4.0 licensed MinhQND base.
+
+### Pronunciation references
+
+Used to check and correct the IPA. The copies in `data/ipa/` keep their own licences; see [`data/ipa/README.md`](data/ipa/README.md).
+
+- **Britfone** (https://github.com/JoseLlarena/Britfone) | **License:** MIT
+- **English Wiktionary** (https://en.wiktionary.org) | **License:** CC BY-SA 4.0
+- **CMUdict** (https://github.com/cmusphinx/cmudict) | **License:** BSD 2-Clause
+- **eSpeak NG** (https://github.com/espeak-ng/espeak-ng) | **License:** GPLv3. Used as a tool to confirm readings; its output is not included.
 
 ---
 
@@ -100,7 +110,7 @@ This dataset has undergone:
 - **IPA fix:** Corrected IPA data from the original minhqnd source and resolved all missing English IPAs to achieve 100.0% coverage database-wide using a custom G2P neural-fallback pipeline.
 - **Enrichment:** Addition and enhancement of example sentences for educational use (upgraded 18,636 fragment examples to complete sentences containing exact headwords)
 - **Formatting:** Normalization for SQLite storage and efficient querying
-- **Optimization:** Removed invalid words and orphaned definitions, double-word/ordinal entries, standardized pronunciations, dropped unused columns and analysis tables, VACUUM applied (current database ~48.7 MiB, original file ~170 MB)
+- **Optimization:** Removed invalid words and orphaned definitions, double-word/ordinal entries, standardized pronunciations, dropped unused columns and analysis tables, VACUUM applied (current database ~48.6 MiB, original file ~170 MB)
 
 ### Example Sentences
 

@@ -1,12 +1,12 @@
 # Từ điển Anh–Việt & Cơ sở dữ liệu SQLite
-![Entries](https://img.shields.io/badge/entries-121%2C069-green)
-![Senses](https://img.shields.io/badge/senses-196%2C462-orange)
+![Entries](https://img.shields.io/badge/entries-121%2C099-green)
+![Senses](https://img.shields.io/badge/senses-196%2C154-orange)
 ![IPA](https://img.shields.io/badge/IPA%20coverage-100%25-green)
 ![License](https://img.shields.io/badge/license-CC%20BY--SA%204.0-blue)
 
 **Tiếng Việt** | [English](README.en.md)
 
-**Từ điển Anh–Việt** miễn phí, mã nguồn mở, gồm hai phần: **từ điển trực tuyến** tra cứu nhanh và **cơ sở dữ liệu SQLite** tải về cho lập trình viên. Dữ liệu có 121.069 từ và cụm từ tiếng Anh, 196.462 nghĩa tiếng Việt, câu ví dụ tiếng Anh cho mọi nghĩa và phiên âm IPA cho mọi mục từ.
+**Từ điển Anh–Việt** miễn phí, mã nguồn mở, gồm hai phần: **từ điển trực tuyến** tra cứu nhanh và **cơ sở dữ liệu SQLite** tải về cho lập trình viên. Dữ liệu có 121.099 từ và cụm từ tiếng Anh, 196.154 nghĩa tiếng Việt, câu ví dụ tiếng Anh cho mọi nghĩa và phiên âm IPA cho mọi mục từ.
 
 ### 🔎 [Mở từ điển online → skypedia.top/tu-dien](https://skypedia.top/tu-dien/)
 
@@ -32,13 +32,13 @@ Cách hoạt động: khi build, cơ sở dữ liệu được chia thành các 
 
 | Chỉ số | Số lượng |
 | --- | --- |
-| Mục từ tiếng Anh (`words`) | 121.069 |
-| …trong đó cụm nhiều từ (cụm động từ, thành ngữ, cụm từ) | 21.920 |
-| Định nghĩa tiếng Việt (`definitions`) | 178.319 |
-| Cặp từ–định nghĩa / nghĩa (`word_definitions`) | 196.462 |
-| Câu ví dụ | 196.462 (100% số nghĩa) |
-| Phiên âm IPA (`pronunciations`) | 125.044 (mọi mục từ đều có) |
-| Kích thước tệp | ~48,7 MiB (SQLite 3, UTF-8, page size 4096) |
+| Mục từ tiếng Anh (`words`) | 121.099 |
+| …trong đó cụm nhiều từ (cụm động từ, thành ngữ, cụm từ) | 21.904 |
+| Định nghĩa tiếng Việt (`definitions`) | 178.159 |
+| Cặp từ–định nghĩa / nghĩa (`word_definitions`) | 196.154 |
+| Câu ví dụ | 196.154 (100% số nghĩa) |
+| Phiên âm IPA (`pronunciations`) | 122.959 (mọi mục từ đều có) |
+| Kích thước tệp | ~48,6 MiB (SQLite 3, UTF-8, page size 4096) |
 
 Đợt làm giàu từ vựng vật lý đại cương tích hợp **2.858 bản ghi theo mục từ, từ loại và nghĩa** thuộc 39 chủ đề. Đợt này bổ sung **1.666 mục từ chính**, **1.880 nghĩa vật lý** và sửa **70 nghĩa hiện có**. Các biến thể chính tả bổ sung thêm **60 mục từ**, **68 nghĩa** và sửa thêm **11 nghĩa**. Xem [báo cáo tích hợp](data/physics/integration_report.md).
 
@@ -50,12 +50,14 @@ Cách hoạt động: khi build, cơ sở dữ liệu được chia thành các 
 
 Đợt làm giàu từ vựng đa ngành (công nghệ và kỹ thuật; kinh tế, kinh doanh và luật; y học và sức khỏe; nông nghiệp, thực phẩm và sản xuất; nghệ thuật, văn hóa và thể thao) tích hợp **6.669 bản ghi theo mục từ, từ loại và nghĩa** (lần lượt 1.441, 1.720, 1.300, 986 và 1.222). Đợt này bổ sung **4.357 mục từ chính**, **5.950 nghĩa** và sửa **571 nghĩa hiện có**. Các biến thể chính tả bổ sung thêm **286 mục từ** và **367 nghĩa**. Xem [báo cáo tích hợp](data/multidisciplinary_integration_report.md).
 
+Đợt rà soát toàn diện tháng 12/2026 kiểm tra tự động mọi mục từ và sửa khoảng 47.000 phiên âm, 9.900 nghĩa và 12.500 câu ví dụ của các mục từ cũ, phần lớn là lỗi ký hiệu và dấu câu. Việc rà soát dùng AI và dữ liệu tham chiếu, chưa có chuyên gia kiểm định. Xem [báo cáo rà soát](data/comprehensive_dictionary_audit_report.md) và [các vấn đề còn mở](data/comprehensive_dictionary_open_questions.md) (tiếng Anh).
+
 > [!TIP]
 > Xem [`stats.md`](stats.md) để biết chi tiết quá trình làm sạch dữ liệu và tối ưu hóa cơ sở dữ liệu.
 
 ## 🚀 Tải xuống
 
-- **Tải trực tiếp:** [`dictionary_en_vi.db`](https://github.com/skypediacode/english-vietnamese-dictionary/raw/main/dictionary_en_vi.db) (~48,7 MiB)
+- **Tải trực tiếp:** [`dictionary_en_vi.db`](https://github.com/skypediacode/english-vietnamese-dictionary/raw/main/dictionary_en_vi.db) (~48,6 MiB)
 - **Dòng lệnh:**
 
 ```bash

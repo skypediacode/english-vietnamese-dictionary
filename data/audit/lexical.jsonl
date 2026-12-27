@@ -1,0 +1,1102 @@
+{"op":"merge","id":79173,"word":"happy-go-lucki","old":"happy-go-lucki","new":"Happy-go-lucky","keep":[],"why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"merge","id":118140,"word":"talli","old":"talli","new":"tally","keep":[256151,256152,256153,256154,256155,256156,256157,256158,256159,256160],"why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"merge","id":118309,"word":"sti","old":"sti","new":"sty","keep":[256668,256670,256671,256672],"why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"merge","id":160118,"word":"shrewed","old":"shrewed","new":"shrewd","keep":[342469],"why":"misspelt-headword","source":"same meaning as the correct headword"}
+{"op":"merge","id":168988,"word":"diptheria","old":"diptheria","new":"diphtheria","keep":[],"why":"misspelt-headword","source":"same meaning as the correct headword"}
+{"op":"merge","id":172981,"word":"occurence","old":"occurence","new":"occurrence","keep":[],"why":"misspelt-headword","source":"same meaning as the correct headword"}
+{"op":"merge","id":175884,"word":"heiroglyph","old":"heiroglyph","new":"hieroglyph","keep":[],"why":"misspelt-headword","source":"same meaning as the correct headword"}
+{"op":"merge","id":203480,"word":"escucheon","old":"escucheon","new":"escutcheon","keep":[],"why":"misspelt-headword","source":"same meaning as the correct headword"}
+{"op":"merge","id":214224,"word":"vent-holt","old":"vent-holt","new":"vent-hole","keep":[419791],"why":"misspelt-headword","source":"same meaning as the correct headword"}
+{"op":"merge","id":220177,"word":"overmind","old":"overmind","new":"overwind","keep":[],"why":"misspelt-headword","source":"same meaning as the correct headword"}
+{"op":"merge","id":222324,"word":"brand loyalti","old":"brand loyalti","new":"brand loyalty","keep":[],"why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"merge","id":222538,"word":"command economi","old":"command economi","new":"command economy","keep":[],"why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"merge","id":222878,"word":"shadow economi","old":"shadow economi","new":"shadow economy","keep":[],"why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"merge","id":222899,"word":"densiti gradient","old":"densiti gradient","new":"density gradient","keep":[],"why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"merge","id":223224,"word":"probabiliti distribution","old":"probabiliti distribution","new":"probability distribution","keep":[],"why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"merge","id":223226,"word":"probabiliti densiti function","old":"probabiliti densiti function","new":"probability density function","keep":[],"why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"merge","id":223322,"word":"poverti trap","old":"poverti trap","new":"poverty trap","keep":[],"why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"merge","id":223377,"word":"planned economi","old":"planned economi","new":"planned economy","keep":[],"why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"merge","id":223572,"word":"opportuniti cost","old":"opportuniti cost","new":"opportunity cost","keep":[],"why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"merge","id":223751,"word":"dummi variable","old":"dummi variable","new":"dummy variable","keep":[],"why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"merge","id":223767,"word":"graviti model","old":"graviti model","new":"gravity model","keep":[],"why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"merge","id":223835,"word":"identiti matrix","old":"identiti matrix","new":"identity matrix","keep":[],"why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"merge","id":223970,"word":"market economi","old":"market economi","new":"market economy","keep":[],"why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"merge","id":226657,"word":"assembli drawing","old":"assembli drawing","new":"assembly drawing","keep":[],"why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"merge","id":226658,"word":"assembli language","old":"assembli language","new":"assembly language","keep":[],"why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"merge","id":227274,"word":"empti set","old":"empti set","new":"empty set","keep":[],"why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"pos","id":147284,"word":"boor","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":154111,"word":"cryptographer","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":155347,"word":"disfavor","old":"V","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":158692,"word":"fertilizer","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":161440,"word":"genital","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":163593,"word":"hindrance","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":163594,"word":"hindrance","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":176219,"word":"respondent","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":176653,"word":"rosily","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":176654,"word":"rosily","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":177095,"word":"sanctification","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":177096,"word":"sanctification","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":178511,"word":"silicic","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":195993,"word":"agrément","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":200733,"word":"nutrition","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":200734,"word":"nutrition","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":200735,"word":"nutrition","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":209099,"word":"clip","old":"V","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":220317,"word":"excommunication","old":"V","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":240184,"word":"changer","old":"V","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":246272,"word":"inciter","old":"D","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":246273,"word":"inciter","old":"D","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":248077,"word":"deponent","old":"V","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":251205,"word":"trisoctahedron","old":"V","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":252988,"word":"vituperatory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":259554,"word":"evagination","old":"V","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":263727,"word":"deadly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":307329,"word":"lao","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":312274,"word":"solstitial","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":312905,"word":"aryan","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":312910,"word":"arytenoid","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":315200,"word":"profanity","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":315201,"word":"profanity","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":315604,"word":"praiseworthily","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":316596,"word":"deformity","old":"V","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":316597,"word":"deformity","old":"V","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":317135,"word":"papuan","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":317688,"word":"orcadian","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":318035,"word":"egyptian","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":318078,"word":"elector","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":318095,"word":"obliterative","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":318109,"word":"electrokinetic","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":318325,"word":"norman","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":319364,"word":"mensural","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":319560,"word":"femoral","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":319662,"word":"fiduciary","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":320238,"word":"libyan","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":320418,"word":"latvian","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":320493,"word":"lancastrian","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":321193,"word":"hellenistic","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":321939,"word":"illative","old":"N","new":"A","why":"part of speech contradicts the word and its meaning","source":"meaning text"}
+{"op":"pos","id":324781,"word":"decay","old":"V","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":326546,"word":"heel","old":"V","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":331460,"word":"occultly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":331512,"word":"peevishly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":332003,"word":"singularly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":332004,"word":"singularly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":332011,"word":"slackly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":332012,"word":"slackly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":332014,"word":"slenderly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":332015,"word":"slenderly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":332016,"word":"slenderly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":332017,"word":"slenderly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":332018,"word":"slenderly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":332019,"word":"slenderly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":332024,"word":"slimly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":332025,"word":"slimly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":332049,"word":"socioculturally","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":332052,"word":"soddenly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":332053,"word":"soddenly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":332054,"word":"soddenly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":332066,"word":"solicitously","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":332067,"word":"solicitously","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":333095,"word":"restfulness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":333676,"word":"fairness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":333677,"word":"fairness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":333840,"word":"lumpishness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":333841,"word":"lumpishness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":333842,"word":"lumpishness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":333855,"word":"lowness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":333856,"word":"lowness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":333857,"word":"lowness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":333858,"word":"lowness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":333859,"word":"lowness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":333981,"word":"gruffness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":334597,"word":"recommender","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":335935,"word":"lugubriousness","old":"V","new":"N","why":"wrong-meaning","source":"judgement"}
+{"op":"pos","id":336477,"word":"lamaist","old":"N","new":"A","why":"part of speech contradicts the word and its meaning","source":"meaning text"}
+{"op":"pos","id":336750,"word":"discontentment","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":339876,"word":"depreciator","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":339917,"word":"immolator","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":339918,"word":"immolator","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":340544,"word":"daintily","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":340903,"word":"moodily","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":340904,"word":"moodily","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":340942,"word":"oilily","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":340943,"word":"oilily","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":341200,"word":"snappiness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":341201,"word":"snappiness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":341202,"word":"snappiness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":341203,"word":"snappiness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":341292,"word":"dictionally","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":341414,"word":"sophistically","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":341416,"word":"spasmodically","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":341417,"word":"spasmodically","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":341418,"word":"spasmodically","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":341734,"word":"chronicity","old":"D","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":341735,"word":"chronicity","old":"D","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":341736,"word":"chronicity","old":"D","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":341904,"word":"jocularity","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":341905,"word":"jocularity","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":342319,"word":"cacodemonic","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":343859,"word":"achromatism","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":343860,"word":"achromatism","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":343927,"word":"sociobiologically","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":344582,"word":"silicious","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":344585,"word":"siliciferous","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":344588,"word":"siliceous","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":345475,"word":"semaphorist","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":345974,"word":"antifederalist","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":347116,"word":"roomily","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":347150,"word":"romany","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":347230,"word":"aurinasal","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":349406,"word":"campanulaceous","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":349719,"word":"categorise","old":"N","new":"V","why":"part of speech contradicts the word and its meaning","source":"meaning text"}
+{"op":"pos","id":350936,"word":"protolithic","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":352491,"word":"ctenophoral","old":"N","new":"A","why":"part of speech contradicts the word and its meaning","source":"meaning text"}
+{"op":"pos","id":354541,"word":"disenthralment","old":"V","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":355298,"word":"pelvisacral","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":357449,"word":"overcapitalization","old":"V","new":"N","why":"meaning-wrong-pos","source":"judgement"}
+{"op":"pos","id":357450,"word":"overcapitalization","old":"V","new":"N","why":"meaning-wrong-pos","source":"judgement"}
+{"op":"pos","id":357738,"word":"eternality","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":357865,"word":"euclidean","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":357874,"word":"eudiometric","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":357876,"word":"eudiometrical","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":358044,"word":"evectional","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":358483,"word":"extendibility","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":358484,"word":"extendibility","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":358485,"word":"extendibility","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":358491,"word":"extensibility","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":358492,"word":"extensibility","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":358493,"word":"extensibility","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":359668,"word":"obeisantly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":359729,"word":"oafishly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":359948,"word":"floriation","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":360396,"word":"negroidal","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":360398,"word":"negroid","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":361160,"word":"galvanotropism","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":361902,"word":"glenohumeral","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":362114,"word":"mendelianist","old":"N","new":"A","why":"part of speech contradicts the word and its meaning","source":"meaning text"}
+{"op":"pos","id":362138,"word":"memorably","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":362977,"word":"mahayanist","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":363851,"word":"hindostani","old":"N","new":"A","why":"part of speech contradicts the word and its meaning","source":"meaning text"}
+{"op":"pos","id":364438,"word":"lampoonist","old":"V","new":"N","why":"meaning-wrong-pos","source":"judgement"}
+{"op":"pos","id":364976,"word":"keramic","old":"N","new":"A","why":"part of speech contradicts the word and its meaning","source":"meaning text"}
+{"op":"pos","id":365798,"word":"irrepressibleness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":365801,"word":"irrepressibility","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":388802,"word":"anglo-american","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":392481,"word":"quantum-mechanical","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":394321,"word":"oscan-umbrian","old":"N","new":"A","why":"part of speech contradicts the word and its meaning","source":"meaning text"}
+{"op":"pos","id":397256,"word":"great-russian","old":"N","new":"A","why":"part of speech contradicts the word and its meaning","source":"meaning text"}
+{"op":"pos","id":400581,"word":"agamogenesis","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":400582,"word":"agamogenesis","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":401363,"word":"inbreeding","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":401364,"word":"inbreeding","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":401503,"word":"himyarite","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":405908,"word":"xhosa","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":406666,"word":"winningly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":406997,"word":"atheistically","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":407986,"word":"weariness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":407987,"word":"weariness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":408838,"word":"wanly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":408839,"word":"wanly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":409518,"word":"cosmogonically","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":411684,"word":"ungentleness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":411685,"word":"ungentleness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":412739,"word":"indefatigably","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":414007,"word":"toadish","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":414090,"word":"tiresomeness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":414091,"word":"tiresomeness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":414828,"word":"patiently","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":415060,"word":"theatrically","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":415061,"word":"theatrically","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":415203,"word":"testation","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":415442,"word":"tendentiousness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":415443,"word":"tendentiousness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":416616,"word":"syntony","old":"V","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":416683,"word":"synecologic","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":417289,"word":"sweetly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":417290,"word":"sweetly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":417291,"word":"sweetly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":417578,"word":"splenetically","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":417579,"word":"splenetically","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":417993,"word":"sportily","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":417994,"word":"sportily","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":417995,"word":"sportily","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":418067,"word":"spotting","old":"V","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":418126,"word":"supposably","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":418278,"word":"stargazing","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":418279,"word":"stargazing","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":418280,"word":"stargazing","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":419267,"word":"stock-farming","old":"V","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":419855,"word":"bonding","old":"V","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":419914,"word":"venally","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":420004,"word":"veiledly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":420957,"word":"pantheistically","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":421606,"word":"unsuspiciousness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":421857,"word":"unspeakableness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":422318,"word":"unseasonableness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":422319,"word":"unseasonableness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":422424,"word":"unsatisfactorily","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":422534,"word":"straitlacedly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":423581,"word":"subacidly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":423952,"word":"sublation","old":"V","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":425228,"word":"supereminently","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":425343,"word":"tuffaceous","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":426520,"word":"unbearably","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":426932,"word":"transmutability","old":"V","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":434424,"word":"wrongfully","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":434425,"word":"wrongfully","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":434426,"word":"wrongfully","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":434549,"word":"speechlessly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":434550,"word":"speechlessly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":434551,"word":"speechlessly","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":434552,"word":"uniquely","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":434553,"word":"uniquely","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":434554,"word":"uniquely","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":434555,"word":"uniquely","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":434598,"word":"stickily","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":434599,"word":"stickily","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":434600,"word":"stickily","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":434601,"word":"stickily","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":434602,"word":"stickily","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"pos","id":434688,"word":"tempestuousness","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":437271,"word":"advocatory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437287,"word":"alleviatory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437288,"word":"appreciatory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437289,"word":"articulatory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437292,"word":"capitulatory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437293,"word":"celebratory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437295,"word":"certificatory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437296,"word":"citatory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437299,"word":"classificatory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437302,"word":"confabulatory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437303,"word":"consecratory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437304,"word":"constellatory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437305,"word":"consummatory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437307,"word":"criminatory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437308,"word":"deglutitory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437309,"word":"deregulatory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437310,"word":"designatory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437311,"word":"emasculatory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437314,"word":"escalatory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437315,"word":"expostulatory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437317,"word":"expropriatory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437320,"word":"insinuatory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437321,"word":"inundatory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437326,"word":"palpatory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437327,"word":"perambulatory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437329,"word":"proclamatory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437330,"word":"profanatory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437331,"word":"prolusory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437332,"word":"propulsory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437334,"word":"venatory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437335,"word":"ventilatory","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":437625,"word":"cheeking","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":437705,"word":"empire-building","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":437709,"word":"enciphering","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":437733,"word":"gluing","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":437736,"word":"graphing","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":437828,"word":"pooling","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":437855,"word":"sensing","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":437868,"word":"tabulating","old":"A","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":438333,"word":"boolean","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":438600,"word":"grounded","old":"N","new":"A","why":"part of speech contradicts the word and its meaning","source":"meaning text"}
+{"op":"pos","id":438957,"word":"additive attribute","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":439109,"word":"alpha geometric","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":439115,"word":"alpha photographic","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":441474,"word":"computer-based","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":441481,"word":"computer-controlled","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":441508,"word":"computer-oriented","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":441514,"word":"computer-rated","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":441518,"word":"computer-refined","old":"N","new":"A","why":"adjective-marked-noun","source":"judgement"}
+{"op":"pos","id":486303,"word":"amplifiers","old":"V","new":"N","why":"wrong-base","source":"headword"}
+{"op":"pos","id":488875,"word":"supplicatingly","old":"V","new":"adv","why":"false-inflection","source":"headword"}
+{"op":"pos","id":489542,"word":"peckings","old":"V","new":"N","why":"wrong-base","source":"headword"}
+{"op":"pos","id":489738,"word":"tricksy","old":"V","new":"A","why":"false-inflection","source":"headword"}
+{"op":"pos","id":490035,"word":"adherend","old":"V","new":"N","why":"false-inflection","source":"headword"}
+{"op":"pos","id":490255,"word":"vomitus","old":"V","new":"N","why":"false-inflection","source":"headword"}
+{"op":"pos","id":491062,"word":"depreciatingly","old":"V","new":"adv","why":"false-inflection","source":"headword"}
+{"op":"pos","id":492248,"word":"discomposingly","old":"V","new":"adv","why":"false-inflection","source":"headword"}
+{"op":"pos","id":492865,"word":"chambers","old":"V","new":"N","why":"wrong-base","source":"headword"}
+{"op":"pos","id":493389,"word":"treasuries","old":"V","new":"N","why":"wrong-base","source":"headword"}
+{"op":"pos","id":493999,"word":"sarking","old":"V","new":"N","why":"false-inflection","source":"headword"}
+{"op":"pos","id":494471,"word":"brisling","old":"V","new":"N","why":"false-inflection","source":"headword"}
+{"op":"pos","id":495687,"word":"scrutinizingly","old":"V","new":"adv","why":"false-inflection","source":"headword"}
+{"op":"pos","id":496179,"word":"bafflers","old":"V","new":"N","why":"wrong-base","source":"headword"}
+{"op":"pos","id":496348,"word":"propitiatingly","old":"V","new":"adv","why":"false-inflection","source":"headword"}
+{"op":"pos","id":496832,"word":"stabilizers","old":"V","new":"N","why":"wrong-base","source":"headword"}
+{"op":"pos","id":497254,"word":"senores","old":"V","new":"N","why":"wrong-base","source":"headword"}
+{"op":"pos","id":497502,"word":"programmers","old":"V","new":"N","why":"wrong-base","source":"headword"}
+{"op":"pos","id":498012,"word":"residues","old":"V","new":"N","why":"wrong-base","source":"headword"}
+{"op":"pos","id":498976,"word":"disapprovingly","old":"V","new":"adv","why":"false-inflection","source":"headword"}
+{"op":"pos","id":514384,"word":"neighbor","old":"V","new":"N","why":"noun-gloss-not-noun-pos","source":"judgement"}
+{"op":"pos","id":587884,"word":"anticenter","old":"A","new":"N","why":"false-inflection","source":"headword"}
+{"op":"pos","id":587923,"word":"balker","old":"A","new":"N","why":"false-inflection","source":"headword"}
+{"op":"pos","id":587929,"word":"bander","old":"A","new":"N","why":"false-inflection","source":"headword"}
+{"op":"pos","id":587948,"word":"beader","old":"A","new":"N","why":"false-inflection","source":"headword"}
+{"op":"pos","id":589317,"word":"blaster","old":"A","new":"N","why":"false-inflection","source":"headword"}
+{"op":"pos","id":633940,"word":"I","old":"name","new":"P","why":"wrong-pos","source":"judgement"}
+{"op":"pos","id":633999,"word":"decision-making","old":"name","new":"N","why":"wrong-pos","source":"judgement"}
+{"op":"pos","id":634156,"word":"wellness","old":"n","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634157,"word":"ability","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634158,"word":"accountability","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634159,"word":"acquire","old":"verb","new":"V","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634160,"word":"acquisition","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634163,"word":"am","old":"verb","new":"abbrev","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634165,"word":"amenity","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634166,"word":"anxiety","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634168,"word":"applicability","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634169,"word":"apply","old":"verb","new":"V","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634173,"word":"army","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634174,"word":"authority","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634176,"word":"autonomy","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634177,"word":"baby","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634178,"word":"biodiversity","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634181,"word":"capacity","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634182,"word":"carefully","old":"adj","new":"adv","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634184,"word":"charity","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634187,"word":"clarity","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634189,"word":"community","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634191,"word":"compatibility","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634200,"word":"controversy","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634202,"word":"coordination","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634204,"word":"creativity","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634205,"word":"credibility","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634211,"word":"daily","old":"adj","new":"A","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634215,"word":"dirty","old":"adj","new":"A","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634216,"word":"disability","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634218,"word":"district","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634219,"word":"diversity","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634223,"word":"eat","old":"verb","new":"V","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634224,"word":"economy","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634226,"word":"elderly","old":"adj","new":"A","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634228,"word":"empty","old":"adj","new":"A","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634231,"word":"equip","old":"verb","new":"V","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634232,"word":"equivalent","old":"adj","new":"A","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634239,"word":"facility","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634241,"word":"feasibility","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634243,"word":"flexibility","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634245,"word":"found","old":"verb","new":"V","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634248,"word":"geography","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634252,"word":"harbor","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634254,"word":"healthcare","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634255,"word":"healthy","old":"adj","new":"A","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634256,"word":"herself","old":"pron","new":"P","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634257,"word":"hierarchy","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634258,"word":"himself","old":"pron","new":"P","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634259,"word":"honesty","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634260,"word":"hospitality","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634261,"word":"identity","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634263,"word":"imply","old":"verb","new":"V","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634266,"word":"inequality","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634270,"word":"instability","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634274,"word":"invitation","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634276,"word":"landfill","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634278,"word":"lifestyle","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634279,"word":"likely","old":"adj","new":"A","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634285,"word":"mindset","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634286,"word":"minority","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634290,"word":"music","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634292,"word":"neutrality","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634293,"word":"new","old":"adj","new":"A","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634296,"word":"noteworthy","old":"adj","new":"A","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634303,"word":"opportunity","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634304,"word":"organisation","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634306,"word":"party","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634307,"word":"penalty","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634308,"word":"personality","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634309,"word":"podcast","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634310,"word":"possibility","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634315,"word":"priority","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634317,"word":"problem","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634318,"word":"productivity","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634321,"word":"quantity","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634323,"word":"quiet","old":"adj","new":"A","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634329,"word":"reliability","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634331,"word":"relinquish","old":"verb","new":"V","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634335,"word":"require","old":"verb","new":"V","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634336,"word":"requirement","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634337,"word":"requisite","old":"adj","new":"A","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634339,"word":"responsibility","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634343,"word":"security","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634346,"word":"sky","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634351,"word":"supply","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634353,"word":"stainability","old":"noun","new":"N","why":"wrong-meaning","source":"judgement"}
+{"op":"pos","id":634355,"word":"table","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634356,"word":"teamwork","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634357,"word":"tranquility","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634362,"word":"unlikely","old":"adj","new":"A","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634364,"word":"utility","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634365,"word":"validity","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634366,"word":"variability","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634367,"word":"visa","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634369,"word":"vitality","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634370,"word":"vulnerability","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634372,"word":"workload","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634373,"word":"workplace","old":"noun","new":"N","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634374,"word":"exports","old":"verb","new":"V","why":"stray-label","source":"judgement"}
+{"op":"pos","id":634668,"word":"obviously","old":"A","new":"adv","why":"adverb-marked-adjective","source":"judgement"}
+{"op":"rename","id":84085,"word":"palli","old":"palli","new":"pally","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":84962,"word":"plati","old":"plati","new":"platy","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":87893,"word":"sli","old":"sli","new":"sly","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":119482,"word":"pli","old":"pli","new":"ply","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":153528,"word":"shi","old":"shi","new":"shy","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":169655,"word":"doti","old":"doti","new":"doty","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":210792,"word":"thi","old":"thi","new":"thy","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":219377,"word":"whi","old":"whi","new":"why","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":219695,"word":"fli","old":"fli","new":"fly","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":222020,"word":"activiti analysis","old":"activiti analysis","new":"activity analysis","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":222021,"word":"activiti rate","old":"activiti rate","new":"activity rate","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":222026,"word":"additive utiliti function","old":"additive utiliti function","new":"additive utility function","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":222113,"word":"annuiti market","old":"annuiti market","new":"annuity market","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":222129,"word":"arc elasticiti of demand","old":"arc elasticiti of demand","new":"arc elasticity of demand","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":222149,"word":"autarki economi","old":"autarki economi","new":"autarky economy","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":222176,"word":"average propensiti to consume","old":"average propensiti to consume","new":"average propensity to consume","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":222177,"word":"average propensiti to save","old":"average propensiti to save","new":"average propensity to save","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":222213,"word":"jelli capital","old":"jelli capital","new":"jelly capital","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":222254,"word":"barter economi","old":"barter economi","new":"barter economy","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":222266,"word":"basic need philosophi","old":"basic need philosophi","new":"basic need philosophy","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":222342,"word":"building societi","old":"building societi","new":"building society","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":222358,"word":"capaciti model","old":"capaciti model","new":"capacity model","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":222461,"word":"certainti equivalence","old":"certainti equivalence","new":"certainty equivalence","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":222494,"word":"classical dichotomi","old":"classical dichotomi","new":"classical dichotomy","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":222545,"word":"commoditi bundling","old":"commoditi bundling","new":"commodity bundling","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":222546,"word":"commoditi money","old":"commoditi money","new":"commodity money","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":222547,"word":"commoditi space","old":"commoditi space","new":"commodity space","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":222553,"word":"communiti indifference curve","old":"communiti indifference curve","new":"community indifference curve","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":222557,"word":"comparabiliti argument","old":"comparabiliti argument","new":"comparability argument","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":222575,"word":"composite commoditi theorem","old":"composite commoditi theorem","new":"composite commodity theorem","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":222742,"word":"cross elasticiti of demand","old":"cross elasticiti of demand","new":"cross elasticity of demand","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":222746,"word":"cross price elasticiti of demand","old":"cross price elasticiti of demand","new":"cross price elasticity of demand","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":222763,"word":"culture of poverti hypothesis","old":"culture of poverti hypothesis","new":"culture of poverty hypothesis","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":222794,"word":"social opportuniti cost of capital","old":"social opportuniti cost of capital","new":"social opportunity cost of capital","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":222818,"word":"situation utiliti possibiliti frontier","old":"situation utiliti possibiliti frontier","new":"situation utility possibility frontier","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":222873,"word":"share economi","old":"share economi","new":"share economy","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":222944,"word":"diminishing marginal utiliti of wealth","old":"diminishing marginal utiliti of wealth","new":"diminishing marginal utility of wealth","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":222950,"word":"dirti float","old":"dirti float","new":"dirty float","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223115,"word":"quantiti theory of money","old":"quantiti theory of money","new":"quantity theory of money","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223120,"word":"quadratic utiliti function","old":"quadratic utiliti function","new":"quadratic utility function","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223137,"word":"public utiliti regulation","old":"public utiliti regulation","new":"public utility regulation","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223186,"word":"productiviti bargaining","old":"productiviti bargaining","new":"productivity bargaining","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223201,"word":"elasticiti of demand","old":"elasticiti of demand","new":"elasticity of demand","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223202,"word":"elasticiti of input substitution","old":"elasticiti of input substitution","new":"elasticity of input substitution","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223282,"word":"estate economi","old":"estate economi","new":"estate economy","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223285,"word":"price elasticiti of demand","old":"price elasticiti of demand","new":"price elasticity of demand","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223300,"word":"excess capaciti theory","old":"excess capaciti theory","new":"excess capacity theory","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223356,"word":"expected utiliti theory","old":"expected utiliti theory","new":"expected utility theory","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223358,"word":"political economi","old":"political economi","new":"political economy","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223367,"word":"point utiliti possibiliti curve","old":"point utiliti possibiliti curve","new":"point utility possibility curve","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223373,"word":"point elasticiti of demand","old":"point elasticiti of demand","new":"point elasticity of demand","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223396,"word":"external diseconomi","old":"external diseconomi","new":"external diseconomy","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223400,"word":"external economi","old":"external economi","new":"external economy","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223427,"word":"pecuniary external economi","old":"pecuniary external economi","new":"pecuniary external economy","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223446,"word":"famili credit","old":"famili credit","new":"family credit","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223448,"word":"famili expenditure survey","old":"famili expenditure survey","new":"family expenditure survey","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223471,"word":"pariti price system","old":"pariti price system","new":"parity price system","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223563,"word":"opportuniti wage","old":"opportuniti wage","new":"opportunity wage","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223566,"word":"opportuniti cost of money holding","old":"opportuniti cost of money holding","new":"opportunity cost of money holding","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223567,"word":"opportuniti cost of capital","old":"opportuniti cost of capital","new":"opportunity cost of capital","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223569,"word":"opportuniti cost approach to international trade","old":"opportuniti cost approach to international trade","new":"opportunity cost approach to international trade","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223584,"word":"open economi economics","old":"open economi economics","new":"open economy economics","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223586,"word":"open economi","old":"open economi","new":"open economy","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223599,"word":"free market economi","old":"free market economi","new":"free market economy","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223659,"word":"new quantiti theory of money","old":"new quantiti theory of money","new":"new quantity theory of money","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223682,"word":"neutraliti of money","old":"neutraliti of money","new":"neutrality of money","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223683,"word":"net properti income from abroad","old":"net properti income from abroad","new":"net property income from abroad","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223813,"word":"sensitiviti analysis","old":"sensitiviti analysis","new":"sensitivity analysis","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223824,"word":"mutualli exclusive","old":"mutualli exclusive","new":"mutually exclusive","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223848,"word":"monopoli profit","old":"monopoli profit","new":"monopoly profit","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223850,"word":"monopoli power","old":"monopoli power","new":"monopoly power","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223882,"word":"modern quantiti theory of money","old":"modern quantiti theory of money","new":"modern quantity theory of money","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223898,"word":"minoriti control","old":"minoriti control","new":"minority control","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223915,"word":"income elasticiti of demand","old":"income elasticiti of demand","new":"income elasticity of demand","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223927,"word":"income velociti of circulation","old":"income velociti of circulation","new":"income velocity of circulation","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223954,"word":"indirect utiliti function","old":"indirect utiliti function","new":"indirect utility function","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223985,"word":"marginal utiliti of money","old":"marginal utiliti of money","new":"marginal utility of money","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":223987,"word":"marginal utiliti of income","old":"marginal utiliti of income","new":"marginal utility of income","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":224000,"word":"infiniteli elastic","old":"infiniteli elastic","new":"infinitely elastic","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":224005,"word":"marginal propensiti to withdraw","old":"marginal propensiti to withdraw","new":"marginal propensity to withdraw","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":224007,"word":"marginal propensiti to tax","old":"marginal propensiti to tax","new":"marginal propensity to tax","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":224009,"word":"marginal propensiti to import","old":"marginal propensiti to import","new":"marginal propensity to import","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":224011,"word":"marginal productiviti doctrine","old":"marginal productiviti doctrine","new":"marginal productivity doctrine","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":224020,"word":"informative economi analysis","old":"informative economi analysis","new":"informative economy analysis","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":224085,"word":"majoriti rule","old":"majoriti rule","new":"majority rule","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":224184,"word":"linear probabiliti model","old":"linear probabiliti model","new":"linear probability model","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":225533,"word":"absoluteli convergent","old":"absoluteli convergent","new":"absolutely convergent","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":225667,"word":"access hierarchi","old":"access hierarchi","new":"access hierarchy","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":225903,"word":"activiti coefficient","old":"activiti coefficient","new":"activity coefficient","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":225906,"word":"activiti ratio","old":"activiti ratio","new":"activity ratio","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":226216,"word":"alterable read-onli storage","old":"alterable read-onli storage","new":"alterable read-only storage","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":226286,"word":"ambiguiti function","old":"ambiguiti function","new":"ambiguity function","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":226568,"word":"external caviti klystron","old":"external caviti klystron","new":"external cavity klystron","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":226659,"word":"assembli listing","old":"assembli listing","new":"assembly listing","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":226660,"word":"assembli program","old":"assembli program","new":"assembly program","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":226661,"word":"assembli routine","old":"assembli routine","new":"assembly routine","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":226925,"word":"automatic telegraphi","old":"automatic telegraphi","new":"automatic telegraphy","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":226934,"word":"execute-onli program","old":"execute-onli program","new":"execute-only program","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":227009,"word":"even pariti check","old":"even pariti check","new":"even parity check","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":227186,"word":"entiti identifier","old":"entiti identifier","new":"entity identifier","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":227218,"word":"energy densiti spectrum","old":"energy densiti spectrum","new":"energy density spectrum","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":227334,"word":"electrostaticalli focused klystron","old":"electrostaticalli focused klystron","new":"electrostatically focused klystron","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":227575,"word":"caviti circuit","old":"caviti circuit","new":"cavity circuit","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":227594,"word":"electron-beam lithographi","old":"electron-beam lithographi","new":"electron-beam lithography","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":227606,"word":"electron velociti analyzer","old":"electron velociti analyzer","new":"electron velocity analyzer","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":227876,"word":"electriciti meter","old":"electriciti meter","new":"electricity meter","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":228227,"word":"double densiti diskette","old":"double densiti diskette","new":"double density diskette","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":228382,"word":"directiviti factor","old":"directiviti factor","new":"directivity factor","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":228471,"word":"digital typographi","old":"digital typographi","new":"digital typography","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":228495,"word":"digital photographi","old":"digital photographi","new":"digital photography","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":228807,"word":"continuiti condition","old":"continuiti condition","new":"continuity condition","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":228809,"word":"continuiti test","old":"continuiti test","new":"continuity test","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":228871,"word":"butterfli circuit","old":"butterfli circuit","new":"butterfly circuit","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":228983,"word":"curli bracket","old":"curli bracket","new":"curly bracket","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":229222,"word":"data hierarchi","old":"data hierarchi","new":"data hierarchy","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":229401,"word":"densiti distribution","old":"densiti distribution","new":"density distribution","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":229403,"word":"densiti modulation","old":"densiti modulation","new":"density modulation","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":256380,"word":"agreed!","old":"agreed!","new":"agreed","why":"stray-punctuation","source":"the inflection sense names the base"}
+{"op":"rename","id":257396,"word":"pledgedt","old":"pledgedt","new":"pledged","why":"misspelt-headword","source":"the inflection sense names the base"}
+{"op":"rename","id":258018,"word":"snakes!","old":"snakes!","new":"snakes","why":"stray-punctuation","source":"the inflection sense names the base"}
+{"op":"rename","id":258864,"word":"perfored","old":"perfored","new":"performed","why":"misspelt-headword","source":"the inflection sense names the base"}
+{"op":"rename","id":267940,"word":"blured","old":"blured","new":"blurted","why":"misspelt-headword","source":"the inflection sense names the base"}
+{"op":"rename","id":268066,"word":"cheers!","old":"cheers!","new":"cheers","why":"stray-punctuation","source":"the inflection sense names the base"}
+{"op":"rename","id":273171,"word":"noviti","old":"noviti","new":"novity","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":339508,"word":"permeabiliti layer","old":"permeabiliti layer","new":"permeability layer","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"rename","id":369768,"word":"-ussi","old":"-ussi","new":"-ussy","why":"damaged-spelling","source":"meaning+wordlist (cmudict/Wiktionary), final -i for -y"}
+{"op":"sense_add","word":"aids","pos":"N","new":"Số nhiều của aid","example":"Teaching aids such as maps make lessons clearer.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"allegedly","pos":"adv","new":"theo cáo buộc, được cho là (chưa chứng minh)","example":"He allegedly stole two bicycles.","ipa":"/əˈledʒɪdli/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"am","pos":"V","new":"Ngôi thứ nhất số ít, thì hiện tại của be","example":"I am ready to start.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"ammunition","pos":"N","new":"đạn dược","example":"The soldiers ran out of ammunition.","ipa":"/ˌæmjuˈnɪʃn/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"app","pos":"N","new":"ứng dụng (trên điện thoại, máy tính)","example":"This app helps you learn new words.","ipa":"/æp/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"arose","pos":"V","new":"Quá khứ của arise","example":"A new problem arose during the meeting.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"arts","pos":"N","new":"Số nhiều của art","example":"The centre supports dance, music and other arts.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"attended","pos":"V","new":"Quá khứ và phân từ quá khứ của attend","example":"More than a hundred people attended the lecture.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"babysitter","pos":"N","new":"người trông trẻ","example":"The babysitter put the children to bed at eight.","ipa":"/ˈbeɪbisɪtə(r)/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"bears","pos":"N","new":"Số nhiều của bear","example":"Two bears were seen near the river.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"been","pos":"V","new":"Phân từ quá khứ của be","example":"We have been friends for years.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"being","pos":"V","new":"Dạng phân từ hiện tại và danh động từ (gerund) của be","example":"The house is being painted this week.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"best","pos":"A","new":"tốt nhất, giỏi nhất, hay nhất","example":"She is the best player in the team.","ipa":"/best/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"best","pos":"adv","new":"tốt nhất, hay nhất; hơn cả","example":"Which song do you like best?","ipa":"/best/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"best","pos":"N","new":"cái tốt nhất, người giỏi nhất; hết sức mình","example":"Just do your best in the exam.","ipa":"/best/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"bestseller","pos":"N","new":"sách (hoặc sản phẩm) bán chạy nhất","example":"Her first novel became a bestseller.","ipa":"/ˌbestˈselə(r)/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"born","pos":"A","new":"được sinh ra, ra đời","example":"I was born in a small village.","ipa":"/bɔːn/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"born","pos":"A","new":"bẩm sinh, trời sinh","example":"He is a born leader.","ipa":"/bɔːn/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"breaking","pos":"V","new":"Dạng phân từ hiện tại và danh động từ (gerund) của break","example":"Someone is breaking the ice on the pond.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"built","pos":"V","new":"Quá khứ và phân từ quá khứ của build","example":"They built the bridge in two years.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"checked","pos":"V","new":"Quá khứ và phân từ quá khứ của check","example":"I checked the door twice before leaving.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"chilly","pos":"A","new":"lạnh, lạnh lẽo","example":"It gets chilly here in the evening.","ipa":"/ˈtʃɪli/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"chilly","pos":"A","new":"lạnh nhạt, lạnh lùng","example":"We received a chilly welcome.","ipa":"/ˈtʃɪli/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"colorful","pos":"A","new":"(cách viết Mỹ của colourful) nhiều màu sắc, sặc sỡ","example":"The market is full of colorful fruit.","ipa":"/ˈkʌləfl/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"comes","pos":"V","new":"Động từ chia ở ngôi thứ ba số ít của come","example":"The bus comes every ten minutes.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"coronavirus","pos":"N","new":"vi-rút corona","example":"Some types of coronavirus cause only a common cold.","ipa":"/kəˈrəʊnəvaɪrəs/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"could","pos":"V","new":"Quá khứ của can","example":"I could swim when I was five.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"courtroom","pos":"N","new":"phòng xử án","example":"The courtroom was silent as the judge spoke.","ipa":"/ˈkɔːtruːm/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"cyber","pos":"A","new":"(thuộc) mạng máy tính, không gian mạng","example":"The bank was hit by a cyber attack.","ipa":"/ˈsaɪbə(r)/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"does","pos":"V","new":"Động từ chia ở ngôi thứ ba số ít của do","example":"She does her homework after dinner.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"downside","pos":"N","new":"mặt trái, bất lợi","example":"The downside of the job is the long hours.","ipa":"/ˈdaʊnsaɪd/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"drawn","pos":"V","new":"Phân từ quá khứ của draw","example":"The curtains were drawn against the sun.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"drew","pos":"V","new":"Quá khứ của draw","example":"The child drew a house with a red roof.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"drinks","pos":"V","new":"Động từ chia ở ngôi thứ ba số ít của drink","example":"He drinks two cups of coffee every morning.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"drunken","pos":"A","new":"say rượu; do say rượu","example":"A drunken man was shouting in the street.","ipa":"/ˈdrʌŋkən/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"emotionally","pos":"adv","new":"về mặt cảm xúc; một cách xúc động","example":"She spoke emotionally about her childhood.","ipa":"/ɪˈməʊʃənəli/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"fallen","pos":"V","new":"Phân từ quá khứ của fall","example":"Leaves have fallen all over the path.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"farmhouse","pos":"N","new":"nhà ở trong trang trại","example":"An old farmhouse stood at the end of the road.","ipa":"/ˈfɑːmhaʊs/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"fireplace","pos":"N","new":"lò sưởi (xây trong tường)","example":"They sat by the fireplace to keep warm.","ipa":"/ˈfaɪəpleɪs/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"flashlight","pos":"N","new":"(từ Mỹ) đèn pin","example":"Take a flashlight in case the power goes out.","ipa":"/ˈflæʃlaɪt/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"flung","pos":"V","new":"Quá khứ và phân từ quá khứ của fling","example":"He flung his bag onto the sofa.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"frozen","pos":"V","new":"Phân từ quá khứ của freeze","example":"The lake has frozen overnight.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"girlfriend","pos":"N","new":"bạn gái, người yêu","example":"He introduced his girlfriend to his parents.","ipa":"/ˈɡɜːlfrend/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"guidebook","pos":"N","new":"sách hướng dẫn du lịch","example":"The guidebook lists several cheap hotels.","ipa":"/ˈɡaɪdbʊk/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"haircut","pos":"N","new":"sự cắt tóc; kiểu tóc","example":"You need a haircut before the wedding.","ipa":"/ˈheəkʌt/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"handed","pos":"V","new":"Quá khứ và phân từ quá khứ của hand","example":"She handed me the keys.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"heartbreaking","pos":"A","new":"đau lòng, làm tan nát cõi lòng","example":"It was heartbreaking to see the empty house.","ipa":"/ˈhɑːtbreɪkɪŋ/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"his","pos":"A","new":"của anh ấy, của ông ấy, của nó","example":"His brother lives in London.","ipa":"/hɪz/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"his","pos":"P","new":"cái của anh ấy, cái của ông ấy","example":"This coat is mine and that one is his.","ipa":"/hɪz/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"homemade","pos":"A","new":"tự làm ở nhà, nhà làm","example":"We had homemade bread for breakfast.","ipa":"/ˌhəʊmˈmeɪd/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"hometown","pos":"N","new":"quê nhà, thành phố quê hương","example":"She goes back to her hometown every summer.","ipa":"/ˈhəʊmtaʊn/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"knowing","pos":"V","new":"Dạng phân từ hiện tại và danh động từ (gerund) của know","example":"Knowing the rules helps you play better.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"lay","pos":"V","new":"Quá khứ của lie","example":"He lay on the grass and watched the clouds.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"led","pos":"V","new":"Quá khứ và phân từ quá khứ của lead","example":"The guide led us through the old town.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"losing","pos":"V","new":"Dạng phân từ hiện tại và danh động từ (gerund) của lose","example":"Our team is losing by two goals.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"louder","pos":"A","new":"to hơn, ầm ĩ hơn (dạng so sánh hơn của loud)","example":"Please speak louder.","why":"missing-sense","source":"judgement"}
+{"op":"sense_add","word":"makeup","pos":"N","new":"đồ trang điểm; sự trang điểm","example":"She wears very little makeup.","ipa":"/ˈmeɪkʌp/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"mistaken","pos":"A","new":"nhầm, sai lầm","example":"You are mistaken about the date.","ipa":"/mɪˈsteɪkən/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"moments","pos":"N","new":"Số nhiều của moment","example":"We shared many happy moments.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"my","pos":"A","new":"của tôi, của mình","example":"My mother works in a hospital.","ipa":"/maɪ/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"my","pos":"O","new":"(thường oh my) ôi, trời ơi","example":"Oh my, what a beautiful view!","ipa":"/maɪ/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"mysteriously","pos":"adv","new":"một cách bí ẩn","example":"The letter mysteriously disappeared from the desk.","ipa":"/mɪˈstɪəriəsli/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"negatively","pos":"adv","new":"một cách tiêu cực; theo hướng phủ định","example":"Lack of sleep can negatively affect your work.","ipa":"/ˈneɡətɪvli/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"nightclub","pos":"N","new":"câu lạc bộ đêm, hộp đêm","example":"They danced at a nightclub until two.","ipa":"/ˈnaɪtklʌb/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"nightlife","pos":"N","new":"hoạt động giải trí về đêm","example":"The city is famous for its nightlife.","ipa":"/ˈnaɪtlaɪf/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"o'clock","pos":"adv","new":"giờ (đúng giờ, sau các số từ 1 đến 12)","example":"The lesson starts at nine o'clock.","why":"missing-sense","source":"judgement"}
+{"op":"sense_add","word":"off","pos":"adv","new":"đi, rời đi, ra xa","example":"He got into his car and drove off.","ipa":"/ɒf/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"off","pos":"adv","new":"tắt, ngừng hoạt động","example":"Please turn the lights off.","ipa":"/ɒf/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"off","pos":"adv","new":"(cởi, bỏ, rời) ra","example":"Take your shoes off before you come in.","ipa":"/ɒf/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"off","pos":"adv","new":"nghỉ (làm, học)","example":"I have two days off next week.","ipa":"/ɒf/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"off","pos":"E","new":"khỏi, rời khỏi","example":"The cup fell off the table.","ipa":"/ɒf/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"off","pos":"E","new":"cách, gần (đường, bờ biển)","example":"They live on a small island off the coast.","ipa":"/ɒf/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"off","pos":"A","new":"bị hủy, không diễn ra nữa","example":"The match is off because of the rain.","ipa":"/ɒf/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"off","pos":"A","new":"ôi, thiu (thức ăn)","example":"This milk smells off.","ipa":"/ɒf/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"oneself","pos":"P","new":"chính mình, tự mình","example":"It is not easy to laugh at oneself.","ipa":"/wʌnˈself/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"ordered","pos":"V","new":"Quá khứ và phân từ quá khứ của order","example":"We ordered two bowls of noodles.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"others","pos":"P","new":"những người khác, những cái khác","example":"Some students walk to school and others take the bus.","ipa":"/ˈʌðəz/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"ourselves","pos":"P","new":"chính chúng ta, chính chúng tôi","example":"We cooked the whole meal ourselves.","ipa":"/aʊəˈselvz/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"rainwater","pos":"N","new":"nước mưa","example":"They collect rainwater in a large tank.","ipa":"/ˈreɪnwɔːtə(r)/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"rent","pos":"V","new":"Quá khứ và phân từ quá khứ của rend","example":"A loud cry rent the air.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"restroom","pos":"N","new":"(từ Mỹ) nhà vệ sinh công cộng","example":"Excuse me, where is the restroom?","ipa":"/ˈrestruːm/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"risen","pos":"V","new":"Phân từ quá khứ của rise","example":"Prices have risen sharply this year.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"rooftop","pos":"N","new":"mái nhà, nóc nhà; sân thượng","example":"We watched the fireworks from the rooftop.","ipa":"/ˈruːftɒp/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"sank","pos":"V","new":"Quá khứ của sink","example":"The boat sank in the storm.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"shot","pos":"V","new":"Quá khứ và phân từ quá khứ của shoot","example":"The hunter shot at the target and missed.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"sky","pos":"N","new":"(tôn giáo, văn chương) cõi tiên, thiên đường","example":"The old song says that he now lives in the sky.","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"sky","pos":"V","new":"đánh vọt lên cao (bóng crickê)","example":"The batsman skied the ball and was caught.","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"sky","pos":"V","new":"treo (tranh) quá cao","example":"The gallery skied his best painting near the ceiling.","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"sky","pos":"N","new":"(thường số nhiều) khí hậu, thời tiết","example":"Clear skies are expected all weekend.","why":"moved-sense","source":"damaged headword ski"}
+{"op":"sense_add","word":"southeast","pos":"N","new":"hướng đông nam; miền đông nam","example":"The storm is moving to the southeast.","ipa":"/ˌsaʊθˈiːst/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"southeast","pos":"A","new":"(ở, về phía) đông nam","example":"Vietnam is in Southeast Asia.","ipa":"/ˌsaʊθˈiːst/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"sprang","pos":"V","new":"Quá khứ của spring","example":"The cat sprang onto the table.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"staying","pos":"V","new":"Dạng phân từ hiện tại và danh động từ (gerund) của stay","example":"We are staying at a small hotel near the beach.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"stove","pos":"N","new":"bếp (nấu); lò (sưởi)","example":"A pot of soup was on the stove.","ipa":"/stəʊv/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"strongly","pos":"adv","new":"mạnh mẽ, kiên quyết","example":"I strongly agree with you.","ipa":"/ˈstrɒŋli/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"struck","pos":"V","new":"Quá khứ và phân từ quá khứ của strike","example":"The clock struck twelve.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"stuck","pos":"V","new":"Quá khứ và phân từ quá khứ của stick","example":"She stuck a note on the fridge.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"swore","pos":"V","new":"Quá khứ của swear","example":"He swore that he had told the truth.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"sworn","pos":"V","new":"Phân từ quá khứ của swear","example":"The new officers were sworn in on Monday.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"takeaway","pos":"N","new":"đồ ăn mua mang về; quán bán đồ ăn mang về","example":"We ordered a takeaway instead of cooking.","ipa":"/ˈteɪkəweɪ/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"teammate","pos":"N","new":"đồng đội","example":"He passed the ball to a teammate.","ipa":"/ˈtiːmmeɪt/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"teen","pos":"N","new":"thiếu niên (13–19 tuổi)","example":"The club is popular with local teens.","ipa":"/tiːn/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"teenage","pos":"A","new":"(thuộc) tuổi thiếu niên (13–19 tuổi)","example":"They have two teenage children.","ipa":"/ˈtiːneɪdʒ/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"telling","pos":"V","new":"Dạng phân từ hiện tại và danh động từ (gerund) của tell","example":"She is telling her brother a story.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"temporarily","pos":"adv","new":"tạm thời","example":"The library is temporarily closed for repairs.","ipa":"/ˈtemprərəli/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"these","pos":"A","new":"những (cái, người) này; số nhiều của this","example":"These shoes are too small for me.","ipa":"/ðiːz/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"these","pos":"P","new":"những cái này, những người này","example":"Are these your keys?","ipa":"/ðiːz/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"torn","pos":"V","new":"Phân từ quá khứ của tear","example":"Several pages had been torn out of the book.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"towards","pos":"E","new":"về phía, hướng về","example":"The dog ran towards the gate.","ipa":"/təˈwɔːdz/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"towards","pos":"E","new":"đối với","example":"He is always kind towards his neighbours.","ipa":"/təˈwɔːdz/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"towards","pos":"E","new":"gần, vào khoảng (thời gian)","example":"It started to rain towards evening.","ipa":"/təˈwɔːdz/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"traditionally","pos":"adv","new":"theo truyền thống","example":"Children traditionally receive lucky money at Tet.","ipa":"/trəˈdɪʃənəli/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"wearing","pos":"V","new":"Dạng phân từ hiện tại và danh động từ (gerund) của wear","example":"He is wearing a new jacket today.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"which","pos":"A","new":"nào (hỏi về lựa chọn)","example":"Which bus goes to the airport?","ipa":"/wɪtʃ/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"which","pos":"P","new":"cái nào, người nào","example":"Which of these is yours?","ipa":"/wɪtʃ/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"which","pos":"P","new":"cái mà, điều mà (mở đầu mệnh đề quan hệ)","example":"The book which I bought yesterday is very funny.","ipa":"/wɪtʃ/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"white","pos":"A","new":"trắng, có màu trắng","example":"She wore a long white dress.","ipa":"/waɪt/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"white","pos":"A","new":"tái, nhợt nhạt","example":"His face went white with fear.","ipa":"/waɪt/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"white","pos":"A","new":"(cà phê, trà) có sữa","example":"I would like a white coffee, please.","ipa":"/waɪt/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"white","pos":"A","new":"(thuộc) người da trắng","example":"The town had both black and white families.","ipa":"/waɪt/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"white","pos":"N","new":"màu trắng","example":"The walls were painted in white.","ipa":"/waɪt/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"white","pos":"N","new":"lòng trắng (trứng)","example":"Beat the whites of three eggs.","ipa":"/waɪt/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"whose","pos":"A","new":"của ai","example":"Whose umbrella is this?","ipa":"/huːz/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"whose","pos":"P","new":"mà (có cái gì) của người đó, vật đó","example":"I met a girl whose father is a pilot.","ipa":"/huːz/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"wisely","pos":"adv","new":"một cách khôn ngoan","example":"Spend your time wisely.","ipa":"/ˈwaɪzli/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"woke","pos":"V","new":"Quá khứ của wake","example":"I woke at six this morning.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"woken","pos":"V","new":"Phân từ quá khứ của wake","example":"The baby was woken by the noise.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"wore","pos":"V","new":"Quá khứ của wear","example":"She wore a blue coat to the interview.","why":"hides-base","source":"judgement"}
+{"op":"sense_add","word":"worldwide","pos":"A","new":"trên toàn thế giới","example":"The singer enjoys worldwide fame.","ipa":"/ˌwɜːldˈwaɪd/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"worldwide","pos":"adv","new":"trên toàn thế giới","example":"The film was shown worldwide.","ipa":"/ˌwɜːldˈwaɪd/","why":"missing-headword","source":"judgement"}
+{"op":"sense_add","word":"yourself","pos":"P","new":"chính bạn, tự bạn","example":"Be careful not to cut yourself.","ipa":"/jɔːˈself/","why":"missing-headword","source":"judgement"}
+{"op":"sense_delete","id":135806,"word":"an","old":"Xem a","why":"xem: bare pointer \"Xem a\"; the article sense is already given","source":"judgement"}
+{"op":"sense_delete","id":135907,"word":"arm","old":"Nghèo","why":"top: nghĩa sai cho arm","source":"judgement"}
+{"op":"sense_delete","id":135908,"word":"arm","old":"Thương hại","why":"top: nghĩa sai cho arm","source":"judgement"}
+{"op":"sense_delete","id":139253,"word":"arbitrary","old":"Tuỳ ý.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":140118,"word":"manslaughter","old":"Tội ngộ sát.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":140809,"word":"academy","old":"Học viện.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":140954,"word":"astigmatism","old":"Tính Astimatic.","why":"wrong: not a meaning (garbled \"Tính Astimatic.\"); the entry already has \"Chứng loạn thị.\"","source":"judgement"}
+{"op":"sense_delete","id":141856,"word":"aggressive","old":"Sự xâm lược.","why":"sense-of-another-word","source":"judgement"}
+{"op":"sense_delete","id":141857,"word":"aggressive","old":"Sự công kích.","why":"sense-of-another-word","source":"judgement"}
+{"op":"sense_delete","id":145725,"word":"fatal","old":"Chỗ béo bở, chỗ ngon.","why":"top: nghĩa của fat chép nhầm sang fatal","source":"judgement"}
+{"op":"sense_delete","id":145726,"word":"fatal","old":"Mỡ, chất béo.","why":"top: nghĩa của fat chép nhầm sang fatal","source":"judgement"}
+{"op":"sense_delete","id":145727,"word":"fatal","old":"Vai thích hợp, vai tủ.","why":"top: nghĩa của fat chép nhầm sang fatal","source":"judgement"}
+{"op":"sense_delete","id":145728,"word":"fatal","old":"Chất béo, glyxerit.","why":"top: nghĩa của fat chép nhầm sang fatal","source":"judgement"}
+{"op":"sense_delete","id":145729,"word":"fatal","old":"Nuôi béo, vỗ béo.","why":"top: nghĩa của fat chép nhầm sang fatal","source":"judgement"}
+{"op":"sense_delete","id":148741,"word":"inflammable","old":"Dễ cháy.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":150038,"word":"cease-fire","old":"Sự ngừng bắn.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":150039,"word":"cease-fire","old":"Lệnh ngừng bắn.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":150756,"word":"chieftain","old":"Tù trưởng.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":150787,"word":"chilli","old":"Lạnh, lạnh lẽo, giá lạnh.","why":"sense-of-another-word","source":"damaged headword"}
+{"op":"sense_delete","id":150788,"word":"chilli","old":"Ớn lạnh, rùng mình (vì lạnh).","why":"sense-of-another-word","source":"damaged headword"}
+{"op":"sense_delete","id":150789,"word":"chilli","old":"Lạnh lùng, lạnh nhạt.","why":"sense-of-another-word","source":"damaged headword"}
+{"op":"sense_delete","id":152207,"word":"coil","old":"Cuộn (dây).","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":152403,"word":"colonization","old":"Sự chiếm làm thuộc địa.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":152522,"word":"comet","old":".","why":"punctonly: meaning is only \".\"; the entry already has real senses","source":"judgement"}
+{"op":"sense_delete","id":155159,"word":"dimorphism","old":"Tính lưỡng hình.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":157792,"word":"externalization","old":"Sự ngoại hiện.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":161326,"word":"gay","old":"xem Lame.","why":"xem: broken cross reference \"xem Lame.\"; not a sense of gay","source":"judgement"}
+{"op":"sense_delete","id":165053,"word":"inflammation","old":"Viêm.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":169536,"word":"metastasis","old":"Sự chuyển hoá.","why":"wrong: wrong meaning of metastasis; the entry already has \"sự di căn\"","source":"judgement"}
+{"op":"sense_delete","id":170551,"word":"nation","old":"Dân tộc.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":170723,"word":"nice","old":".","why":"punctonly: meaning is only \".\"; the entry already has real senses","source":"judgement"}
+{"op":"sense_delete","id":171142,"word":"oeuvre","old":".","why":"punctonly: meaning is only \".\"; the entry already has real senses","source":"judgement"}
+{"op":"sense_delete","id":174028,"word":"prefecture","old":"Quận.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":175824,"word":"regency","old":"Chế độ nhiếp chính.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":176421,"word":"rhetoric","old":"Thuật hùng biện.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":179434,"word":"sphygmomanometer","old":"Máy đo huyết áp.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":184800,"word":"hung","old":"Sự cúi xuống, sự gục xuống.","why":"top: danh từ của hang chép sang dạng quá khứ hung","source":"judgement"}
+{"op":"sense_delete","id":184801,"word":"hung","old":"Dốc, mặt dốc.","why":"top: danh từ của hang chép sang dạng quá khứ hung","source":"judgement"}
+{"op":"sense_delete","id":184802,"word":"hung","old":"Cách treo (một vật gì).","why":"top: danh từ của hang chép sang dạng quá khứ hung","source":"judgement"}
+{"op":"sense_delete","id":184803,"word":"hung","old":"Ý riêng, nghĩa riêng; cách làm, cách nói.","why":"top: danh từ của hang chép sang dạng quá khứ hung","source":"judgement"}
+{"op":"sense_delete","id":198161,"word":"armature","old":"Phản ứng.","why":"wrong-meaning-duplicate","source":"judgement"}
+{"op":"sense_delete","id":200544,"word":"observation","old":"Sự quan sát, sự theo dõi.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":205137,"word":"canton","old":"Tổng.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":209443,"word":"job","old":"Đâm, thúc[dʤoub].","why":"duplicate","source":"same meaning in another sense of the entry"}
+{"op":"sense_delete","id":209666,"word":"jar","old":") on the jar","why":"brackets: fragment \") on the jar\" of the idiom sense that follows","source":"judgement"}
+{"op":"sense_delete","id":209667,"word":"jar","old":"on a jar","why":"brackets: fragment \"on a jar\" of the idiom sense that follows","source":"judgement"}
+{"op":"sense_delete","id":215382,"word":"gave","old":".","why":"punctonly: meaning is only \".\"; the entry already has real senses","source":"judgement"}
+{"op":"sense_delete","id":215392,"word":"gave","old":"Tính đàn hồi, tính co giân, tính nhún nhảy được.","why":"top: danh từ của give chép sang dạng quá khứ gave","source":"judgement"}
+{"op":"sense_delete","id":215542,"word":"dan","old":".","why":"punctonly: meaning is only \".\"; the entry already has real senses","source":"judgement"}
+{"op":"sense_delete","id":224408,"word":"point","old":"điểm.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":226900,"word":"lo","old":"Xem hello","why":"bare cross reference; the entry has the sense","source":"judgement"}
+{"op":"sense_delete","id":228329,"word":"record","old":"Hồ sơ.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":238028,"word":"swing","old":"Vung vẩy; lắc.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":247400,"word":"bearish","old":"Bi quan","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":249238,"word":"hireling","old":"[[phuồm['hə:sju:t]|Phuồm['hə:sju:t]]].","why":"garbled: garbled cross-reference only (phonetics fragment); the entry already has a correct sense","source":"judgement"}
+{"op":"sense_delete","id":249906,"word":"porcelain","old":"Đồ sứ.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":250894,"word":"toxic","old":"Độc.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":252045,"word":"union","old":"Phép hợp.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":252734,"word":"versification","old":"Phép làm thơ.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":253260,"word":"weak","old":"Yếu, yếu ớt.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":257625,"word":"desert","old":"Sa mạc.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":257973,"word":"disbar","old":".","why":"punctonly: meaning is only \".\"; the entry already has real senses","source":"judgement"}
+{"op":"sense_delete","id":257987,"word":"disclaim","old":"Từ bỏ quyền lợi.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":260249,"word":"fever","old":"Bệnh sốt.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":260351,"word":"puff","old":"Hút bập bập, hút từng hơi ngắn (thuốc lá).","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":260942,"word":"poll","old":"Bỏ (phiếu).","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":261284,"word":"pike","old":".","why":"punctonly: meaning is only \".\"; the entry already has real senses","source":"judgement"}
+{"op":"sense_delete","id":261413,"word":"perform","old":"Biểu diễn.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":261524,"word":"paw","old":"Gõ chân xuống (đất) (ngựa).","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":261688,"word":"gnash","old":"Nghiến răng.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":262440,"word":"hoise","old":"652","why":"english2: meaning is only the number \"652\"","source":"judgement"}
+{"op":"sense_delete","id":262441,"word":"hoise","old":"òK³á.","why":"english2: garbled characters, no readable meaning","source":"judgement"}
+{"op":"sense_delete","id":262603,"word":"mimic","old":"Bắt chước.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":262923,"word":"impart","old":"Dàn xếp với nhau người toà án.","why":"domain: thuộc imparl, không phải impart","source":"judgement"}
+{"op":"sense_delete","id":263667,"word":"astern","old":".","why":"punctonly: meaning is only \".\"; the entry already has real senses","source":"judgement"}
+{"op":"sense_delete","id":312906,"word":"aryan","old":"Người A-ri-an.","why":"duplicate","source":"same meaning in another sense of the entry"}
+{"op":"sense_delete","id":313093,"word":"august","old":"Làm cho chín.","why":"sense-of-another-word","source":"judgement"}
+{"op":"sense_delete","id":313094,"word":"august","old":"Thực hiện.","why":"sense-of-another-word","source":"judgement"}
+{"op":"sense_delete","id":316524,"word":"defeat","old":"Sự thua trận, sự bại trận.","why":"duplicate-false-pos","source":"judgement"}
+{"op":"sense_delete","id":316525,"word":"defeat","old":"Sự đánh bại (kẻ thù).","why":"duplicate-false-pos","source":"judgement"}
+{"op":"sense_delete","id":316526,"word":"defeat","old":"Sự huỷ bỏ, sự thủ tiêu.","why":"duplicate-false-pos","source":"judgement"}
+{"op":"sense_delete","id":317239,"word":"paleobotany","old":"Xem palaeobotany","why":"duplicate","source":"same meaning in another sense of the entry"}
+{"op":"sense_delete","id":318326,"word":"norman","old":"Người Nóoc-măng.","why":"duplicate","source":"same meaning in another sense of the entry"}
+{"op":"sense_delete","id":319304,"word":"export","old":"Sự xuất khẩu.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":320329,"word":"legume","old":"Quả đậu.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":320330,"word":"legume","old":"Cây họ đậu.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":321011,"word":"handicraft","old":"Đồ thủ công.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":321686,"word":"humic","old":"Humic coal.","why":"duplicate","source":"same meaning in another sense of the entry"}
+{"op":"sense_delete","id":321898,"word":"incubate","old":"Ấp (trứng).","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":322438,"word":"bail","old":"Tiền bảo lãnh.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":323061,"word":"bread","old":"Đâm thủng.","why":"top: thuộc breach, không phải bread","source":"judgement"}
+{"op":"sense_delete","id":323062,"word":"bread","old":"Chọc thủng, phá vỡ (tuyến phòng thủ).","why":"top: thuộc breach, không phải bread","source":"judgement"}
+{"op":"sense_delete","id":323063,"word":"bread","old":"Nhảy lên khỏi mặt nước (cá voi).","why":"top: thuộc breach, không phải bread","source":"judgement"}
+{"op":"sense_delete","id":323243,"word":"bud","old":"Chồi.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":323729,"word":"chip","old":"Mổ vỡ (vỏ trứng) (gà con).","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":324358,"word":"count","old":"Đếm, tính.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":324764,"word":"deal","old":"Chia bài.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":324806,"word":"decrease","old":"Sắc lệnh, sắc luật; chiếu chỉ (của vua).","why":"domain: thuộc decree, không phải decrease","source":"judgement"}
+{"op":"sense_delete","id":324807,"word":"decrease","old":"Bản án (của toà án).","why":"domain: thuộc decree, không phải decrease","source":"judgement"}
+{"op":"sense_delete","id":325017,"word":"dress","old":"Mặc quần áo, ăn mặc.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":325697,"word":"fish","old":".","why":"punctonly: meaning is only \".\"; the entry already has real senses","source":"judgement"}
+{"op":"sense_delete","id":326615,"word":"hive","old":"Tổ ong, đõ ong.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":326864,"word":"iron","old":"Là quần áo.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":327981,"word":"o'clock","old":"Đường chỉ viền ở cạnh bít tất.","why":"sense-of-another-word","source":"judgement"}
+{"op":"sense_delete","id":327982,"word":"o'clock","old":"Đồng hồ.","why":"sense-of-another-word","source":"judgement"}
+{"op":"sense_delete","id":327983,"word":"o'clock","old":"Bấm giờ (trong một cuộc chạy đua).","why":"sense-of-another-word","source":"judgement"}
+{"op":"sense_delete","id":327984,"word":"o'clock","old":"Ghi giờ.","why":"sense-of-another-word","source":"judgement"}
+{"op":"sense_delete","id":327985,"word":"o'clock","old":"Bấm giờ (một cuộc chạy đua).","why":"sense-of-another-word","source":"judgement"}
+{"op":"sense_delete","id":327986,"word":"o'clock","old":"Chạy (đi... ) mất... (bao nhiêu thời gian).","why":"sense-of-another-word","source":"judgement"}
+{"op":"sense_delete","id":328035,"word":"oil","old":"Dầu.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":328429,"word":"pen","old":".","why":"punctonly: meaning is only \".\"; the entry already has real senses","source":"judgement"}
+{"op":"sense_delete","id":328778,"word":"post","old":"Vị trí đóng quân, đồn, bốt, quân đóng ở đồn (bốt).","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":328843,"word":"prepare","old":"Sửa soạn sắm sửa, chuẩn bị, dự bị.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":328965,"word":"propose","old":"Cầu (hôn).","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":330210,"word":"ski","old":"Trời, bầu trời.","why":"sense-of-another-word","source":"damaged headword"}
+{"op":"sense_delete","id":330211,"word":"ski","old":"Cõi tiên, thiên đường.","why":"sense-of-another-word","source":"damaged headword"}
+{"op":"sense_delete","id":330212,"word":"ski","old":"Khí hậu, thời tiết.","why":"sense-of-another-word","source":"damaged headword"}
+{"op":"sense_delete","id":330213,"word":"ski","old":"Mây, đám mây.","why":"sense-of-another-word","source":"damaged headword"}
+{"op":"sense_delete","id":330214,"word":"ski","old":"Đánh vọt lên cao (bóng crickê).","why":"sense-of-another-word","source":"damaged headword"}
+{"op":"sense_delete","id":330215,"word":"ski","old":"Treo (tranh) cao quá; treo tranh (của ai) quá cao.","why":"sense-of-another-word","source":"damaged headword"}
+{"op":"sense_delete","id":330304,"word":"smack","old":"Chép (môi).","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":330967,"word":"exponentially","old":"Theo hàm mũ.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":334803,"word":"louder","old":"Máy chất tải; thiết bị chất tải.","why":"sense-of-another-word","source":"judgement"}
+{"op":"sense_delete","id":334804,"word":"louder","old":"Mobile loader.","why":"sense-of-another-word","source":"judgement"}
+{"op":"sense_delete","id":334805,"word":"louder","old":"Máy chất tải lưu động.","why":"sense-of-another-word","source":"judgement"}
+{"op":"sense_delete","id":334806,"word":"louder","old":"Cơ cấu nạp liệu.","why":"sense-of-another-word","source":"judgement"}
+{"op":"sense_delete","id":334807,"word":"louder","old":"Bộ nạp: chương trình nạp.","why":"sense-of-another-word","source":"judgement"}
+{"op":"sense_delete","id":334808,"word":"louder","old":"Người khuân vác.","why":"sense-of-another-word","source":"judgement"}
+{"op":"sense_delete","id":335310,"word":"cesium","old":"Caesium.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":335742,"word":"official","old":"Để làm thuốc, dùng làm thuốc.","why":"top: thuộc officinal, không phải official","source":"judgement"}
+{"op":"sense_delete","id":336014,"word":"legman","old":".","why":"punctonly: meaning is only \".\"; the entry already has real senses","source":"judgement"}
+{"op":"sense_delete","id":336749,"word":"discontentment","old":"Làm không vừa lòng, làm không hài lòng; làm bất mãn.","why":"duplicate-false-pos","source":"judgement"}
+{"op":"sense_delete","id":337304,"word":"seeing","old":"Việc nhà.","why":"top: nghĩa sai cho seeing","source":"judgement"}
+{"op":"sense_delete","id":339539,"word":"conning","old":"Dạng phân từ hiện tại và danh động từ (gerund) của conne.","why":"duplicate","source":"same meaning in another sense of the entry"}
+{"op":"sense_delete","id":341389,"word":"psychosomatically","old":"Thần kinh (của cơ thể).","why":"domain: nghĩa sai cho psychosomatically","source":"judgement"}
+{"op":"sense_delete","id":343127,"word":"cried","old":"Tiếng rao hàng ngoài phố.","why":"top: danh từ của cry chép sang dạng quá khứ cried","source":"judgement"}
+{"op":"sense_delete","id":343128,"word":"cried","old":"Lời hô, lời kêu gọi.","why":"top: danh từ của cry chép sang dạng quá khứ cried","source":"judgement"}
+{"op":"sense_delete","id":343129,"word":"cried","old":"Sự khóc, tiếng khóc.","why":"top: danh từ của cry chép sang dạng quá khứ cried","source":"judgement"}
+{"op":"sense_delete","id":343130,"word":"cried","old":"Dư luận quần chúng, tiếng nói quần chúng.","why":"top: danh từ của cry chép sang dạng quá khứ cried","source":"judgement"}
+{"op":"sense_delete","id":343131,"word":"cried","old":"Tiếng chó sủa ((nghĩa đen) & (nghĩa bóng)).","why":"top: danh từ của cry chép sang dạng quá khứ cried","source":"judgement"}
+{"op":"sense_delete","id":343485,"word":"specialisation","old":"sự chuyên hoá.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":343737,"word":"soothfastness","old":".","why":"punctonly: meaning is only \".\"; the entry already has real senses","source":"judgement"}
+{"op":"sense_delete","id":345050,"word":"sessional","old":"Toà án tối cao.","why":"domain: nghĩa sai cho sessional","source":"judgement"}
+{"op":"sense_delete","id":345531,"word":"selectivity","old":"Tính chọn lọc.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":346660,"word":"said","old":"Vải chéo.","why":"wrong: sense of the noun \"say\" (a cloth) copied to \"said\"","source":"judgement"}
+{"op":"sense_delete","id":346661,"word":"said","old":"Lời nói, tiếng nói; dịp nói; quyền ăn nói (quyền tham gia quyết định về một vấn đề).","why":"wrong: sense of the noun \"say\" copied to \"said\"","source":"judgement"}
+{"op":"sense_delete","id":346848,"word":"aseptate","old":".","why":"punctonly: meaning is only \".\"; the entry already has real senses","source":"judgement"}
+{"op":"sense_delete","id":348770,"word":"brickie","old":".","why":"punctonly: meaning is only \".\"; the entry already has real senses","source":"judgement"}
+{"op":"sense_delete","id":349164,"word":"caesarean","old":"Danh từ.","why":"duplicate","source":"same meaning in another sense of the entry"}
+{"op":"sense_delete","id":349205,"word":"cainozoic","old":"(thuộc) đại tân sinh.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":349514,"word":"capita","old":"Theo đầu người.","why":"duplicate","source":"same meaning in another sense of the entry"}
+{"op":"sense_delete","id":351308,"word":"conchiferous","old":"Có vỏ ốc, sò.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":353279,"word":"demobilization","old":"Sự giải ngũ; sự phục viên.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":353625,"word":"descendant","old":"Hậu duệ.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":354197,"word":"photosynthetic","old":"Quang hợp.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":355276,"word":"pencil","old":".","why":"punctonly: meaning is only \".\"; the entry already has real senses","source":"judgement"}
+{"op":"sense_delete","id":356078,"word":"paralysation","old":".","why":"punctonly: meaning is only \".\"; the entry already has real senses","source":"judgement"}
+{"op":"sense_delete","id":356739,"word":"enface","old":"viết chữ vào (hối phiếu), in chữ vào (hối phiếu).","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":358563,"word":"extraventricular","old":".","why":"punctonly: meaning is only \".\"; the entry already has real senses","source":"judgement"}
+{"op":"sense_delete","id":358603,"word":"exuviate","old":"Đổi lốt.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":359658,"word":"flagfish","old":".","why":"punctonly: meaning is only \".\"; the entry already has real senses","source":"judgement"}
+{"op":"sense_delete","id":361281,"word":"gasoline","old":"Dầu lửa, dầu hoả.","why":"wrong: wrong: gasoline is petrol, not kerosene (\"Dầu lửa, dầu hoả\")","source":"judgement"}
+{"op":"sense_delete","id":362134,"word":"goloptious","old":".","why":"punctonly: meaning is only \".\"; the entry already has real senses","source":"judgement"}
+{"op":"sense_delete","id":362139,"word":"goluptious","old":".","why":"punctonly: meaning is only \".\"; the entry already has real senses","source":"judgement"}
+{"op":"sense_delete","id":362506,"word":"grey","old":"Có kinh.","why":"top: \"Có kinh\" sai và gây hiểu lầm cho grey","source":"judgement"}
+{"op":"sense_delete","id":388803,"word":"anglo-american","old":"Người Mỹ gốc Anh.","why":"duplicate","source":"same meaning in another sense of the entry"}
+{"op":"sense_delete","id":397290,"word":"in-laws","old":".","why":"punctonly: meaning is only \".\"; the entry already has real senses","source":"judgement"}
+{"op":"sense_delete","id":397415,"word":"grade-crossing","old":".","why":"wiki: meaning is only \".\"; the entry has a repaired sense","source":"judgement"}
+{"op":"sense_delete","id":400843,"word":"clockwise","old":"Theo chiều kim đồng hồ.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":401531,"word":"abacus","old":".","why":"punctonly: meaning is only \".\"; the entry already has real senses","source":"judgement"}
+{"op":"sense_delete","id":401847,"word":"analysis","old":"Sự phân tích.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":401956,"word":"scoria","old":"Xỉ.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":402167,"word":"babblement","old":"Bập bẹ, bi bô (trẻ con).","why":"duplicate-false-pos","source":"judgement"}
+{"op":"sense_delete","id":402168,"word":"babblement","old":"Nói nhiều, nói lảm nhảm, bép xép.","why":"duplicate-false-pos","source":"judgement"}
+{"op":"sense_delete","id":402169,"word":"babblement","old":"Rì rào, róc rách (suối).","why":"duplicate-false-pos","source":"judgement"}
+{"op":"sense_delete","id":402170,"word":"babblement","old":"Tiết lộ (bí mật).","why":"duplicate-false-pos","source":"judgement"}
+{"op":"sense_delete","id":402259,"word":"reimportation","old":"Nhập khẩu lại.","why":"duplicate-false-pos","source":"judgement"}
+{"op":"sense_delete","id":402270,"word":"refundment","old":"Trả lại (tiền vay mượn, tiền đã chi trước... ).","why":"duplicate-false-pos","source":"judgement"}
+{"op":"sense_delete","id":402671,"word":"cocoa","old":"Cây dừa.","why":"top: thuộc coco, không phải cacao","source":"judgement"}
+{"op":"sense_delete","id":402672,"word":"cocoa","old":"Quả dừa.","why":"top: thuộc coco, không phải cacao","source":"judgement"}
+{"op":"sense_delete","id":402738,"word":"coronae","old":".","why":"punctonly: meaning is only \".\"; the entry already has real senses","source":"judgement"}
+{"op":"sense_delete","id":402796,"word":"crises","old":"Số nhiều của crise","why":"duplicate","source":"same meaning in another sense of the entry"}
+{"op":"sense_delete","id":403082,"word":"parenthesis","old":") dấu ngoặc đơn.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":404252,"word":"lakh","old":"Sữa ((viết tắt) trong đơn thuốc).","why":"domain: nghĩa của lac chép nhầm","source":"judgement"}
+{"op":"sense_delete","id":404581,"word":"glomerulus","old":"Xem glomerule","why":"wrong: bare pointer to glomerule; the entry already has \"cầu thận\"","source":"judgement"}
+{"op":"sense_delete","id":405092,"word":"enfeoffment","old":"Chiếu cấp thái ấp.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":405736,"word":"younger","old":"Út.","why":"top: \"Út\" là con nhỏ nhất, không phải younger","source":"judgement"}
+{"op":"sense_delete","id":406244,"word":"worker","old":"Ong thợ.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":407537,"word":"bathrobe","old":"Áo choàng tắm.","why":"duplicate","source":"same meaning in another sense of the entry"}
+{"op":"sense_delete","id":409160,"word":"vulnerable","old":"Có thể bị tổn thương; có thể bị tấn công, công kích được; có chỗ yếu, có nhược điểm.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":416081,"word":"taproot","old":"Rễ cái.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":417703,"word":"svarabhakti","old":"601","why":"english2: meaning is only the number \"601\"","source":"judgement"}
+{"op":"sense_delete","id":417704,"word":"svarabhakti","old":"m).","why":"english2: meaning is only the fragment \"m).\"","source":"judgement"}
+{"op":"sense_delete","id":417773,"word":"sponge","old":"Bọt biển.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":417875,"word":"spoon","old":"Đánh nhẹ (bóng crickê).","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":418449,"word":"stamp","old":"Giậm chân.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":418752,"word":"sterilization","old":"Sự làm mất khả năng sinh đẻ.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":419246,"word":"spur","old":"Thúc ngựa.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":421590,"word":"randomize","old":"Ngẫu nhiên hoá.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":422367,"word":"story-teller","old":"Ghuậy ngốc [[oành[stu:p]]].","why":"sense-of-another-word","source":"story-teller carries the senses of stoup"}
+{"op":"sense_delete","id":422368,"word":"story-teller","old":"Bình đựng nước.","why":"sense-of-another-word","source":"story-teller carries the senses of stoup"}
+{"op":"sense_delete","id":422369,"word":"story-teller","old":"Cốc, chén.","why":"sense-of-another-word","source":"story-teller carries the senses of stoup"}
+{"op":"sense_delete","id":422370,"word":"story-teller","old":"Chậu nước thánh.","why":"sense-of-another-word","source":"story-teller carries the senses of stoup"}
+{"op":"sense_delete","id":425437,"word":"tums","old":"Lời phát biểu của quan toà (không có giá trị (pháp lý)).","why":"domain: thuộc dictum, không phải tums","source":"judgement"}
+{"op":"sense_delete","id":425784,"word":"tuscan","old":"Người xứ Toscan.","why":"duplicate","source":"same meaning in another sense of the entry"}
+{"op":"sense_delete","id":426682,"word":"transcendental","old":"Siêu việt.","why":"duplicate","source":"same meaning in another sense of the entry"}
+{"op":"sense_delete","id":427611,"word":"wore","old":"Sự mang; sự dùng; sự mặc.","why":"top: danh từ của wear chép sang dạng quá khứ wore","source":"judgement"}
+{"op":"sense_delete","id":427612,"word":"wore","old":"Quần áo; giầy dép.","why":"top: danh từ của wear chép sang dạng quá khứ wore","source":"judgement"}
+{"op":"sense_delete","id":427613,"word":"wore","old":"Sự chịu mòn, sự mặc được, sự dùng được.","why":"top: danh từ của wear chép sang dạng quá khứ wore","source":"judgement"}
+{"op":"sense_delete","id":427614,"word":"wore","old":"Sự hao mòn, sự mòn; (pháp lý) sự hư hỏng (nhà cửa).","why":"top: danh từ của wear chép sang dạng quá khứ wore","source":"judgement"}
+{"op":"sense_delete","id":427615,"word":"wore","old":"Sự mòn.","why":"top: danh từ của wear chép sang dạng quá khứ wore","source":"judgement"}
+{"op":"sense_delete","id":427616,"word":"wore","old":"Sự giảm trọng lượng (tiền vàng hay bạc, vì mòn).","why":"top: danh từ của wear chép sang dạng quá khứ wore","source":"judgement"}
+{"op":"sense_delete","id":427644,"word":"woken","old":"Lằn tàu.","why":"top: danh từ của wake chép sang dạng quá khứ woken","source":"judgement"}
+{"op":"sense_delete","id":427645,"word":"woken","old":"nghỉ hằng năm (ở miền bắc nước Anh).","why":"top: danh từ của wake chép sang dạng quá khứ woken","source":"judgement"}
+{"op":"sense_delete","id":427655,"word":"woke","old":"Lằn tàu.","why":"top: danh từ của wake chép sang dạng quá khứ woke","source":"judgement"}
+{"op":"sense_delete","id":427656,"word":"woke","old":"nghỉ hằng năm (ở miền bắc nước Anh).","why":"top: danh từ của wake chép sang dạng quá khứ woke","source":"judgement"}
+{"op":"sense_delete","id":427680,"word":"withhold","old":"Thuế thu nhập; Thuế lợi tức.","why":"domain: nghĩa sai cho withhold","source":"judgement"}
+{"op":"sense_delete","id":428446,"word":"drawn","old":"Sự kéo; sự cố gắng, sự nỗ lực.","why":"top: danh từ của draw chép sang dạng quá khứ drawn","source":"judgement"}
+{"op":"sense_delete","id":428447,"word":"drawn","old":"Sức quyến rũ, sức hấp dẫn, sức lôi cuốn; người có sức quyến rũ, vật có sức lôi cuốn.","why":"top: danh từ của draw chép sang dạng quá khứ drawn","source":"judgement"}
+{"op":"sense_delete","id":428448,"word":"drawn","old":"Sự rút thăm; sự mở số; số trúng.","why":"top: danh từ của draw chép sang dạng quá khứ drawn","source":"judgement"}
+{"op":"sense_delete","id":428449,"word":"drawn","old":"Trận đấu hoà.","why":"top: danh từ của draw chép sang dạng quá khứ drawn","source":"judgement"}
+{"op":"sense_delete","id":428450,"word":"drawn","old":"Câu hỏi mẹo (để khai thác ai, cái gì).","why":"top: danh từ của draw chép sang dạng quá khứ drawn","source":"judgement"}
+{"op":"sense_delete","id":428451,"word":"drawn","old":"Động tác rút súng lục, động tác vảy súng lục.","why":"top: danh từ của draw chép sang dạng quá khứ drawn","source":"judgement"}
+{"op":"sense_delete","id":428452,"word":"drawn","old":"Phần di động của cầu cất.","why":"top: danh từ của draw chép sang dạng quá khứ drawn","source":"judgement"}
+{"op":"sense_delete","id":428490,"word":"drew","old":"Sự kéo; sự cố gắng, sự nỗ lực.","why":"top: danh từ của draw chép sang dạng quá khứ drew","source":"judgement"}
+{"op":"sense_delete","id":428491,"word":"drew","old":"Sức quyến rũ, sức hấp dẫn, sức lôi cuốn; người có sức quyến rũ, vật có sức lôi cuốn.","why":"top: danh từ của draw chép sang dạng quá khứ drew","source":"judgement"}
+{"op":"sense_delete","id":428492,"word":"drew","old":"Sự rút thăm; sự mở số; số trúng.","why":"top: danh từ của draw chép sang dạng quá khứ drew","source":"judgement"}
+{"op":"sense_delete","id":428493,"word":"drew","old":"Trận đấu hoà.","why":"top: danh từ của draw chép sang dạng quá khứ drew","source":"judgement"}
+{"op":"sense_delete","id":428494,"word":"drew","old":"Câu hỏi mẹo (để khai thác ai, cái gì).","why":"top: danh từ của draw chép sang dạng quá khứ drew","source":"judgement"}
+{"op":"sense_delete","id":428495,"word":"drew","old":"Động tác rút súng lục, động tác vảy súng lục.","why":"top: danh từ của draw chép sang dạng quá khứ drew","source":"judgement"}
+{"op":"sense_delete","id":428496,"word":"drew","old":"Phần di động của cầu cất.","why":"top: danh từ của draw chép sang dạng quá khứ drew","source":"judgement"}
+{"op":"sense_delete","id":428547,"word":"driven","old":"Cuộc đi xe, cuộc đi chơi bằng xe.","why":"top: danh từ của drive chép sang dạng quá khứ driven","source":"judgement"}
+{"op":"sense_delete","id":428548,"word":"driven","old":"Đường lái xe vào nhà (trong khu vực một toà nhà).","why":"top: danh từ của drive chép sang dạng quá khứ driven","source":"judgement"}
+{"op":"sense_delete","id":428549,"word":"driven","old":"Sự lùa (thú săn), sự săn đuổi, sự dồn (kẻ địch).","why":"top: danh từ của drive chép sang dạng quá khứ driven","source":"judgement"}
+{"op":"sense_delete","id":428550,"word":"driven","old":"Quả bạt, quả tiu.","why":"top: danh từ của drive chép sang dạng quá khứ driven","source":"judgement"}
+{"op":"sense_delete","id":428551,"word":"driven","old":"Sự cố gắng, sự gắng sức, sự nỗ lực; nghị lực.","why":"top: danh từ của drive chép sang dạng quá khứ driven","source":"judgement"}
+{"op":"sense_delete","id":428552,"word":"driven","old":"Chiều hướng, xu thế, sự tiến triển (của sự việc).","why":"top: danh từ của drive chép sang dạng quá khứ driven","source":"judgement"}
+{"op":"sense_delete","id":428553,"word":"driven","old":"Đợt vận động, đợt phát động.","why":"top: danh từ của drive chép sang dạng quá khứ driven","source":"judgement"}
+{"op":"sense_delete","id":428554,"word":"driven","old":"Cuộc chạy đua.","why":"top: danh từ của drive chép sang dạng quá khứ driven","source":"judgement"}
+{"op":"sense_delete","id":428555,"word":"driven","old":"Cuộc tấn công quyết liệt.","why":"top: danh từ của drive chép sang dạng quá khứ driven","source":"judgement"}
+{"op":"sense_delete","id":428556,"word":"driven","old":"Đường hầm ngang.","why":"top: danh từ của drive chép sang dạng quá khứ driven","source":"judgement"}
+{"op":"sense_delete","id":428557,"word":"driven","old":"Sự truyền, sự truyền động.","why":"top: danh từ của drive chép sang dạng quá khứ driven","source":"judgement"}
+{"op":"sense_delete","id":428739,"word":"thrown","old":"Sự ném, sự vứt, sự quăng, sự liệng.","why":"top: danh từ của throw chép sang dạng quá khứ thrown","source":"judgement"}
+{"op":"sense_delete","id":428740,"word":"thrown","old":"Khoảng ném xa.","why":"top: danh từ của throw chép sang dạng quá khứ thrown","source":"judgement"}
+{"op":"sense_delete","id":428741,"word":"thrown","old":"Sự vật ngã, sự quăng xuống đất.","why":"top: danh từ của throw chép sang dạng quá khứ thrown","source":"judgement"}
+{"op":"sense_delete","id":428816,"word":"threw","old":"Sự ném, sự vứt, sự quăng, sự liệng.","why":"top: danh từ của throw chép sang dạng quá khứ threw","source":"judgement"}
+{"op":"sense_delete","id":428817,"word":"threw","old":"Khoảng ném xa.","why":"top: danh từ của throw chép sang dạng quá khứ threw","source":"judgement"}
+{"op":"sense_delete","id":428818,"word":"threw","old":"Sự vật ngã, sự quăng xuống đất.","why":"top: danh từ của throw chép sang dạng quá khứ threw","source":"judgement"}
+{"op":"sense_delete","id":429123,"word":"fling","old":"Toà án, phát ra.","why":"domain: mảnh nghĩa hỏng","source":"judgement"}
+{"op":"sense_delete","id":429201,"word":"flung","old":"Toà án, phát ra.","why":"domain: mảnh nghĩa hỏng","source":"judgement"}
+{"op":"sense_delete","id":429319,"word":"stuck","old":"Cái gậy.","why":"top: danh từ của stick chép sang dạng quá khứ stuck","source":"judgement"}
+{"op":"sense_delete","id":429320,"word":"stuck","old":"Que củi.","why":"top: danh từ của stick chép sang dạng quá khứ stuck","source":"judgement"}
+{"op":"sense_delete","id":429321,"word":"stuck","old":"Cán (ô, gươm, chổi... ).","why":"top: danh từ của stick chép sang dạng quá khứ stuck","source":"judgement"}
+{"op":"sense_delete","id":429322,"word":"stuck","old":"Thỏi (kẹo, xi, xà phong cạo râu... ); dùi (trống... ).","why":"top: danh từ của stick chép sang dạng quá khứ stuck","source":"judgement"}
+{"op":"sense_delete","id":429323,"word":"stuck","old":"Que chỉ huy nhạc (của người chỉ huy dàn nhạc).","why":"top: danh từ của stick chép sang dạng quá khứ stuck","source":"judgement"}
+{"op":"sense_delete","id":429325,"word":"stuck","old":"Người đần độn; người cứng đờ đờ.","why":"top: danh từ của stick chép sang dạng quá khứ stuck","source":"judgement"}
+{"op":"sense_delete","id":429326,"word":"stuck","old":"Đợt bom.","why":"top: danh từ của stick chép sang dạng quá khứ stuck","source":"judgement"}
+{"op":"sense_delete","id":429327,"word":"stuck","old":"(từ Mỹ, nghĩa Mỹ), (thông tục) miền quê.","why":"top: danh từ của stick chép sang dạng quá khứ stuck","source":"judgement"}
+{"op":"sense_delete","id":429398,"word":"struck","old":"Cuộc đình công, cuộc bãi công.","why":"top: danh từ của strike chép sang dạng quá khứ struck","source":"judgement"}
+{"op":"sense_delete","id":429399,"word":"struck","old":"Mẻ đúc.","why":"top: danh từ của strike chép sang dạng quá khứ struck","source":"judgement"}
+{"op":"sense_delete","id":429400,"word":"struck","old":"Sự đột nhiên dò đúng (mạch mỏ).","why":"top: danh từ của strike chép sang dạng quá khứ struck","source":"judgement"}
+{"op":"sense_delete","id":429401,"word":"struck","old":"Sự phất.","why":"top: danh từ của strike chép sang dạng quá khứ struck","source":"judgement"}
+{"op":"sense_delete","id":429402,"word":"struck","old":"Sự xuất kích.","why":"top: danh từ của strike chép sang dạng quá khứ struck","source":"judgement"}
+{"op":"sense_delete","id":429403,"word":"struck","old":"Que gạt (dấu, thùng đong thóc).","why":"top: danh từ của strike chép sang dạng quá khứ struck","source":"judgement"}
+{"op":"sense_delete","id":429847,"word":"spit","old":"Khạc, nhổ nước bọt.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":431130,"word":"mi","old":"Của tôi.","why":"sense-of-another-word","source":"damaged headword"}
+{"op":"sense_delete","id":431131,"word":"mi","old":"Oh, my! ôi chao ôi!, úi, chà chà!","why":"sense-of-another-word","source":"damaged headword"}
+{"op":"sense_delete","id":431191,"word":"of","old":".","why":"punctonly: meaning is only \".\"; the entry already has real senses","source":"judgement"}
+{"op":"sense_delete","id":432019,"word":"bureaucratize","old":"Quan liêu hoá.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":432168,"word":"could","old":"Bình, bi đông, ca (đựng nước).","why":"wrong: sense of the noun/verb \"can\" (container) copied to \"could\"","source":"judgement"}
+{"op":"sense_delete","id":432169,"word":"could","old":"Vỏ đồ hộp, hộp đồ hộp.","why":"wrong: sense of the noun/verb \"can\" (container) copied to \"could\"","source":"judgement"}
+{"op":"sense_delete","id":432170,"word":"could","old":"Ghế đẩu, ghế ngồi ở nhà tiêu.","why":"wrong: sense of the noun/verb \"can\" (container) copied to \"could\"","source":"judgement"}
+{"op":"sense_delete","id":432171,"word":"could","old":", (từ lóng) nhà tù, nhà giam.","why":"wrong: sense of the noun/verb \"can\" (container) copied to \"could\"","source":"judgement"}
+{"op":"sense_delete","id":432172,"word":"could","old":"Đóng hộp (thịt, cá, quả... ).","why":"wrong: sense of the noun/verb \"can\" (container) copied to \"could\"","source":"judgement"}
+{"op":"sense_delete","id":432173,"word":"could","old":"Ghi vào băng ghi âm, thu vào đĩa (bản nhạc).","why":"wrong: sense of the noun/verb \"can\" (container) copied to \"could\"","source":"judgement"}
+{"op":"sense_delete","id":432174,"word":"could","old":"Đuổi ra khỏi trường (học sinh); đuổi ra, thải ra.","why":"wrong: sense of the noun/verb \"can\" (container) copied to \"could\"","source":"judgement"}
+{"op":"sense_delete","id":432175,"word":"could","old":", (từ lóng) chấm dứt, chặn lại, ngăn lại.","why":"wrong: sense of the noun/verb \"can\" (container) copied to \"could\"","source":"judgement"}
+{"op":"sense_delete","id":432176,"word":"could","old":", (từ lóng) bỏ tù, bắt giam.","why":"wrong: sense of the noun/verb \"can\" (container) copied to \"could\"","source":"judgement"}
+{"op":"sense_delete","id":432267,"word":"dreamt","old":"Giấc mơ, giấc mộng.","why":"sense-of-another-word","source":"judgement"}
+{"op":"sense_delete","id":432268,"word":"dreamt","old":"Sự mơ mộng, sự mơ màng, sự mộng tưởng.","why":"sense-of-another-word","source":"judgement"}
+{"op":"sense_delete","id":432269,"word":"dreamt","old":"Điều mơ tưởng, điều mơ ước; điều kỳ ảo như trong giấc mơ.","why":"sense-of-another-word","source":"judgement"}
+{"op":"sense_delete","id":432396,"word":"give","old":".","why":"punctonly: meaning is only \".\"; the entry already has real senses","source":"judgement"}
+{"op":"sense_delete","id":432567,"word":"optimization","old":"Sự tối ưu hoá.","why":"covered-by-reviewed-sense","source":"judgement"}
+{"op":"sense_delete","id":432923,"word":"bidden","old":"Dạng phân từ quá khứ của bide.","why":"duplicate-false-base","source":"headword"}
+{"op":"sense_delete","id":433025,"word":"bought","old":".","why":"punctonly: meaning is only \".\"; the entry already has real senses","source":"judgement"}
+{"op":"sense_delete","id":433234,"word":"sids","old":"Viết tắt.","why":"wrong: bare \"Viết tắt.\" with no expansion; the expansion is already given","source":"judgement"}
+{"op":"sense_delete","id":434130,"word":"commissions","old":"Xem COMPENSATION RULES.","why":"xem: not a meaning of commissions (stray pointer \"Xem COMPENSATION RULES\")","source":"judgement"}
+{"op":"sense_delete","id":437188,"word":"well-minded","old":"Minded).","why":"brackets: fragment \"Minded).\" left from a split note; real sense present","source":"judgement"}
+{"op":"sense_delete","id":437189,"word":"well-minded","old":"Tính từ.","why":"brackets: fragment \"Tính từ.\" left from a split note; real sense present","source":"judgement"}
+{"op":"sense_delete","id":437192,"word":"well-disposed","old":"Minded).","why":"brackets: fragment \"Minded).\" left from a split note; real sense present","source":"judgement"}
+{"op":"sense_delete","id":437193,"word":"well-disposed","old":"Tính từ.","why":"brackets: fragment \"Tính từ.\" left from a split note; real sense present","source":"judgement"}
+{"op":"sense_delete","id":439485,"word":"anticlockwise","old":"Ngược chiều kim đồng hồ.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":482834,"word":"vittles","old":"Xem vittle","why":"bare cross reference; the entry has the sense","source":"judgement"}
+{"op":"sense_delete","id":484733,"word":"hoeing","old":"Dạng phân từ hiện tại và danh động từ (gerund) của ho.","why":"duplicate-false-base","source":"headword"}
+{"op":"sense_delete","id":485007,"word":"mouthing","old":"Dạng phân từ hiện tại và danh động từ (gerund) của mouthe.","why":"duplicate","source":"same meaning in another sense of the entry"}
+{"op":"sense_delete","id":485611,"word":"preferring","old":"Dạng phân từ hiện tại và danh động từ (gerund) của preferre.","why":"duplicate","source":"same meaning in another sense of the entry"}
+{"op":"sense_delete","id":486711,"word":"imagining","old":"Dạng phân từ hiện tại và danh động từ (gerund) của imagin.","why":"duplicate","source":"same meaning in another sense of the entry"}
+{"op":"sense_delete","id":489033,"word":"fizzing","old":"Dạng phân từ hiện tại và danh động từ (gerund) của fiz.","why":"duplicate","source":"same meaning in another sense of the entry"}
+{"op":"sense_delete","id":489315,"word":"abortus","old":"Dạng ngôi thứ ba số ít đơn present trần thuật của abort","why":"false-inflection","source":"headword"}
+{"op":"sense_delete","id":489389,"word":"acknowledging","old":"Dạng phân từ hiện tại và danh động từ (gerund) của acknowledge.","why":"duplicate","source":"same meaning in another sense of the entry"}
+{"op":"sense_delete","id":493245,"word":"redrying","old":"Dạng phân từ hiện tại và danh động từ (gerund) của redie.","why":"duplicate-false-base","source":"headword"}
+{"op":"sense_delete","id":495007,"word":"revving","old":"Dạng phân từ hiện tại và danh động từ (gerund) của revv.","why":"duplicate","source":"same meaning in another sense of the entry"}
+{"op":"sense_delete","id":496374,"word":"judging","old":"Dạng phân từ hiện tại và danh động từ (gerund) của judg.","why":"duplicate","source":"same meaning in another sense of the entry"}
+{"op":"sense_delete","id":498778,"word":"dentin","old":"Dạng phân từ hiện tại và danh động từ (gerund) của dent.","why":"false-inflection","source":"headword"}
+{"op":"sense_delete","id":499525,"word":"wound","old":"Quá khứ và phân từ quá khứ của wind#Nội động từ","why":"duplicate-sense","source":"headword"}
+{"op":"sense_delete","id":502379,"word":"gazpacho","old":"} là từ viết tắt của chuẩn giao tiếp theo tiêu chuẩn Châu Âu dành cho luồng PCM 30/32 tốc độ 2,048Mb/s. Thực hiện việc thu phát các tín hiệu, giám sát và kiểm tra trạng thái hoạt động của các luồng trung kế. Các chức năng được mô tả theo các từ viết tắt dười đây:","why":"sense-of-another-word","source":"judgement"}
+{"op":"sense_delete","id":502923,"word":"wildernesses","old":"Số nhiều của wildernesse","why":"duplicate","source":"same meaning in another sense of the entry"}
+{"op":"sense_delete","id":503019,"word":"lords","old":"Số nhiều của Lord","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":503083,"word":"i's","old":"Số nhiều của I","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":504721,"word":"antidetective","old":"virus <=> anti-virus","why":"english2: not a sense of antidetective (\"virus <=> anti-virus\" is a note about the prefix)","source":"judgement"}
+{"op":"sense_delete","id":504722,"word":"antidetective","old":"fan <=> anti-fan","why":"english2: not a sense of antidetective (\"fan <=> anti-fan\" is a note about the prefix)","source":"judgement"}
+{"op":"sense_delete","id":509205,"word":"dickhead","old":"(Cần kiểm chứng định nghĩa này?) Đầu buồi.","why":"domain: tục tĩu, trùng nghĩa, chưa được kiểm chứng","source":"judgement"}
+{"op":"sense_delete","id":529597,"word":"a-","old":"tiền tố chỉ trạng thái hoặc vị trí","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":560863,"word":"bodhisattva","old":"Bồ Tát (người tu hành đắc đạo, đức độ cao dày, có lòng từ bi bác ái, cứu nhân độ thế, phổ độ chúng sinh).","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":563125,"word":"raspberries","old":"Dạng ngôi thứ ba số ít đơn present trần thuật của raspberry","why":"sense-of-another-word","source":"judgement"}
+{"op":"sense_delete","id":563208,"word":"swordfishes","old":"Dạng ngôi thứ ba số ít đơn present trần thuật của swordfish","why":"sense-of-another-word","source":"judgement"}
+{"op":"sense_delete","id":567790,"word":"bics","old":"Số nhiều của Bic","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":579056,"word":"canons","old":"Số nhiều của Canon","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":584862,"word":"darknesses","old":"Số nhiều của darknesse","why":"duplicate","source":"same meaning in another sense of the entry"}
+{"op":"sense_delete","id":587647,"word":"newsie","old":"Số nhiều của newsie","why":"false-inflection","source":"headword"}
+{"op":"sense_delete","id":589235,"word":"wikipedias","old":"Số nhiều của wikipedia","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":590273,"word":"titans","old":"Số nhiều của Titan","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":590386,"word":"cherubins","old":"Số nhiều của Cherubin","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":604090,"word":"goats","old":"Dạng ngôi thứ ba số ít đơn present trần thuật của goat","why":"sense-of-another-word","source":"judgement"}
+{"op":"sense_delete","id":605673,"word":"weaknesses","old":"Số nhiều của weaknesse","why":"duplicate","source":"same meaning in another sense of the entry"}
+{"op":"sense_delete","id":607647,"word":"companies","old":"Số nhiều của companie","why":"duplicate","source":"same meaning in another sense of the entry"}
+{"op":"sense_delete","id":608013,"word":"empresses","old":"Số nhiều của empresse","why":"duplicate","source":"same meaning in another sense of the entry"}
+{"op":"sense_delete","id":619452,"word":"alleys","old":"Số nhiều của Alley","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":623667,"word":"massas","old":"Số nhiều của Massa","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634144,"word":"impulsively","old":"Bốc đồng","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634146,"word":"infrequently","old":"Hiếm khi","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634149,"word":"overtly","old":"Công khai","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634154,"word":"theoretically","old":"Về mặt lý thuyết","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634161,"word":"activity","old":"hoạt động","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634180,"word":"capability","old":"khả năng, năng lực","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634186,"word":"city","old":"thành phố","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634188,"word":"clearly","old":"rõ ràng","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634192,"word":"completely","old":"hoàn toàn; đầy đủ","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634193,"word":"complexity","old":"sự phức tạp","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634194,"word":"comply","old":"tuân theo","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634207,"word":"curiosity","old":"sự tò mò; tính hiếu kỳ","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634217,"word":"discreetly","old":"kín đáo; thận trọng","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634220,"word":"early","old":"sớm","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634221,"word":"easily","old":"dễ dàng","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634222,"word":"easy","old":"dễ dàng","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634229,"word":"entirely","old":"hoàn toàn","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634230,"word":"equality","old":"sự bình đẳng","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634238,"word":"exports","old":"xuất khẩu; đưa ra nước ngoài","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634240,"word":"family","old":"gia đình","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634262,"word":"immediately","old":"ngay lập tức","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634269,"word":"initially","old":"ban đầu","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634281,"word":"lonely","old":"cô đơn","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634282,"word":"lovely","old":"đáng yêu; dễ thương","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634283,"word":"lucky","old":"may mắn","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634284,"word":"majority","old":"đa số; phần lớn","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634288,"word":"monopoly","old":"độc quyền","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634294,"word":"normally","old":"thông thường","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634299,"word":"objectivity","old":"tính khách quan","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634320,"word":"quality","old":"chất lượng; phẩm chất","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634330,"word":"reliably","old":"đáng tin cậy","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634333,"word":"rely","old":"dựa vào; tin cậy","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634341,"word":"safety","old":"sự an toàn","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634348,"word":"society","old":"xã hội","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634358,"word":"ugly","old":"xấu xí","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634361,"word":"university","old":"trường đại học","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634375,"word":"long-term","old":"Dài hạn, dài ngày, lâu dài.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634376,"word":"supply","old":"nguồn cung; vật tư; cung cấp","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634378,"word":"trap","old":"Đồ đạc quần áo, đồ dùng riêng; hành lý.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634379,"word":"ultimately","old":"cuối cùng; rốt cuộc","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634380,"word":"unmistakable","old":"Không thể lầm lẫn được, không thể hiểu lầm được; rõ ràng.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634381,"word":"unravel","old":"Tháo ra, gỡ mối (chỉ).","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634382,"word":"utmost","old":"Xa nhất, cuối cùng.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634383,"word":"vaccine","old":"Vắc-xin.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634384,"word":"vague","old":"Mơ hồ, lờ mờ, mập mờ.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634385,"word":"vast","old":"Rộng lớn, mênh mông, bao la; to lớn ((nghĩa đen) & (nghĩa bóng)).","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634387,"word":"wage","old":"Tiền lương, tiền công.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634388,"word":"warfare","old":"Chiến tranh.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634404,"word":"adversely","old":"Bất lợi.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634410,"word":"amenity","old":"Tiện nghi.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634433,"word":"automatically","old":"Tự động.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634475,"word":"comparatively","old":"Tương đối.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634490,"word":"conversely","old":"Ngược lại.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634502,"word":"daily","old":"Hằng ngày.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634520,"word":"diversity","old":"Tính đa dạng.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634553,"word":"especially","old":"Đặc biệt là, nhất là.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634554,"word":"eventually","old":"Cuối cùng.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634571,"word":"finally","old":"Cuối cùng, sau cùng.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634581,"word":"fundamentally","old":"Về cơ bản.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634583,"word":"gradually","old":"Dần dần, từ từ.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634592,"word":"healthy","old":"Có lợi cho sức khoẻ.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634637,"word":"logically","old":"Hợp lý.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634658,"word":"necessarily","old":"Tất yếu, nhất thiết.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634666,"word":"objectively","old":"Khách quan.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634669,"word":"obviously","old":"Hy vọng, đầy hy vọng.","why":"sense-of-another-word","source":"judgement"}
+{"op":"sense_delete","id":634670,"word":"obviously","old":"Đầy hứa hẹn, có triển vọng.","why":"sense-of-another-word","source":"judgement"}
+{"op":"sense_delete","id":634689,"word":"penalty","old":"Hình phạt, tiền phạt.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634692,"word":"personality","old":"Nhân cách, tính cách.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634727,"word":"readily","old":"Sẵn sàng.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634731,"word":"reasonably","old":"Hợp lý.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634734,"word":"relatively","old":"Tương đối.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":634742,"word":"responsibility","old":"Trách nhiệm.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":636648,"word":"measure up","old":"Đủ tốt.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":637361,"word":"skin up","old":"Cuốn cần sa.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":637559,"word":"stick to","old":"Không thay đổi.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":638037,"word":"pitaya","old":"Xem pitaya","why":"duplicate","source":"same meaning in another sense of the entry"}
+{"op":"sense_delete","id":638040,"word":"windows","old":"Động từ chia ở ngôi thứ ba số ít của widow","why":"top: widow không phải windows","source":"judgement"}
+{"op":"sense_delete","id":638041,"word":"hedgers","old":"Động từ chia ở ngôi thứ ba số ít của hedge","why":"false-inflection","source":"headword"}
+{"op":"sense_delete","id":638959,"word":"Take it easy","old":"Thư giãn, nghỉ ngơi, bình tĩnh nào.","why":"duplicate","source":"judgement"}
+{"op":"sense_delete","id":639211,"word":"Crunch time","old":"Giai đoạn nước rút, thời khắc quyết định.","why":"duplicate","source":"judgement"}

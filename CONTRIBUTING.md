@@ -19,6 +19,8 @@ Please give a source for corrections where possible. All contributed data is pub
 - Describe what changed and how (a script in `scripts/database/` is preferred over manual edits).
 - Run `python scripts/database/optimize_dictionaries.py` (integrity check, `ANALYZE`, `VACUUM`).
 - Subject vocabulary comes from the reviewed records in `data/<subject>/<subject>_en_vi.jsonl`. Edit those, then run `python scripts/database/integrate_vocabulary.py dry-run`, `apply` and `verify`, and `python -m unittest discover -s scripts/database`. `python scripts/database/audit_vocabulary.py <commit>` proves that nothing else changed since a commit. See the [science](data/science_integration_report.md), [humanities](data/humanities_integration_report.md), [social sciences](data/social_sciences_integration_report.md) and [multidisciplinary](data/multidisciplinary_integration_report.md) reports.
+- Everything else is corrected in `data/audit/*.jsonl`, one line per change with the old and the new value. Run `python scripts/database/correct_dictionary.py dry-run`, `apply` and `verify` after `integrate_vocabulary.py`. The format is described at the top of the script; see the [audit report](data/comprehensive_dictionary_audit_report.md).
+- Before publishing, run `python scripts/database/screen_dictionary.py --strict` and, if pronunciations changed, `python scripts/ipa/audit_ipa.py report` and `python -m unittest discover -s scripts/ipa` (see [`data/ipa/README.md`](data/ipa/README.md)).
 - Update the statistics in `README.md`, `README.en.md` and `stats.md` if counts change.
 
 The website rebuilds automatically from the database on every push to `main`. Skypedia (https://skypedia.top/tu-dien) keeps serving the commit it last synchronised; see [`core/README.md`](core/README.md).
