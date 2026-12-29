@@ -6,27 +6,11 @@
 
 [Tiếng Việt](README.md) | **English**
 
-A free, open-source **English–Vietnamese dictionary**, available both as a **fast online dictionary** and as a **downloadable SQLite database** for developers. It contains 121,099 English words and expressions, 196,154 word senses with Vietnamese definitions, an English example sentence for every sense, and IPA pronunciation for every headword.
+A free, open-source **English–Vietnamese dictionary database** in SQLite, for developers. It contains 121,099 English words and expressions, 196,154 word senses with Vietnamese definitions, an English example sentence for every sense, and IPA pronunciation for every headword.
 
-### 🔎 [Open the online dictionary → skypedia.top/tu-dien](https://skypedia.top/tu-dien/)
+### 🔎 [Open the online dictionary → skypedia.top/tu-dien](https://skypedia.top/tu-dien)
 
-[![Screenshot of the English–Vietnamese online dictionary showing the entry “record”](.github/assets/screenshot.png)](https://skypedia.top/tu-dien/?q=record)
-
----
-
-## ✨ Online dictionary
-
-The website is a static page hosted on Vercel. The dictionary runs in your browser, with no server, account, ads or tracking.
-
-- **Instant search with autocomplete**: case-insensitive lookup of words, phrasal verbs and idioms, with keyboard navigation.
-- **Complete entries**: IPA (with UK/US labels where the data has them), part of speech, numbered Vietnamese senses and an example sentence for each sense.
-- **Pronunciation audio** from your browser's built-in voices (Web Speech API), with British and American English where available.
-- **Shareable links**: every entry has its own URL, for example [`?q=give+up`](https://skypedia.top/tu-dien/?q=give+up).
-- **Suggestions for missing words**: existing base forms (e.g. *happier → happy*) and nearby headwords.
-- **Related expressions**: phrases that start with the headword (e.g. *give → give up, give in…*).
-- **Light and dark themes**: follows your system setting, with a manual toggle.
-
-How it works: at build time the database becomes small JSON files sorted by headword, plus an index. The browser downloads only the index and the files a query needs (typically about 20 KB for the first lookup); there is no server. The search core lives in [`core/`](core/README.md) and is shared with [skypedia.top/tu-dien](https://skypedia.top/tu-dien). See [`web/README.md`](web/README.md) for the architecture, measurements and build instructions.
+📱 This database is integrated into the **QuickVocab** vocabulary app, free, no ads and works offline. Get it on **Google Play** [here](https://play.google.com/store/apps/details?id=com.skypedia.flashcards) or on the **App Store** [here](https://apps.apple.com/vn/app/quickvocab-h%E1%BB%8Dc-t%E1%BB%AB-v%E1%BB%B1ng/id6783309019)
 
 ## 📊 Database statistics
 
@@ -236,7 +220,7 @@ See [`ATTRIBUTION.md`](ATTRIBUTION.md) for full licensing details.
 - **What format is the database?**
   Standard SQLite 3. It works with any SQLite library (Python `sqlite3`, Node.js, Room on Android, `sqflite` on Flutter, and others).
 - **Does it support Vietnamese → English lookup?**
-  The website searches English headwords only. You can search the Vietnamese definition text with SQL (example 5), but there is no dedicated Vietnamese index.
+  The database only indexes English headwords. You can search the Vietnamese definition text with SQL (example 5), but there is no dedicated Vietnamese index.
 
 ## 🤝 Contributing
 
@@ -246,6 +230,4 @@ Corrections to definitions, examples or IPA are very welcome. Please read [CONTR
 
 The database and repository are licensed under **[Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/)**.
 
-**Author**: [Skypedia](mailto:skypediacode@gmail.com)
-
-**📊 [Statistics](stats.md) · 📄 [Schema](schema.sql) · 🌐 [Online dictionary](https://skypedia.top/tu-dien/)**
+**Author**: [Skypedia](mailto:skypediacode@gmail.com) · **📊 [Statistics](stats.md) · 📄 [Schema](schema.sql)**

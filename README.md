@@ -6,27 +6,11 @@
 
 **Tiếng Việt** | [English](README.en.md)
 
-**Từ điển Anh–Việt** miễn phí, mã nguồn mở, gồm hai phần: **từ điển trực tuyến** tra cứu nhanh và **cơ sở dữ liệu SQLite** tải về cho lập trình viên. Dữ liệu có 121.099 từ và cụm từ tiếng Anh, 196.154 nghĩa tiếng Việt, câu ví dụ tiếng Anh cho mọi nghĩa và phiên âm IPA cho mọi mục từ.
+**Cơ sở dữ liệu SQLite Anh–Việt** miễn phí, mã nguồn mở, dành cho lập trình viên. Dữ liệu có 121.099 từ và cụm từ tiếng Anh, 196.154 nghĩa tiếng Việt, câu ví dụ tiếng Anh cho mọi nghĩa và phiên âm IPA cho mọi mục từ.
 
-### 🔎 [Mở từ điển online → skypedia.top/tu-dien](https://skypedia.top/tu-dien/)
+### 🔎 [Mở từ điển online → skypedia.top/tu-dien](https://skypedia.top/tu-dien)
 
-[![Ảnh chụp màn hình từ điển Anh–Việt online với mục từ “record”](.github/assets/screenshot.png)](https://skypedia.top/tu-dien/?q=record)
-
----
-
-## ✨ Từ điển Anh–Việt online
-
-Trang web là trang tĩnh được host trên Vercel. Từ điển chạy ngay trên trình duyệt, không cần máy chủ, tài khoản, quảng cáo hay theo dõi người dùng.
-
-- **Tìm kiếm tức thì, gợi ý khi gõ**: tra từ, cụm động từ và thành ngữ (không phân biệt hoa thường), điều hướng bằng bàn phím.
-- **Mục từ đầy đủ**: phiên âm IPA (ghi UK/US khi dữ liệu có), từ loại, các nghĩa tiếng Việt đánh số và câu ví dụ cho từng nghĩa.
-- **Phát âm** bằng giọng đọc sẵn có của trình duyệt (Web Speech API), có giọng Anh–Anh và Anh–Mỹ nếu thiết bị hỗ trợ.
-- **Liên kết chia sẻ**: mỗi mục từ có URL riêng, ví dụ [`?q=give+up`](https://skypedia.top/tu-dien/?q=give+up).
-- **Gợi ý khi không tìm thấy**: dạng gốc có trong từ điển (vd. *happier → happy*) và các từ gần giống.
-- **Cụm từ liên quan**: các cụm bắt đầu bằng từ đang tra (vd. *give → give up, give in…*).
-- **Giao diện sáng/tối**: theo cài đặt hệ thống, có thể chuyển thủ công.
-
-Cách hoạt động: khi build, cơ sở dữ liệu được chia thành các tệp JSON nhỏ đã sắp xếp theo mục từ, kèm một chỉ mục. Trình duyệt chỉ tải chỉ mục và đúng những tệp mà truy vấn cần (thường khoảng 20 KB cho lần tra đầu tiên), không cần máy chủ. Phần lõi tra cứu nằm trong [`core/`](core/README.md) và dùng chung với [skypedia.top/tu-dien](https://skypedia.top/tu-dien). Chi tiết kiến trúc, số liệu đo và cách build: [`web/README.md`](web/README.md).
+📱 Cơ sở dữ liệu này đã được tích hợp vào ứng dụng học từ vựng **QuickVocab** miễn phí, không quảng cáo, và dùng được offline. Tải trên **Google Play** [tại đây](https://play.google.com/store/apps/details?id=com.skypedia.flashcards) hoặc trên **App Store** [tại đây](https://apps.apple.com/vn/app/quickvocab-h%E1%BB%8Dc-t%E1%BB%AB-v%E1%BB%B1ng/id6783309019)
 
 ## 📊 Thống kê dữ liệu
 
@@ -234,7 +218,7 @@ Xem [`ATTRIBUTION.md`](ATTRIBUTION.md) để đọc đầy đủ các giấy ph�
 - **Định dạng cơ sở dữ liệu là gì?**
   SQLite 3 tiêu chuẩn, dùng được với mọi thư viện SQLite (Python `sqlite3`, Node.js, Room trên Android, `sqflite` trên Flutter…).
 - **Có tra Việt → Anh được không?**
-  Website hiện chỉ tra mục từ tiếng Anh. Bạn có thể tìm trong nội dung định nghĩa tiếng Việt bằng SQL (ví dụ 5), nhưng chưa có chỉ mục riêng cho tiếng Việt.
+  Cơ sở dữ liệu chỉ có chỉ mục theo mục từ tiếng Anh. Bạn có thể tìm trong nội dung định nghĩa tiếng Việt bằng SQL (ví dụ 5), nhưng chưa có chỉ mục riêng cho tiếng Việt.
 
 ## 🤝 Đóng góp
 
@@ -244,6 +228,4 @@ Mọi góp ý sửa nghĩa, câu ví dụ hay phiên âm đều rất đáng qu�
 
 Cơ sở dữ liệu và kho mã nguồn được cấp phép theo **[Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/)**.
 
-**Tác giả**: [Skypedia](mailto:skypediacode@gmail.com)
-
-**📊 [Thống kê](stats.md) · 📄 [Schema](schema.sql) · 🌐 [Từ điển online](https://skypedia.top/tu-dien/)**
+**Tác giả**: [Skypedia](mailto:skypediacode@gmail.com) · **📊 [Thống kê](stats.md) · 📄 [Schema](schema.sql)**
